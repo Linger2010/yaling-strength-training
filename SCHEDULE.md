@@ -1,11 +1,9 @@
-# Schedule (Monday–Sunday)
-- Mon Dec 14: rest/stretch
-- Tue Dec 15: lower, Bella Vista Barbell
-- Wed Dec 16: Pilates
-- Thu Dec 17: upper + steady cardio, Bella Vista Barbell
+# Schedule (Monday–Sunday) · Hypertrophy Week 3
+- Mon Dec 14: rest / recovery
+- Tue Dec 15: upper + optional easy cardio, Bella Vista Barbell
+- Wed Dec 16: rest / gentle mobility
+- Thu Dec 17: lower, Bella Vista Barbell, conditional on recovery
 - Fri Dec 18: recovery
 - Sat Dec 19: full body, Bella Vista Barbell
-- Sun Dec 20: rest
-
-Detailed plans intentionally pending at user request.
-
+- Sun Dec 20: optional light Pilates / rest
+All lifting conditional on readiness. Detailed plans in CURRENT_WORKOUT.md. No bands needed.
