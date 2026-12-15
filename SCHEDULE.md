@@ -1,6 +1,6 @@
 # Schedule (Monday–Sunday) · Hypertrophy Week 3
 - Mon Dec 14: rest / recovery
-- Tue Dec 15: upper + optional easy cardio, Bella Vista Barbell
+- Tue Dec 15: upper + easy cardio, Bella Vista Barbell — completed
 - Wed Dec 16: rest / gentle mobility
 - Thu Dec 17: lower, Bella Vista Barbell, conditional on recovery
 - Fri Dec 18: recovery
