@@ -2230,5 +2230,101 @@
     "status": "skipped",
     "source": "actual report",
     "original_row": "| F | Stationary bike | Skipped | — | | No makeup needed. |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Assisted neutral-grip pull-up",
+    "sets_reps": "3 × 8",
+    "load": "60 lb assistance",
+    "rest": "",
+    "actual": "60 lb assistance",
+    "notes": "Hard but a little easier than last time; painless right shoulder cracking sometimes.",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A1 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance |  | 60 lb assistance | Hard but a little easier than last time; painless right shoulder cracking sometimes. |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Incline DB press",
+    "sets_reps": "3 × 10",
+    "load": "20 lb each",
+    "rest": "120 s after pair",
+    "actual": "20 lb each",
+    "notes": "Painless right shoulder cracking sometimes.",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A2 | Incline DB press | 3 × 10 | 20 lb each | 120 s after pair | 20 lb each | Painless right shoulder cracking sometimes. |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Chest-supported DB row",
+    "sets_reps": "3 × 12",
+    "load": "20 lb each",
+    "rest": "",
+    "actual": "20 lb each",
+    "notes": "",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B1 | Chest-supported DB row | 3 × 12 | 20 lb each |  | 20 lb each |  |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Seated DB shoulder press",
+    "sets_reps": "3 × 10",
+    "load": "15 lb each",
+    "rest": "90 s after pair",
+    "actual": "15 lb each",
+    "notes": "One extra set over plan; painless right shoulder cracking sometimes.",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B2 | Seated DB shoulder press | 3 × 10 | 15 lb each | 90 s after pair | 15 lb each | One extra set over plan; painless right shoulder cracking sometimes. |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Cable face pull",
+    "sets_reps": "2 × 15",
+    "load": "10/15 lb",
+    "rest": "60 s after each set",
+    "actual": "10 / 15 lb",
+    "notes": "",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C | Cable face pull | 2 × 15 | 10/15 lb | 60 s after each set | 10 / 15 lb |  |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Hammer curl",
+    "sets_reps": "12/10",
+    "load": "15 lb each",
+    "rest": "",
+    "actual": "15 lb each",
+    "notes": "Second round hard; could not complete 12 reps.",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D1 | Hammer curl | 12/10 | 15 lb each |  | 15 lb each | Second round hard; could not complete 12 reps. |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Rope cable tricep pushdown",
+    "sets_reps": "2 × 12",
+    "load": "15 lb",
+    "rest": "60 s after pair",
+    "actual": "15 lb",
+    "notes": "",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D2 | Rope cable tricep pushdown | 2 × 12 | 15 lb | 60 s after pair | 15 lb |  |"
+  },
+  {
+    "date": "2026-12-15",
+    "exercise": "Flat treadmill walk",
+    "sets_reps": "8 min",
+    "load": "Bodyweight",
+    "rest": "",
+    "actual": "Approximately 3 mph, flat, easy",
+    "notes": "Approximately 0.4 mi; distance calculated, not measured.",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E | Flat treadmill walk | 8 min | Bodyweight |  | Approximately 3 mph, flat, easy | Approximately 0.4 mi; distance calculated, not measured. |"
   }
 ]
