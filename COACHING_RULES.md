@@ -4,3 +4,6 @@ Read this file, TRAINING_STATUS.md, current workout and full historical data as 
 
 ## Live app synchronization
 When the user requests a training plan, schedule change, substitution or readiness-driven adjustment, commit the resulting current plan, schedule and status to the private training repository in the same turn where possible. Verify the commit; disclose any failure. Keep planned workouts separate from completed history. The app reads CURRENT_WORKOUT.md, SCHEDULE.md and TRAINING_STATUS.md live; no app redeployment for data-only changes.
+
+## Time-aware readiness programming
+Use the date of each upcoming session, elapsed recovery time, intervening workouts/rest days and the most recent readiness trend to predict readiness. Do not carry stale restrictions forward automatically. Default to normal programming when recovery is reasonably expected, with clear day-of conditions and a reduced-dose alternative. Reassess future plans after each new check-in; do not treat expected recovery as guaranteed. Preserve the established lower/upper/full-body split and power/superset structure unless a specific reason warrants a change.
