@@ -28,25 +28,27 @@ Alternate D1 and D2; rest 60 seconds after each pair.
 No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused deep right-shoulder aching and weakness. Stop for dizziness or painful/weak shoulder.
 ## Wed Dec 16 · Rest / gentle mobility
 - Optional gentle mobility 10–20 min; no demanding Pilates before leg day.
-## Thu Dec 17 · Lower body (50–60 min)
-**Focus:** Glutes, quads, hamstrings, unilateral stability and bone-loading resistance exercise. Conditional on substantially resolved soreness (around 3/10 or less), comfortable walking and unloaded squats, no unusual weakness. Target 2–3 RIR.
+## Thu Dec 17 · Lower body (approximately 60 min)
+**Focus:** Glutes, quads, hamstrings, unilateral stability and bone-loading resistance exercise. Normal hypertrophy session anticipated based on Tuesday's improved readiness and Wednesday recovery. Target 1–2 RIR on most working sets if fully recovered; no failure. Confirm comfortable walking, unloaded squats and no unusual weakness on Thursday.
 ### Warm-up · 8 minutes
-- 3 minutes easy walking, 10 bodyweight squats, 10 unloaded hip hinges, 8 glute bridges and light squat rehearsal sets.
-### Block A · Straight sets — 3 sets
+- 3 minutes easy walking, 10 bodyweight squats, 10 unloaded hip hinges, 8 glute bridges, 10 leg swings each and light squat rehearsal sets.
+### Block A · Power / straight sets — 3 sets
+- Low box jump — 3 × 4, bodyweight, mid-shin height; rest 60 s. Focus: Explosive but controlled takeoff, soft quiet landing, step down and reset each rep. Stop if jump height or landing quality declines. Only perform if fully recovered and pain-free. Historical: Dec 1, 3 × 4 at mid-shin height.
+### Block B · Straight sets — 3 sets
 Finish all squat sets with full recovery before moving on.
 - Barbell back squat — 3 × 8, 40–50 lb total; rest 120 s. Focus: Brace before descending, maintain even foot pressure and controlled depth. Confirm actual bar weight, start light and use rack safeties. Historical: Nov 24, approximately 50 lb total (bar weight assumed), sets of 5. Fallback: goblet squat 30–35 lb, 3 × 10–12.
-### Block B · Superset — 3 rounds
-B1 then B2; rest 120 seconds after the pair. If glutes or hamstrings fatigue, use straight sets with 90–120 seconds rest instead. Postpone if soreness or unusual weakness persists.
-- B1. DB hip thrust — 3 × 10–12, 35–40 lb; rest transition only. Focus: Pause at full hip extension without overextending your lower back.
-- B2. DB Romanian deadlift — 3 × 10–12, 25 lb each (20 if needed); rest 120 s after the pair. Focus: Hips back, soft knees, controlled hamstring stretch. Reduce to 20 lb each if needed. Historical: Dec 1, 25 lb each, 3 × 12.
-### Block C · Superset — 2 rounds
-Complete both legs of C1, then both legs of C2; rest 90 seconds after the pair.
-- C1. DB box step-up — 2 × 8–10 each, 10–15 lb each; rest transition only after both legs. Focus: Drive through the elevated foot. Minimize pushing off the trailing leg. Historical: Dec 5, 15 lb each, 3 × 10 each, approximately 2–3 RIR.
-- C2. Single-leg calf raise — 2 × 12 each, one 20 lb DB; rest 90 s after the pair. Focus: Full controlled range. Use your free hand for balance.
+### Block C · Superset — 3 rounds
+C1 then C2; rest 120 seconds after the pair. If glutes or hamstrings fatigue, use straight sets with 90–120 seconds rest instead. Postpone if soreness or unusual weakness persists.
+- C1. DB hip thrust — 3 × 10–12, 35–40 lb; rest transition only. Focus: Pause at full hip extension without overextending your lower back.
+- C2. DB Romanian deadlift — 3 × 10–12, 25 lb each (20 if needed); rest 120 s after the pair. Focus: Hips back, soft knees, controlled hamstring stretch. Reduce to 20 lb each if needed. Historical: Dec 1, 25 lb each, 3 × 12.
+### Block D · Superset — 2 rounds
+Complete both legs of D1, then both legs of D2; rest 90 seconds after the pair.
+- D1. DB box step-up — 2 × 8–10 each, 10–15 lb each; rest transition only after both legs. Focus: Drive through the elevated foot. Minimize pushing off the trailing leg. Historical: Dec 5, 15 lb each, 3 × 10 each, approximately 2–3 RIR.
+- D2. Single-leg calf raise — 2 × 12 each, one 20 lb DB; rest 90 s after the pair. Focus: Full controlled range. Use your free hand for balance.
 ### Cooldown · 5 minutes
 - Easy walking, comfortable hip-flexor stretches, gentle hamstring and calf stretches.
 ### Coaching notes
-No box jumps, extra glute isolation or conditioning circuits this session because of recovery status.
+Normal session is the default, not a preemptive deload. If readiness is unexpectedly low, omit jumps, use 2–3 RIR or more, reduce one round of each superset if necessary, and postpone if unusual weakness or substantial soreness persists. Extra isolation/conditioning is not required: prioritize the planned exercises and approximately 60-minute duration.
 ## Fri Dec 18 · Rest
 ## Sat Dec 19 · Full body (60 min)
 **Focus:** Full-body movement patterns, consolidate recent progress, and restore a small amount of power training if recovered. Conditional on recovery from Thursday. Target 2–3 RIR.
