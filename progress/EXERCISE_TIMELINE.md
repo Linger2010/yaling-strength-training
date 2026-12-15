@@ -36,6 +36,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-11-26 | Assisted neutral-grip pull-up | 4 × 6 | 55lb |  |
 | 2026-12-03 | Assisted neutral-grip pull-up | 3 × 8 | 60lb assistance | 60lb assistance, all 8 reps every set |
 | 2026-12-13 | Assisted neutral-grip pull-up | 8/8/7 | 60 lb assistance | 60 lb assistance |
+| 2026-12-15 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance |
 
 ## banded glute kickback
 
@@ -120,6 +121,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-03 | Cable face pull | 3 × 15 | 10–15lb, rope | 10 / 15 / 15lb |
+| 2026-12-15 | Cable face pull | 2 × 15 | 10/15 lb | 10 / 15 lb |
 
 ## chest-supported db row
 
@@ -129,6 +131,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-28 | Chest-supported DB row | 3 × 12 | 15lb Dumbbells |  |
 | 2026-12-03 | Chest-supported DB row | 3 × 12 | 15–20lb dumbbells | 15 / 20 / 20lb |
 | 2026-12-13 | Chest-supported DB row | 3 × 12 | 20 lb each | 20 lb each |
+| 2026-12-15 | Chest-supported DB row | 3 × 12 | 20 lb each | 20 lb each |
 
 ## close-grip db press
 
@@ -330,6 +333,12 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-12-13 | Flat DB bench press | 3 × 10 | 20 lb each | 20 lb each |
 
+## flat treadmill walk
+
+| Date | Original exercise | Sets/reps | Recorded load | Actual report |
+|---|---|---|---|---|
+| 2026-12-15 | Flat treadmill walk | 8 min | Bodyweight | Approximately 3 mph, flat, easy |
+
 ## goblet squat
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
@@ -346,6 +355,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-08-26 | Hammer curl | 3 × 10 | 15lb dumbbells |  |
 | 2026-10-28 | Hammer curl | 2 × 12 | 10lb Dumbbells |  |
 | 2026-12-03 | Hammer curl | 2 × 12 | 12–15lb dumbbells | 15lb all sets |
+| 2026-12-15 | Hammer curl | 12/10 | 15 lb each | 15 lb each |
 
 ## hammer curl to press
 
@@ -419,6 +429,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-28 | Incline DB press | 3 × 10 | 20lb Dumbbells |  |
 | 2026-11-26 | Incline DB press | 4 × 8 | 20lb Dumbbells |  |
 | 2026-12-03 | Incline DB press | 3 × 10 | 20lb dumbbells | 20lb, all 10 reps every set, ~1–2 left |
+| 2026-12-15 | Incline DB press | 3 × 10 | 20 lb each | 20 lb each |
 
 ## incline powerwalk
 
@@ -550,6 +561,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-11-26 | Rope cable tricep pushdown | 3 × 10 | 10-15lb |  |
 | 2026-12-03 | Rope cable tricep pushdown | 2 × 12 | 10–15lb | 10 / 15lb (2 sets) |
+| 2026-12-15 | Rope cable tricep pushdown | 2 × 12 | 15 lb | 15 lb |
 
 ## seated calf raise
 
@@ -573,6 +585,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-11-26 | Seated shoulder press | 3 × 8 | 20lb Dumbbells |  |
 | 2026-12-03 | Seated shoulder press | 3 × 10 | 15lb dumbbells | 15lb, all 10 reps every set |
 | 2026-12-13 | Seated DB shoulder press | 10/10 | 15/20 lb each | 15/20 lb each |
+| 2026-12-15 | Seated DB shoulder press | 3 × 10 | 15 lb each | 15 lb each |
 
 ## seated overhead db tricep extension
 
