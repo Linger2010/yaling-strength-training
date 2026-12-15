@@ -1,11 +1,11 @@
 # Training dashboard
 
-As of 2026-12-13. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
+As of 2026-12-15. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
 
-- Completed sessions: 24
-- Exercise entries: 186 (including 1 skipped)
-- Exercise groups: 109
-- Latest duration: ~60 min; energy good; shoulder/wrist no discomfort; RIR 0–2 for working exercises.
+- Completed sessions: 25
+- Exercise entries: 194 (including 1 skipped)
+- Exercise groups: 110
+- Latest duration: 45–60 min; energy 8/10; no shoulder/wrist pain; intermittent painless right shoulder cracking; most exercises 1–3 RIR.
 
 ## Monthly frequency
 
@@ -16,7 +16,7 @@ As of 2026-12-13. Counts reflect available records, not unrecorded workouts. All
 | 2026-09 | 2 |
 | 2026-10 | 4 |
 | 2026-11 | 5 |
-| 2026-12 | 5 |
+| 2026-12 | 6 |
 
 ## Recorded weekly frequency (Monday start)
 
@@ -33,6 +33,7 @@ As of 2026-12-13. Counts reflect available records, not unrecorded workouts. All
 | 2026-11-23 | 2 |
 | 2026-11-30 | 3 |
 | 2026-12-07 | 2 |
+| 2026-12-14 | 1 |
 
 Weeks without records are unknown, not necessarily zero training.
 
