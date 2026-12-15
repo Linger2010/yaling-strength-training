@@ -1,9 +1,10 @@
 # Hypertrophy Week 3 · Dec 14–20
-All sessions are planned, not completed. Bella Vista Barbell. No bands needed. Last completed: Dec 13.
+Tuesday completed; Thursday and Saturday planned. Bella Vista Barbell. No bands needed. Last completed: Dec 15.
 **How to train:** Straight sets = finish one exercise, resting after every set. Superset = perform exercise 1, then exercise 2 with only the transition time needed; rest after the pair. Repeat the prescribed rounds. Take additional rest or switch to straight sets if recovery, technique, or equipment availability requires it. Do not train through unusual weakness or pain.
 ## Mon Dec 14 · Recovery
 - Rest from lifting; optional easy walk 10–15 min and gentle mobility.
-## Tue Dec 15 · Upper body (50–60 min)
+## Tue Dec 15 · Upper body · Completed (45–60 min)
+Actual results: 18 resistance sets, 8 min flat easy walk at approximately 3 mph. See History for full completed record. Post-workout energy 8/10, hip/glute soreness 2/10, leg soreness 1/10, cramps 1/10. No pain; intermittent right shoulder cracking on A1/A2/B2. Below is the original prescription, not actual results.
 **Focus:** Chest, back, shoulders and arms. Supported exercises minimize lower-body fatigue. Proceed only if energy improves and weakness resolves; target 3–4 RIR. If still fatigued, defer.
 ### Warm-up · 7 minutes
 - 3 minutes of easy walking, arm circles, shoulder mobility, 10 scapular retractions and light rehearsal sets of pressing and pulling.
