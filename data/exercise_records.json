@@ -2326,5 +2326,77 @@
     "status": "completed",
     "source": "actual report",
     "original_row": "| E | Flat treadmill walk | 8 min | Bodyweight |  | Approximately 3 mph, flat, easy | Approximately 0.4 mi; distance calculated, not measured. |"
+  },
+  {
+    "date": "2026-12-17",
+    "exercise": "Low box jump",
+    "sets_reps": "Unconfirmed",
+    "load": "Bodyweight (planned)",
+    "rest": "Unconfirmed",
+    "actual": "Performed; dose unconfirmed",
+    "notes": "Felt capable of more; actual sets/reps and height unconfirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A | Low box jump | Unconfirmed | Bodyweight (planned) | Felt capable of more; actual sets/reps and height unconfirmed |"
+  },
+  {
+    "date": "2026-12-17",
+    "exercise": "Kettlebell goblet squat",
+    "sets_reps": "3 × 10",
+    "load": "40 lb",
+    "rest": "Unconfirmed",
+    "actual": "40 lb",
+    "notes": "",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B | Kettlebell goblet squat | 3 × 10 | 40 lb |  |"
+  },
+  {
+    "date": "2026-12-17",
+    "exercise": "Dumbbell glute bridge",
+    "sets_reps": "3 × 15",
+    "load": "30 lb",
+    "rest": "Unconfirmed",
+    "actual": "30 lb",
+    "notes": "Easy; 40 lb KB awkward to hold",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C1 | Dumbbell glute bridge | 3 × 15 | 30 lb | Easy; 40 lb KB awkward to hold |"
+  },
+  {
+    "date": "2026-12-17",
+    "exercise": "Dumbbell RDL",
+    "sets_reps": "3 × 12",
+    "load": "25 lb each",
+    "rest": "Unconfirmed",
+    "actual": "25 lb each",
+    "notes": "",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C2 | Dumbbell RDL | 3 × 12 | 25 lb each |  |"
+  },
+  {
+    "date": "2026-12-17",
+    "exercise": "DB box step up",
+    "sets_reps": "3 × 10 each",
+    "load": "5 lb each",
+    "rest": "Unconfirmed",
+    "actual": "5 lb each",
+    "notes": "Extra set; height and reason for lower load unconfirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D1 | DB box step up | 3 × 10 each | 5 lb each | Extra set; height and reason for lower load unconfirmed |"
+  },
+  {
+    "date": "2026-12-17",
+    "exercise": "Single Leg Calf Raise",
+    "sets_reps": "3 × 15 each",
+    "load": "20 lb",
+    "rest": "Unconfirmed",
+    "actual": "20 lb",
+    "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D2 | Single Leg Calf Raise | 3 × 15 each | 20 lb | Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed |"
   }
 ]
