@@ -5,7 +5,7 @@ As of 2026-12-17. Counts reflect available records, not unrecorded workouts. All
 - Completed sessions: 26
 - Exercise entries: 200 (including 1 skipped)
 - Exercise groups: 113
-- Latest: home lower body; 15 confirmed resistance sets; power dose and duration unconfirmed; left ankle cracking during calf raises.
+- Latest: home lower body; 15 confirmed resistance sets; 3 × 4 box jumps; duration unconfirmed; left ankle cracking and slight discomfort during calf raises.
 
 ## Monthly frequency
 
