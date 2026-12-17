@@ -20,3 +20,20 @@ User feels good and has approximately 60 minutes. Supersede shortened hotel-styl
 
 ## Dec 17 plyo box adaptation
 Latest home equipment record confirms wooden 16 × 12 × 8 inch platform. Restore low box jumps 3 × 4 at 8 inches and DB box step-ups 2 × 10 each at 15 lb each, starting at 8 inches; 12-inch step-ups only if stable and controlled. Jump rating, traction and landing area must be checked; use squat jumps/reverse lunges if unsuitable. Retain 13 resistance sets, 3 power sets, 55–60 min, normal readiness and other prescriptions. Friday recovery, Saturday full body and Sunday optional Pilates reassessed and unchanged pending actual performance. Reviewed 25 historical sessions, 194 exercise records, original handoff and all 25 individual history files. No completed results changed.
+
+## Dec 17 completed and future reassessment
+### 2026-12-17 · Lower Body Hypertrophy
+- Location: Home; week 3; completed report, 15 confirmed resistance sets. Power dose unconfirmed. Pre-session felt good. Duration, rest, warm-up, cooldown, cardio, post-session readiness and RIR unconfirmed.
+| Block | Exercise | Actual sets/reps | Load | Notes |
+|---|---|---|---|---|
+| A | Low box jump | Unconfirmed | Bodyweight (planned) | Felt capable of more; actual sets/reps and height unconfirmed |
+| B | Kettlebell goblet squat | 3 × 10 | 40 lb |  |
+| C1 | Dumbbell glute bridge | 3 × 15 | 30 lb | Easy; 40 lb KB awkward to hold |
+| C2 | Dumbbell RDL | 3 × 12 | 25 lb each |  |
+| D1 | DB box step up | 3 × 10 each | 5 lb each | Extra set; height and reason for lower load unconfirmed |
+| D2 | Single Leg Calf Raise | 3 × 15 each | 20 lb | Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed |
+
+Coaching: maintain 40 lb KB squat; trial single-leg floor bridge next lower session; hold RDL pending RIR; no jump height or calf load progression until ankle symptoms clarified. Saturday retain normal plan if recovered and ankle comfortable; supported single-leg RDL and reduce lower volume if residual fatigue; avoid painful loading.
+
+
+Friday recovery; easy walking only if ankle comfortable. Saturday normal upper/full plan retained with conditional reduced lower dose and supported balance; Sunday light Pilates only if comfortable. No automatic load increase without RIR. 26 sessions, 200 exercise entries including one prior skipped and one power dose unconfirmed.
