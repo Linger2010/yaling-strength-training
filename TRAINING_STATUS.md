@@ -17,3 +17,6 @@ Gym session not performed; replace with planned 30–35 min home lower session, 
 
 ## Dec 17 corrected home plan and readiness
 User feels good and has approximately 60 minutes. Supersede shortened hotel-style plan with normal 13 resistance sets and 3 power sets using documented home equipment. Friday recovery, Saturday full body and Sunday optional Pilates reassessed and retained pending actual Thursday results; no compensatory volume. No completed results recorded. Home inventory recovered from original handoff and promoted to EQUIPMENT.md.
+
+## Dec 17 plyo box adaptation
+Latest home equipment record confirms wooden 16 × 12 × 8 inch platform. Restore low box jumps 3 × 4 at 8 inches and DB box step-ups 2 × 10 each at 15 lb each, starting at 8 inches; 12-inch step-ups only if stable and controlled. Jump rating, traction and landing area must be checked; use squat jumps/reverse lunges if unsuitable. Retain 13 resistance sets, 3 power sets, 55–60 min, normal readiness and other prescriptions. Friday recovery, Saturday full body and Sunday optional Pilates reassessed and unchanged pending actual performance. Reviewed 25 historical sessions, 194 exercise records, original handoff and all 25 individual history files. No completed results changed.
