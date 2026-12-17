@@ -29,7 +29,7 @@ No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused 
 ## Wed Dec 16 · Rest / gentle mobility
 - Optional gentle mobility 10–20 min; no demanding Pilates before leg day.
 ## Thu Dec 17 · Lower body at home · Completed
-Actual: 15 resistance sets; box jumps 3 × 4 at 8 inches, felt easy. B 3 × 10 40 lb KB; C1 3 × 15 30 lb easy; C2 3 × 12 25 lb each; D1 3 × 10 each 5 lb each; D2 3 × 15 each 20 lb, left ankle cracking and slight discomfort toward end. Original prescription below, not actual.
+Actual: 15 resistance sets; box jumps 3 × 4 at 8 inches, felt easy. B 3 × 10 40 lb KB, approx. 1–2 RIR; C1 3 × 15 30 lb easy; C2 3 × 12 25 lb each, 1–2 RIR; D1 3 × 10 each 15 lb each (corrected typo); D2 3 × 15 each 20 lb, left ankle cracking and slight discomfort toward end. Original prescription below, not actual.
 **Focus:** Normal hypertrophy, power, quads, glutes, hamstrings, calves and unilateral stability. User feels good today; target 1–2 RIR, no failure. Home dumbbells 5–30 lb, kettlebells 40/50 lb, bands, walking pad and 16 × 12 × 8 inch wooden plyo box per latest equipment record.
 ### Warm-up · 8 minutes
 - Walking pad 3 min easy; 10 leg swings each, 10 bodyweight squats, 10 hip hinges, 8 glute bridges, 5 bodyweight step-ups each; rehearse squat with 20–25 lb.
