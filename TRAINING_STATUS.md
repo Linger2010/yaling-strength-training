@@ -11,3 +11,6 @@ Thursday target 1–2 RIR on most working sets if fully recovered; restore low b
 
 ## Full-history audit for Dec 17
 Reviewed all 194 exercise entries through Dec 15, including Shelby sessions. DB hip thrust start 40 lb, optional 45 lb only at 12 reps with at least 3 RIR; single-leg calf raise one 20 lb DB, 2 × 12–15 each. Thursday history notes now display only the latest matching exercise record; all earlier records and related variants remain part of coaching analysis. Distinguish confirmed actual loads from historical prescriptions and equipment variants.
+
+## Dec 17 schedule adaptation
+Gym session not performed; replace with planned 30–35 min home lower session, 11 resistance sets and 2 power sets. Use Dec 7 home performance to guide loads and unilateral progression. Home equipment and current readiness assumed/unconfirmed. Friday recovery, Saturday full body and Sunday optional light Pilates reassessed and retained provisionally: shorter Thursday dose supports normal Saturday readiness, but reassess after actual results, particularly unilateral soreness and shoulder response. Prior gym prescription superseded for today only; no completed history changed.
