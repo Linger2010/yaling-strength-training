@@ -40,3 +40,6 @@ Friday recovery; easy walking only if ankle comfortable. Saturday normal upper/f
 
 ## Dec 17 follow-up and Saturday time budget
 Confirmed 3 × 4 box jumps at 8 inches. Left ankle slight discomfort toward end of loaded calf raises; gym calf machine previously symptom-free. Hold loaded single-leg calf raises and jump height progression. Saturday Bella Vista Barbell 60 min with explicit block budget, 3 chest-pass sets, 15 resistance sets, 9 min conditional bike; retain normal default if recovered, reduce affected loading if symptomatic. Friday and Sunday reassessed, recovery/Pilates conditional on ankle comfort. No new RIR or duration reported.
+
+## Dec 17 additional feedback correction
+B approx. 1–2 RIR; C2 1–2 RIR; D1 15 lb each (5 lb was typo). Maintain KB 40 lb and RDL 25 lb each, step-ups 15 lb each subject to ankle comfort. Saturday normal 60-minute plan retained with conditional lower dose; Friday recovery and Sunday optional Pilates reassessed and unchanged. No extra sets or sessions.
