@@ -4,3 +4,5 @@ See original handoff for all locations and constraints. Additional photo-confirm
 
 ## Home (original handoff, Dec 12)
 Dumbbells 5, 8, 10, 15, 20, 25, 30 lb; kettlebells 40 and 50 lb; 3 resistance bands; one loop band; walking pad (flat, max 3.8 mph). Band resistance and bench availability unconfirmed. Distinguish home from hotel room equipment.
+
+- Wooden plyo box / plyometric jump platform: 16" × 12" × 8" (home gym; added Dec 17, 2026).
