@@ -29,18 +29,18 @@ No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused 
 ## Wed Dec 16 · Rest / gentle mobility
 - Optional gentle mobility 10–20 min; no demanding Pilates before leg day.
 ## Thu Dec 17 · Lower body at home (55–60 min)
-**Focus:** Normal hypertrophy, power, quads, glutes, hamstrings, calves and unilateral stability. User feels good today; target 1–2 RIR, no failure. Home dumbbells 5–30 lb, kettlebells 40/50 lb, bands and walking pad per original handoff.
+**Focus:** Normal hypertrophy, power, quads, glutes, hamstrings, calves and unilateral stability. User feels good today; target 1–2 RIR, no failure. Home dumbbells 5–30 lb, kettlebells 40/50 lb, bands, walking pad and 16 × 12 × 8 inch wooden plyo box per latest equipment record.
 ### Warm-up · 8 minutes
-- Walking pad 3 min easy; 10 leg swings each, 10 bodyweight squats, 10 hip hinges, 8 glute bridges, 5 reverse lunges each; rehearse squat with 20–25 lb.
+- Walking pad 3 min easy; 10 leg swings each, 10 bodyweight squats, 10 hip hinges, 8 glute bridges, 5 bodyweight step-ups each; rehearse squat with 20–25 lb.
 ### Block A · Power / straight sets — 3 sets
-- Squat jump — 3 × 5, bodyweight; rest 60 s after each set. Focus: Fast takeoff, soft landing, reset each rep; clear nonslip floor. Fallback: fast squat rise without leaving floor. Historical: Dec 7, 3 × 5 bodyweight.
+- Low box jump — 3 × 4, bodyweight, 8-inch box height; rest 60 s after each set. Focus: Explosive takeoff, soft two-foot landing, step down and reset. Only use a stable, nonslip, jump-rated platform with enough room for both feet; otherwise squat jumps. No height progression today. Historical: Dec 1, 3 × 4, mid-shin height.
 ### Block B · Straight sets — 3 sets
-- Goblet squat — 3 × 8–10, 40 lb kettlebell; rest 120 s after each set. Focus: Brace, controlled depth, even foot pressure. Trial 40 lb only if warm-up comfortable; fallback 30 lb DB, 10–12 reps. Historical: Dec 13, 3 × 10 at 35 lb DB; kettlebell grip differs, no exact kettlebell record.
+- Kettlebell goblet squat — 3 × 8–10, 40 lb kettlebell; rest 120 s after each set. Focus: Brace, controlled depth, even foot pressure. Trial 40 lb only if warm-up comfortable; fallback 30 lb DB, 10–12 reps. Historical: No exact kettlebell goblet squat record.
 ### Block C · Superset — 3 rounds
 - C1. Dumbbell glute bridge — 3 × 12–15, one 30 lb DB across hips. Focus: Pause 2 s at top, ribs down; if too easy use single-leg bodyweight or securely supported 40 lb KB only if comfortable. Historical: Aug 28, 4 × 15 at 30 lb+ prescribed, actual load unconfirmed.
 - C2. Dumbbell RDL — 3 × 10–12, 25 lb each; rest 120 s after each round. Focus: Hips back, soft knees, 3 s lowering, neutral spine. Try 30 lb each only if 12 reps leave at least 3 RIR and grip/technique good; fallback 20 lb each. Historical: Dec 1, 3 × 12 at 25 lb each.
 ### Block D · Superset — 2 rounds
-- D1. Dumbbell reverse lunge — 2 × 10 each, 15 lb each. Focus: Controlled step back, front foot planted, match sides; fallback 10 lb each or bodyweight. Historical: Dec 1, 3 × 10 each at 15 lb each, 1–2 RIR.
+- D1. DB box step-up — 2 × 10 each, 15 lb each. Focus: Start at 8-inch height, whole foot on platform, drive through elevated leg, minimize trailing-leg push, lower slowly, start left. Use 12 inches only if stable in that orientation and movement controlled. Fallback: 10 lb each or bodyweight; reverse lunges if platform unsuitable. Historical: Dec 5, 3 × 10 each, 15 lb each, 2–3 RIR.
 - D2. Single-leg calf raise — 2 × 12–15 each, one 20 lb DB; rest 90 s after each round. Focus: Wall support, full range, controlled lowering; progress reps first. Historical: Nov 16, 2 × 12 each at one 20 lb DB prescribed, actual load unconfirmed.
 ### Cooldown · 5–8 minutes
 - Walking pad 3–5 min easy; gentle hip flexor, hamstring and calf mobility.
