@@ -37,3 +37,6 @@ Coaching: maintain 40 lb KB squat; trial single-leg floor bridge next lower sess
 
 
 Friday recovery; easy walking only if ankle comfortable. Saturday normal upper/full plan retained with conditional reduced lower dose and supported balance; Sunday light Pilates only if comfortable. No automatic load increase without RIR. 26 sessions, 200 exercise entries including one prior skipped and one power dose unconfirmed.
+
+## Dec 17 follow-up and Saturday time budget
+Confirmed 3 × 4 box jumps at 8 inches. Left ankle slight discomfort toward end of loaded calf raises; gym calf machine previously symptom-free. Hold loaded single-leg calf raises and jump height progression. Saturday Bella Vista Barbell 60 min with explicit block budget, 3 chest-pass sets, 15 resistance sets, 9 min conditional bike; retain normal default if recovered, reduce affected loading if symptomatic. Friday and Sunday reassessed, recovery/Pilates conditional on ankle comfort. No new RIR or duration reported.
