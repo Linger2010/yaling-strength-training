@@ -43,3 +43,6 @@ Confirmed 3 × 4 box jumps at 8 inches. Left ankle slight discomfort toward end 
 
 ## Dec 17 additional feedback correction
 B approx. 1–2 RIR; C2 1–2 RIR; D1 15 lb each (5 lb was typo). Maintain KB 40 lb and RDL 25 lb each, step-ups 15 lb each subject to ankle comfort. Saturday normal 60-minute plan retained with conditional lower dose; Friday recovery and Sunday optional Pilates reassessed and unchanged. No extra sets or sessions.
+
+## Dec 17 Saturday reassessment and cardio preference
+User dislikes cardio, 9 min too long. Remove dedicated finisher; retain 3 min easy warm-up if comfortable. Add 2 low-load prone T raise sets for scapular control, longer warm-up and realistic compound setup/rest budget. 17 resistance/core sets plus 3 power sets. Goblet 35 DB default, conditional 40 trial only after 12 reps with >=3 RIR and recovered ankle/legs; KB 40 at 1–2 RIR is related but not equivalent. Bench 20 each, progress reps not 25; single-leg RDL 20 with support, no increase given balance/ankle; pulldown light trial, no exact machine record; Pallof 10, suitcase 35 with fallback 30. Friday and Sunday unchanged. No completed history changes. Cardiovascular goal can be addressed separately with preferred walking; no assumed completion.
