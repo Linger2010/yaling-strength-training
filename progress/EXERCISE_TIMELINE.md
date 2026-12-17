@@ -169,7 +169,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells |  |
 | 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left |
-| 2026-12-17 | DB box step up | 3 × 10 each | 5 lb each | 5 lb each; Extra set; height and reason for lower load unconfirmed |
+| 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; height unconfirmed |
 
 ## db deadbug
 
@@ -326,7 +326,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-12-17 | Dumbbell RDL | 3 × 12 | 25 lb each | 25 lb each |
+| 2026-12-17 | Dumbbell RDL | 3 × 12 | 25 lb each | 1–2 RIR |
 
 ## elevated goblet squat
 
@@ -461,7 +461,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-12-17 | Kettlebell goblet squat | 3 × 10 | 40 lb | 40 lb |
+| 2026-12-17 | Kettlebell goblet squat | 3 × 10 | 40 lb | Approx. 1–2 RIR |
 
 ## lateral raise
 
