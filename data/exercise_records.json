@@ -2346,7 +2346,7 @@
     "load": "40 lb",
     "rest": "Unconfirmed",
     "actual": "40 lb",
-    "notes": "",
+    "notes": "Approx. 1–2 RIR",
     "status": "completed",
     "source": "actual report",
     "original_row": "| B | Kettlebell goblet squat | 3 × 10 | 40 lb |  |"
@@ -2370,7 +2370,7 @@
     "load": "25 lb each",
     "rest": "Unconfirmed",
     "actual": "25 lb each",
-    "notes": "",
+    "notes": "1–2 RIR",
     "status": "completed",
     "source": "actual report",
     "original_row": "| C2 | Dumbbell RDL | 3 × 12 | 25 lb each |  |"
@@ -2379,10 +2379,10 @@
     "date": "2026-12-17",
     "exercise": "DB box step up",
     "sets_reps": "3 × 10 each",
-    "load": "5 lb each",
+    "load": "15 lb each",
     "rest": "Unconfirmed",
-    "actual": "5 lb each",
-    "notes": "Extra set; height and reason for lower load unconfirmed",
+    "actual": "15 lb each",
+    "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.",
     "status": "completed",
     "source": "actual report",
     "original_row": "| D1 | DB box step up | 3 × 10 each | 5 lb each | Extra set; height and reason for lower load unconfirmed |"
