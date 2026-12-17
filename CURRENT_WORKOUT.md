@@ -1,5 +1,5 @@
 # Hypertrophy Week 3 · Dec 14–20
-Tuesday completed; Thursday and Saturday planned. Thursday at home; Saturday Bella Vista Barbell. No bands needed. Last completed: Dec 15.
+Tuesday and Thursday completed; Saturday planned. Thursday at home; Saturday Bella Vista Barbell. No bands needed. Last completed: Dec 17.
 **How to train:** Straight sets = finish one exercise, resting after every set. Superset = perform exercise 1, then exercise 2 with only the transition time needed; rest after the pair. Repeat the prescribed rounds. Take additional rest or switch to straight sets if recovery, technique, or equipment availability requires it. Do not train through unusual weakness or pain.
 ## Mon Dec 14 · Recovery
 - Rest from lifting; optional easy walk 10–15 min and gentle mobility.
@@ -28,7 +28,8 @@ Alternate D1 and D2; rest 60 seconds after each pair.
 No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused deep right-shoulder aching and weakness. Stop for dizziness or painful/weak shoulder.
 ## Wed Dec 16 · Rest / gentle mobility
 - Optional gentle mobility 10–20 min; no demanding Pilates before leg day.
-## Thu Dec 17 · Lower body at home (55–60 min)
+## Thu Dec 17 · Lower body at home · Completed
+Actual: 15 resistance sets; box jumps felt easy, dose unconfirmed. B 3 × 10 40 lb KB; C1 3 × 15 30 lb easy; C2 3 × 12 25 lb each; D1 3 × 10 each 5 lb each; D2 3 × 15 each 20 lb, left ankle cracking. Original prescription below, not actual.
 **Focus:** Normal hypertrophy, power, quads, glutes, hamstrings, calves and unilateral stability. User feels good today; target 1–2 RIR, no failure. Home dumbbells 5–30 lb, kettlebells 40/50 lb, bands, walking pad and 16 × 12 × 8 inch wooden plyo box per latest equipment record.
 ### Warm-up · 8 minutes
 - Walking pad 3 min easy; 10 leg swings each, 10 bodyweight squats, 10 hip hinges, 8 glute bridges, 5 bodyweight step-ups each; rehearse squat with 20–25 lb.
@@ -45,10 +46,10 @@ No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused 
 ### Cooldown · 5–8 minutes
 - Walking pad 3–5 min easy; gentle hip flexor, hamstring and calf mobility.
 ### Coaching notes
-13 resistance sets plus 3 power sets, restoring original planned dose. No need to add volume Saturday. If readiness unexpectedly deteriorates, omit jumps and reduce sets or load; stop for pain, dizziness or unusual weakness. No completed results yet.
+13 resistance sets plus 3 power sets, restoring original planned dose. No need to add volume Saturday. If readiness unexpectedly deteriorates, omit jumps and reduce sets or load; stop for pain, dizziness or unusual weakness. See History for actual results.
 ## Fri Dec 18 · Rest
 ## Sat Dec 19 · Full body (60 min)
-**Focus:** Full-body movement patterns, consolidate recent progress, and restore a small amount of power training if recovered. Conditional on recovery from Thursday. Target 2–3 RIR.
+**Focus:** Full-body movement patterns, consolidate recent progress, and restore a small amount of power training if recovered. Conditional on recovery from Thursday's 15 resistance sets and left ankle response. Target 2–3 RIR. Normal plan if comfortable; if residual leg fatigue, reduce squat and single-leg RDL by one set each. If ankle painful, swollen or unstable, omit affected loading; seek assessment if persistent or worsening.
 ### Warm-up · 7 minutes
 - Easy walking, shoulder circles, 10 bodyweight squats, 10 hip hinges and exercise-specific warm-up sets.
 ### Block A · Power / straight sets — 2 sets
@@ -59,7 +60,7 @@ B1 then B2; rest 90–120 seconds after each pair.
 - B2. Flat DB bench press — 3 × 10, 20 lb each; rest 90–120 s after the pair. Focus: Stable shoulder blades and smooth pressing. Historical: Dec 13, 20 lb each, 3 × 10.
 ### Block C · Superset — 2 rounds + 1 pulldown set
 Complete both legs of C1, then C2; rest 90 seconds after each pair. Finish one additional C2 set after the second rest.
-- C1. Single-leg RDL — 2 × 10 each, one 20 lb DB; rest transition only after both legs. Focus: Start with your left leg. Keep hips square and match reps on both sides. Historical: Dec 13, one 20 lb DB, 2 × 10 each.
+- C1. Single-leg RDL — 2 × 10 each, one 20 lb DB; rest transition only after both legs. Focus: Start with your left leg; use fingertip support if needed and only if ankle comfortable. Keep hips square and match reps on both sides. Historical: Dec 13, one 20 lb DB, 2 × 10 each.
 - C2. Lat pulldown — 3 × 10–12, trial-set resistance; rest 90 s after the pair. Focus: Elbows toward ribs, controlled return. Establish load at 2–3 RIR. Historical: No matching bilateral lat pulldown record.
 ### Block D · Superset — 2 rounds
 Complete both sides of D1, then D2; rest 60 seconds after the pair.
@@ -68,4 +69,4 @@ Complete both sides of D1, then D2; rest 60 seconds after the pair.
 ### Cooldown · 5 minutes
 - Easy walking and comfortable full-body mobility.
 ## Sun Dec 20 · Optional light Pilates
-- 20–30 min, RPE 3–4/10, breathing, thoracic mobility, gentle core and hips; skip if sore.
+- 20–30 min, RPE 3–4/10, breathing, thoracic mobility, gentle core and hips; skip if sore or ankle symptomatic.
