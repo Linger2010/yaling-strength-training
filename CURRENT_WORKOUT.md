@@ -29,7 +29,7 @@ No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused 
 ## Wed Dec 16 · Rest / gentle mobility
 - Optional gentle mobility 10–20 min; no demanding Pilates before leg day.
 ## Thu Dec 17 · Lower body at home · Completed
-Actual: 15 resistance sets; box jumps felt easy, dose unconfirmed. B 3 × 10 40 lb KB; C1 3 × 15 30 lb easy; C2 3 × 12 25 lb each; D1 3 × 10 each 5 lb each; D2 3 × 15 each 20 lb, left ankle cracking. Original prescription below, not actual.
+Actual: 15 resistance sets; box jumps 3 × 4 at 8 inches, felt easy. B 3 × 10 40 lb KB; C1 3 × 15 30 lb easy; C2 3 × 12 25 lb each; D1 3 × 10 each 5 lb each; D2 3 × 15 each 20 lb, left ankle cracking and slight discomfort toward end. Original prescription below, not actual.
 **Focus:** Normal hypertrophy, power, quads, glutes, hamstrings, calves and unilateral stability. User feels good today; target 1–2 RIR, no failure. Home dumbbells 5–30 lb, kettlebells 40/50 lb, bands, walking pad and 16 × 12 × 8 inch wooden plyo box per latest equipment record.
 ### Warm-up · 8 minutes
 - Walking pad 3 min easy; 10 leg swings each, 10 bodyweight squats, 10 hip hinges, 8 glute bridges, 5 bodyweight step-ups each; rehearse squat with 20–25 lb.
@@ -48,25 +48,26 @@ Actual: 15 resistance sets; box jumps felt easy, dose unconfirmed. B 3 × 10 40 
 ### Coaching notes
 13 resistance sets plus 3 power sets, restoring original planned dose. No need to add volume Saturday. If readiness unexpectedly deteriorates, omit jumps and reduce sets or load; stop for pain, dizziness or unusual weakness. See History for actual results.
 ## Fri Dec 18 · Rest
-## Sat Dec 19 · Full body (60 min)
-**Focus:** Full-body movement patterns, consolidate recent progress, and restore a small amount of power training if recovered. Conditional on recovery from Thursday's 15 resistance sets and left ankle response. Target 2–3 RIR. Normal plan if comfortable; if residual leg fatigue, reduce squat and single-leg RDL by one set each. If ankle painful, swollen or unstable, omit affected loading; seek assessment if persistent or worsening.
-### Warm-up · 7 minutes
-- Easy walking, shoulder circles, 10 bodyweight squats, 10 hip hinges and exercise-specific warm-up sets.
-### Block A · Power / straight sets — 2 sets
-- Medicine-ball chest pass — 2 × 6, 8 lb bouncing ball; rest 60 s. Focus: Fast, controlled release against a suitable wall. Stop before speed declines. Only if recovered. No overhead slams with bouncing ball. Historical: Dec 13, 3 × 6 at 8 lb.
-### Block B · Superset — 3 rounds
-B1 then B2; rest 90–120 seconds after each pair.
-- B1. Goblet squat — 3 × 10–12, 35 lb; rest transition only. Focus: Aim toward 12 reps without sacrificing form or RIR. Historical: Dec 13, 35 lb, 3 × 10.
-- B2. Flat DB bench press — 3 × 10, 20 lb each; rest 90–120 s after the pair. Focus: Stable shoulder blades and smooth pressing. Historical: Dec 13, 20 lb each, 3 × 10.
-### Block C · Superset — 2 rounds + 1 pulldown set
-Complete both legs of C1, then C2; rest 90 seconds after each pair. Finish one additional C2 set after the second rest.
-- C1. Single-leg RDL — 2 × 10 each, one 20 lb DB; rest transition only after both legs. Focus: Start with your left leg; use fingertip support if needed and only if ankle comfortable. Keep hips square and match reps on both sides. Historical: Dec 13, one 20 lb DB, 2 × 10 each.
-- C2. Lat pulldown — 3 × 10–12, trial-set resistance; rest 90 s after the pair. Focus: Elbows toward ribs, controlled return. Establish load at 2–3 RIR. Historical: No matching bilateral lat pulldown record.
-### Block D · Superset — 2 rounds
-Complete both sides of D1, then D2; rest 60 seconds after the pair.
-- D1. Pallof press — 2 × 10 each, 5–10 lb; rest transition only. Focus: Maintain square hips and shoulders. Historical: Dec 5, 3 × 10 each at 5/10/10 lb.
-- D2. Suitcase carry — 2 × 30 s each, 30–35 lb; rest 60 s after the pair. Focus: Upright posture without leaning toward the weight. Historical: Dec 5, 3 × 30 s each at 30/35/35 lb.
-### Cooldown · 5 minutes
-- Easy walking and comfortable full-body mobility.
+## Sat Dec 19 · Full body at Bella Vista Barbell (60 min)
+**Focus:** Hypertrophy, upper-body power, unilateral stability and core. Target 2–3 RIR; normal plan if recovered and ankle comfortable. Time budget: warm-up 8, A 5, B 12, C 12, D 10, cardio 9, cooldown 4 minutes. Includes setup and rest; adjust cardio to actual elapsed time.
+### Warm-up · 8 minutes
+- Easy stationary bike 3 min if ankle comfortable; shoulder circles, wall slides 10, scapular retractions 10, bodyweight squat 10 and hip hinge 10 if comfortable; light press/pull rehearsal.
+### Block A · Power / straight sets — 3 sets (5 min)
+- Medicine ball chest pass — 3 × 6, 8 lb bouncing ball; rest 60 s after each set. Focus: Fast release against suitable wall, stable stance, stop before speed declines. No overhead slams. Skip if shoulder or ankle symptomatic. Historical: Dec 13, 3 × 6, 8 lb.
+### Block B · Superset — 3 rounds (12 min)
+- B1. Goblet squat — 3 × 10–12, 35 lb DB. Focus: Comfortable depth, even foot pressure, 2–3 RIR. Historical: Dec 13, 3 × 10, 35 lb DB.
+- B2. Flat DB bench press — 3 × 10–12, 20 lb each; rest 120 s after each round. Focus: Neutral grip, smooth lowering, stop for shoulder pain or weakness. Historical: Dec 13, 3 × 10, 20 lb each.
+### Block C · Superset — 2 rounds + 1 pulldown set (12 min)
+- C1. Single-leg RDL — 2 × 10 each, one 20 lb DB. Focus: Start left, fingertip support, hips square; only if ankle comfortable. Fallback: bilateral DB RDL 2 × 10 at 20 lb each if comfortable. Historical: Dec 13, 2 × 10 each, one 20 lb DB.
+- C2. Lat pulldown — 3 × 10–12, trial load at 2–3 RIR; rest 90 s after each round and extra set. Focus: Elbows toward ribs, no jerking. Historical: No matching bilateral record. Fallback: assisted neutral-grip pull-up 60 lb assistance, 3 × 6–8 if comfortable.
+### Block D · Superset — 2 rounds (10 min)
+- D1. Pallof press — 2 × 10 each, 5–10 lb. Focus: Square hips and shoulders. Historical: Dec 5, 3 × 10 each, 5/10/10 lb.
+- D2. Suitcase carry — 2 × 30 s each, 30–35 lb; rest 60 s after each round. Focus: Upright, slow steps; fallback seated core work if ankle symptomatic. Historical: Dec 5, 3 × 30 s each, 30/35/35 lb.
+### Block E · Cardio (9 min)
+- Easy/moderate stationary bike, RPE 3–4, only if ankle comfortable; adjust duration to finish near 60 min. Historical: Dec 13 bike skipped; no matching completed bike cardio record confirmed.
+### Cooldown · 4 minutes
+- Gentle chest, lat, hip and hamstring mobility; avoid provocative ankle stretching.
+### Coaching notes
+No calf raises or lower-body jumps Saturday. If residual leg fatigue, reduce squat and RDL by one set each; if ankle pain, swelling or instability, omit affected loading and seek assessment if persistent/worsening. Do not force cardio or duration if symptoms. Maintain upper-body work if comfortable; no lateral raises. Friday recovery and Sunday optional light Pilates only if comfortable.
 ## Sun Dec 20 · Optional light Pilates
 - 20–30 min, RPE 3–4/10, breathing, thoracic mobility, gentle core and hips; skip if sore or ankle symptomatic.
