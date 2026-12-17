@@ -504,7 +504,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-01 | Low box jump | 3 × 4 | Bodyweight; mid-shin to just below knee | Mid-shin (half knee height), 3 x 4 |
-| 2026-12-17 | Low box jump | Unconfirmed | Bodyweight (planned) | Performed; dose unconfirmed; Felt capable of more; actual sets/reps and height unconfirmed |
+| 2026-12-17 | Low box jump | 3 × 4 | Bodyweight, 8-inch box | Felt capable of more; confirmed |
 
 ## low plank
 
@@ -637,7 +637,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-11-16 | Single Leg Calf Raise | 2 × 12 EA | 20lb Dumbbell (Only one hand) |  |
-| 2026-12-17 | Single Leg Calf Raise | 3 × 15 each | 20 lb | 20 lb; Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed |
+| 2026-12-17 | Single Leg Calf Raise | 3 × 15 each | 20 lb | Left ankle cracking and slight discomfort toward end; right ankle good; prior gym machine symptom-free |
 
 ## single-arm db row
 
