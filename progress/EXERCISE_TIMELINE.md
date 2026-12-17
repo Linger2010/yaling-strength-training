@@ -169,6 +169,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells |  |
 | 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left |
+| 2026-12-17 | DB box step up | 3 × 10 each | 5 lb each | 5 lb each; Extra set; height and reason for lower load unconfirmed |
 
 ## db deadbug
 
@@ -315,6 +316,18 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-07-10 | Dual Dumbbell Sumo Deadlift | 3 × 8 | 20lb dumbbells |  |
 
+## dumbbell glute bridge
+
+| Date | Original exercise | Sets/reps | Recorded load | Actual report |
+|---|---|---|---|---|
+| 2026-12-17 | Dumbbell glute bridge | 3 × 15 | 30 lb | 30 lb; Easy; 40 lb KB awkward to hold |
+
+## dumbbell rdl
+
+| Date | Original exercise | Sets/reps | Recorded load | Actual report |
+|---|---|---|---|---|
+| 2026-12-17 | Dumbbell RDL | 3 × 12 | 25 lb each | 25 lb each |
+
 ## elevated goblet squat
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
@@ -444,6 +457,12 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-12-05 | Incline push-up on Smith or rack bar | 3 × 8–10 | Bodyweight; bar about hip height to start | Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking. |
 
+## kettlebell goblet squat
+
+| Date | Original exercise | Sets/reps | Recorded load | Actual report |
+|---|---|---|---|---|
+| 2026-12-17 | Kettlebell goblet squat | 3 × 10 | 40 lb | 40 lb |
+
 ## lateral raise
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
@@ -485,6 +504,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-01 | Low box jump | 3 × 4 | Bodyweight; mid-shin to just below knee | Mid-shin (half knee height), 3 x 4 |
+| 2026-12-17 | Low box jump | Unconfirmed | Bodyweight (planned) | Performed; dose unconfirmed; Felt capable of more; actual sets/reps and height unconfirmed |
 
 ## low plank
 
@@ -617,6 +637,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-11-16 | Single Leg Calf Raise | 2 × 12 EA | 20lb Dumbbell (Only one hand) |  |
+| 2026-12-17 | Single Leg Calf Raise | 3 × 15 each | 20 lb | 20 lb; Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed |
 
 ## single-arm db row
 
