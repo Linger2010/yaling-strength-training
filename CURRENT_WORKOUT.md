@@ -49,25 +49,25 @@ Actual: 15 resistance sets; box jumps 3 × 4 at 8 inches, felt easy. B 3 × 10 4
 13 resistance sets plus 3 power sets, restoring original planned dose. No need to add volume Saturday. If readiness unexpectedly deteriorates, omit jumps and reduce sets or load; stop for pain, dizziness or unusual weakness. See History for actual results.
 ## Fri Dec 18 · Rest
 ## Sat Dec 19 · Full body at Bella Vista Barbell (60 min)
-**Focus:** Hypertrophy, upper-body power, unilateral stability and core. Target 2–3 RIR; normal plan if recovered and ankle comfortable. Time budget: warm-up 8, A 5, B 12, C 12, D 10, cardio 9, cooldown 4 minutes. Includes setup and rest; adjust cardio to actual elapsed time.
-### Warm-up · 8 minutes
-- Easy stationary bike 3 min if ankle comfortable; shoulder circles, wall slides 10, scapular retractions 10, bodyweight squat 10 and hip hinge 10 if comfortable; light press/pull rehearsal.
+**Focus:** Hypertrophy, upper-body power, unilateral stability and core. Target 2–3 RIR; normal plan if recovered and ankle comfortable. Time budget: warm-up 10, A 5, B 13, C 13, D 10, E 5, cooldown 4 minutes. Includes setup and rest; estimates, not mandatory clock targets. No dedicated cardio finisher.
+### Warm-up · 10 minutes
+- Easy stationary bike 3 min if ankle comfortable; shoulder circles, wall slides 10, scapular retractions 10, bodyweight squat 10 and hip hinge 10 if comfortable; light press/pull rehearsal; wall or rack isometric external rotation 2 × 20 s each, extra right if comfortable.
 ### Block A · Power / straight sets — 3 sets (5 min)
 - Medicine ball chest pass — 3 × 6, 8 lb bouncing ball; rest 60 s after each set. Focus: Fast release against suitable wall, stable stance, stop before speed declines. No overhead slams. Skip if shoulder or ankle symptomatic. Historical: Dec 13, 3 × 6, 8 lb.
-### Block B · Superset — 3 rounds (12 min)
-- B1. Goblet squat — 3 × 10–12, 35 lb DB. Focus: Comfortable depth, even foot pressure, 2–3 RIR. Historical: Dec 13, 3 × 10, 35 lb DB.
-- B2. Flat DB bench press — 3 × 10–12, 20 lb each; rest 120 s after each round. Focus: Neutral grip, smooth lowering, stop for shoulder pain or weakness. Historical: Dec 13, 3 × 10, 20 lb each.
-### Block C · Superset — 2 rounds + 1 pulldown set (12 min)
+### Block B · Superset — 3 rounds (13 min)
+- B1. Goblet squat — 3 × 10–12, 35 lb DB; trial 40 lb for 8–10 only if first set of 12 at 35 leaves at least 3 RIR, legs recovered and ankle comfortable. Focus: Comfortable depth, even foot pressure, 2–3 RIR. Historical: Dec 13, 3 × 10, 35 lb DB.
+- B2. Flat DB bench press — 3 × 10–12, 20 lb each; no 25 lb jump this session; rest 120 s after each round. Focus: Neutral grip, smooth lowering, stop for shoulder pain or weakness. Historical: Dec 13, 3 × 10, 20 lb each.
+### Block C · Superset — 2 rounds + 1 pulldown set (13 min)
 - C1. Single-leg RDL — 2 × 10 each, one 20 lb DB. Focus: Start left, fingertip support, hips square; only if ankle comfortable. Fallback: bilateral DB RDL 2 × 10 at 20 lb each if comfortable. Historical: Dec 13, 2 × 10 each, one 20 lb DB.
-- C2. Lat pulldown — 3 × 10–12, trial load at 2–3 RIR; rest 90 s after each round and extra set. Focus: Elbows toward ribs, no jerking. Historical: No matching bilateral record. Fallback: assisted neutral-grip pull-up 60 lb assistance, 3 × 6–8 if comfortable.
+- C2. Lat pulldown — 3 × 10–12, start light (e.g. 30 lb indicated if available), adjust after rehearsal to 2 RIR; machine resistance uncalibrated; rest 90 s after each round and extra set. Focus: Elbows toward ribs, no jerking. Historical: No matching bilateral record. Fallback: assisted neutral-grip pull-up 60 lb assistance, 3 × 6–8 if comfortable.
 ### Block D · Superset — 2 rounds (10 min)
-- D1. Pallof press — 2 × 10 each, 5–10 lb. Focus: Square hips and shoulders. Historical: Dec 5, 3 × 10 each, 5/10/10 lb.
-- D2. Suitcase carry — 2 × 30 s each, 30–35 lb; rest 60 s after each round. Focus: Upright, slow steps; fallback seated core work if ankle symptomatic. Historical: Dec 5, 3 × 30 s each, 30/35/35 lb.
-### Block E · Cardio (9 min)
-- Easy/moderate stationary bike, RPE 3–4, only if ankle comfortable; adjust duration to finish near 60 min. Historical: Dec 13 bike skipped; no matching completed bike cardio record confirmed.
+- D1. Pallof press — 2 × 10 each, 10 lb; trial next increment only if 3+ RIR and no rotation. Focus: Square hips and shoulders. Historical: Dec 5, 3 × 10 each, 5/10/10 lb.
+- D2. Suitcase carry — 2 × 30 s each, 35 lb; 30 lb fallback; rest 60 s after each round. Focus: Upright, slow steps; fallback dead bug 2 × 10 each, bodyweight, if ankle symptomatic. Historical: Dec 5, 3 × 30 s each, 30/35/35 lb.
+### Block E · Straight sets — 2 sets (5 min)
+- Prone T raise — 2 × 12–15, bodyweight; rest 60 s after each set. Focus: Thumbs up, smooth motion, no shrugging; stop for shoulder pain or weakness. Historical: Dec 13, 2 × 12, bodyweight. Fallback: omit if shoulder symptomatic.
 ### Cooldown · 4 minutes
 - Gentle chest, lat, hip and hamstring mobility; avoid provocative ankle stretching.
 ### Coaching notes
-No calf raises or lower-body jumps Saturday. If residual leg fatigue, reduce squat and RDL by one set each; if ankle pain, swelling or instability, omit affected loading and seek assessment if persistent/worsening. Do not force cardio or duration if symptoms. Maintain upper-body work if comfortable; no lateral raises. Friday recovery and Sunday optional light Pilates only if comfortable.
+No calf raises or lower-body jumps Saturday. No dedicated cardio; short easy warm-up only. If finished early, use comfortable mobility or finish early; do not add filler sets. If residual leg fatigue, reduce squat and RDL by one set each; if ankle pain, swelling or instability, omit affected loading and seek assessment if persistent/worsening. Do not force cardio or duration if symptoms. Maintain upper-body work if comfortable; no lateral raises. Friday recovery and Sunday optional light Pilates only if comfortable.
 ## Sun Dec 20 · Optional light Pilates
 - 20–30 min, RPE 3–4/10, breathing, thoracic mobility, gentle core and hips; skip if sore or ankle symptomatic.
