@@ -16,3 +16,6 @@ Every completed-workout report triggers reassessment of all subsequent planned s
 
 ## Location-specific equipment check
 Before any location change or home workout, consult EQUIPMENT.md and the original handoff for the exact location inventory; do not substitute hotel-room constraints for home equipment. Preserve normal session duration unless the user gives a shorter time budget; clarify only genuinely missing constraints.
+
+## Realistic session duration
+Budget warm-up, working repetitions, rest, transitions, equipment setup, cardio and cooldown explicitly for approximately 60-minute sessions. Adjust cardio to elapsed time, never rush technique or add unnecessary resistance volume merely to fill time.
