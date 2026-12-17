@@ -14,3 +14,6 @@ Reviewed all 194 exercise entries through Dec 15, including Shelby sessions. DB 
 
 ## Dec 17 schedule adaptation
 Gym session not performed; replace with planned 30–35 min home lower session, 11 resistance sets and 2 power sets. Use Dec 7 home performance to guide loads and unilateral progression. Home equipment and current readiness assumed/unconfirmed. Friday recovery, Saturday full body and Sunday optional light Pilates reassessed and retained provisionally: shorter Thursday dose supports normal Saturday readiness, but reassess after actual results, particularly unilateral soreness and shoulder response. Prior gym prescription superseded for today only; no completed history changed.
+
+## Dec 17 corrected home plan and readiness
+User feels good and has approximately 60 minutes. Supersede shortened hotel-style plan with normal 13 resistance sets and 3 power sets using documented home equipment. Friday recovery, Saturday full body and Sunday optional Pilates reassessed and retained pending actual Thursday results; no compensatory volume. No completed results recorded. Home inventory recovered from original handoff and promoted to EQUIPMENT.md.
