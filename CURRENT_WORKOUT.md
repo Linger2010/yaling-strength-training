@@ -28,24 +28,24 @@ Alternate D1 and D2; rest 60 seconds after each pair.
 No lateral raises or explosive work Tuesday. Dec 3: 10 lb lateral raises caused deep right-shoulder aching and weakness. Stop for dizziness or painful/weak shoulder.
 ## Wed Dec 16 · Rest / gentle mobility
 - Optional gentle mobility 10–20 min; no demanding Pilates before leg day.
-## Thu Dec 17 · Lower body at home (30–35 min)
-**Focus:** Lunch-break hypertrophy, glutes, quads, hamstrings, calves, unilateral stability and power. Target 1–2 RIR on resistance sets if recovered. Backpack, stable couch, wall assumed available; no gym equipment required. Actual readiness unconfirmed.
-### Warm-up · 4 minutes
-- March 60 s, leg swings 10 each, bodyweight squats 10, hip hinges 10, glute bridges 10, reverse lunges 5 each.
-### Block A · Power / straight sets — 2 sets
-- Squat jump — 2 × 5, bodyweight; rest 60 s. Focus: Explosive takeoff, soft landing, reset each rep on clear nonslip floor. Fallback: fast squat rise without jumping. Historical: Dec 7, 3 × 5 bodyweight.
+## Thu Dec 17 · Lower body at home (55–60 min)
+**Focus:** Normal hypertrophy, power, quads, glutes, hamstrings, calves and unilateral stability. User feels good today; target 1–2 RIR, no failure. Home dumbbells 5–30 lb, kettlebells 40/50 lb, bands and walking pad per original handoff.
+### Warm-up · 8 minutes
+- Walking pad 3 min easy; 10 leg swings each, 10 bodyweight squats, 10 hip hinges, 8 glute bridges, 5 reverse lunges each; rehearse squat with 20–25 lb.
+### Block A · Power / straight sets — 3 sets
+- Squat jump — 3 × 5, bodyweight; rest 60 s after each set. Focus: Fast takeoff, soft landing, reset each rep; clear nonslip floor. Fallback: fast squat rise without leaving floor. Historical: Dec 7, 3 × 5 bodyweight.
 ### Block B · Straight sets — 3 sets
-- Bulgarian split squat (rear foot on couch) — 3 × 10–12 each, backpack approximately 5–8 lb; rest 90 s after both legs. Focus: 3 s down, 1 s pause, drive through front foot. Add backpack weight only if 12 reps leave more than 2–3 RIR. Fallback: regular split squat. Historical: Dec 7, 3 × 12 each, estimated 5–8 lb backpack, pretty hard.
-### Block C · Superset — 2 rounds
-- C1. Single-leg hip thrust (upper back on couch) — 2 × 12 each, bodyweight. Focus: Hips level, squeeze 2 s at top. Historical: Dec 7, 3 × 12 each, bodyweight, pretty hard.
-- C2. Single-leg hamstring bridge (heel on couch) — 2 × 8–10 each, bodyweight; rest 90 s after the pair. Focus: Dig heel down, hold 2 s, lower slowly. Trial reps first. Fallback: bilateral bridge. Historical: No matching single-leg record.
+- Goblet squat — 3 × 8–10, 40 lb kettlebell; rest 120 s after each set. Focus: Brace, controlled depth, even foot pressure. Trial 40 lb only if warm-up comfortable; fallback 30 lb DB, 10–12 reps. Historical: Dec 13, 3 × 10 at 35 lb DB; kettlebell grip differs, no exact kettlebell record.
+### Block C · Superset — 3 rounds
+- C1. Dumbbell glute bridge — 3 × 12–15, one 30 lb DB across hips. Focus: Pause 2 s at top, ribs down; if too easy use single-leg bodyweight or securely supported 40 lb KB only if comfortable. Historical: Aug 28, 4 × 15 at 30 lb+ prescribed, actual load unconfirmed.
+- C2. Dumbbell RDL — 3 × 10–12, 25 lb each; rest 120 s after each round. Focus: Hips back, soft knees, 3 s lowering, neutral spine. Try 30 lb each only if 12 reps leave at least 3 RIR and grip/technique good; fallback 20 lb each. Historical: Dec 1, 3 × 12 at 25 lb each.
 ### Block D · Superset — 2 rounds
-- D1. 1½-rep reverse lunge — 2 × 8–10 each, bodyweight. Focus: Lower, halfway up, lower again, stand. Historical: Dec 7, 3 × 10 each, bodyweight, a bit challenging.
-- D2. Single-leg calf raise — 2 × 15–20 each, bodyweight; rest 60 s after the pair. Focus: Wall support, 2 s squeeze, 3 s lowering; backpack if easy. Historical: Nov 16, 2 × 12 each, one 20 lb DB prescribed, actual load unconfirmed.
-### Cooldown · 2–3 minutes
-- Easy walking and gentle hip-flexor, hamstring and calf stretches.
+- D1. Dumbbell reverse lunge — 2 × 10 each, 15 lb each. Focus: Controlled step back, front foot planted, match sides; fallback 10 lb each or bodyweight. Historical: Dec 1, 3 × 10 each at 15 lb each, 1–2 RIR.
+- D2. Single-leg calf raise — 2 × 12–15 each, one 20 lb DB; rest 90 s after each round. Focus: Wall support, full range, controlled lowering; progress reps first. Historical: Nov 16, 2 × 12 each at one 20 lb DB prescribed, actual load unconfirmed.
+### Cooldown · 5–8 minutes
+- Walking pad 3–5 min easy; gentle hip flexor, hamstring and calf mobility.
 ### Coaching notes
-If short on time, complete A–C and one round of D. Do not rush rest or technique. Omit jumps and reduce dose if unexpectedly fatigued; stop for pain, dizziness or unusual weakness. No completed results yet.
+13 resistance sets plus 3 power sets, restoring original planned dose. No need to add volume Saturday. If readiness unexpectedly deteriorates, omit jumps and reduce sets or load; stop for pain, dizziness or unusual weakness. No completed results yet.
 ## Fri Dec 18 · Rest
 ## Sat Dec 19 · Full body (60 min)
 **Focus:** Full-body movement patterns, consolidate recent progress, and restore a small amount of power training if recovered. Conditional on recovery from Thursday. Target 2–3 RIR.
