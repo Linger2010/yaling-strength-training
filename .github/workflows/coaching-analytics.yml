@@ -1,0 +1,40 @@
+name: Regenerate coaching analytics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/exercise_records.json'
+      - 'data/muscle_map.json'
+      - 'CURRENT_WORKOUT.md'
+      - 'scripts/**'
+      - '.github/workflows/coaching-analytics.yml'
+permissions:
+  contents: write
+concurrency:
+  group: coaching-analytics-main
+  cancel-in-progress: false
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate and validate
+        run: |
+          node scripts/generate-exercise-progression.mjs
+          node scripts/generate-weekly-volume.mjs
+          node scripts/detect-progression.mjs
+          node scripts/validate-coaching-data.mjs
+      - name: Commit derived data only
+        run: |
+          git add data/exercise_progression.json data/weekly_muscle_volume.json data/progression_signals.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Regenerate validated coaching analytics'
+          git push origin HEAD:main
