@@ -1,0 +1,1385 @@
+{
+  "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
+  "plan_blob_sha": "4d5d075b57e9251b8d1dc1de4cc93948d920601b",
+  "weeks": {
+    "2026-07-06": {
+      "actual": {},
+      "historical_prescription": {
+        "chest": {
+          "direct": 4,
+          "indirect": 0,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "front_delts": {
+          "direct": 4,
+          "indirect": 4,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "triceps": {
+          "direct": 3,
+          "indirect": 8,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "side_delts": {
+          "direct": 0,
+          "indirect": 4,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "lats": {
+          "direct": 7,
+          "indirect": 0,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "biceps": {
+          "direct": 3,
+          "indirect": 7,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "upper_back": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "rear_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-07-07"
+          ]
+        },
+        "quads": {
+          "direct": 10,
+          "indirect": 0,
+          "dates": [
+            "2026-07-10"
+          ]
+        },
+        "glutes": {
+          "direct": 21,
+          "indirect": 0,
+          "dates": [
+            "2026-07-10"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 17,
+          "dates": [
+            "2026-07-10"
+          ]
+        },
+        "hamstrings": {
+          "direct": 7,
+          "indirect": 4,
+          "dates": [
+            "2026-07-10"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 7,
+          "dates": [
+            "2026-07-10"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 42,
+          "carry": 3
+        }
+      },
+      "unresolved": [
+        {
+          "date": "2026-07-07",
+          "exercise": "Ab crunch machine",
+          "sets_reps": "2-3 × 12",
+          "kind": "historical_prescription",
+          "reason": "set count not explicit"
+        }
+      ]
+    },
+    "2026-07-20": {
+      "actual": {},
+      "historical_prescription": {
+        "chest": {
+          "direct": 7,
+          "indirect": 0,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "front_delts": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "triceps": {
+          "direct": 3,
+          "indirect": 7,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "upper_back": {
+          "direct": 7,
+          "indirect": 3,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "lats": {
+          "direct": 4,
+          "indirect": 0,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "biceps": {
+          "direct": 0,
+          "indirect": 4,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "rear_delts": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-07-23"
+          ]
+        },
+        "side_delts": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-07-23"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 23
+        }
+      },
+      "unresolved": []
+    },
+    "2026-08-10": {
+      "actual": {},
+      "historical_prescription": {
+        "chest": {
+          "direct": 4,
+          "indirect": 0,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "front_delts": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "triceps": {
+          "direct": 0,
+          "indirect": 7,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "upper_back": {
+          "direct": 4,
+          "indirect": 6,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "lats": {
+          "direct": 7,
+          "indirect": 0,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "biceps": {
+          "direct": 3,
+          "indirect": 7,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "rear_delts": {
+          "direct": 0,
+          "indirect": 4,
+          "dates": [
+            "2026-08-13"
+          ]
+        },
+        "side_delts": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-08-13"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 20,
+          "core": 3
+        }
+      },
+      "unresolved": []
+    },
+    "2026-08-17": {
+      "actual": {},
+      "historical_prescription": {
+        "glutes": {
+          "direct": 10,
+          "indirect": 0,
+          "dates": [
+            "2026-08-18"
+          ]
+        },
+        "hamstrings": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-08-18"
+          ]
+        },
+        "quads": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-08-18"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 6,
+          "dates": [
+            "2026-08-18"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-08-18"
+          ]
+        },
+        "adductors": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-08-18"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-08-18"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 19,
+          "core": 3
+        }
+      },
+      "unresolved": []
+    },
+    "2026-08-24": {
+      "actual": {},
+      "historical_prescription": {
+        "quads": {
+          "direct": 10,
+          "indirect": 0,
+          "dates": [
+            "2026-08-24"
+          ]
+        },
+        "glutes": {
+          "direct": 21,
+          "indirect": 3,
+          "dates": [
+            "2026-08-24",
+            "2026-08-28"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 14,
+          "dates": [
+            "2026-08-24"
+          ]
+        },
+        "hamstrings": {
+          "direct": 7,
+          "indirect": 7,
+          "dates": [
+            "2026-08-24",
+            "2026-08-28"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 4,
+          "dates": [
+            "2026-08-24"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-08-24",
+            "2026-08-28"
+          ]
+        },
+        "chest": {
+          "direct": 4,
+          "indirect": 4,
+          "dates": [
+            "2026-08-26",
+            "2026-08-28"
+          ]
+        },
+        "front_delts": {
+          "direct": 9,
+          "indirect": 4,
+          "dates": [
+            "2026-08-26",
+            "2026-08-28"
+          ]
+        },
+        "triceps": {
+          "direct": 3,
+          "indirect": 10,
+          "dates": [
+            "2026-08-26",
+            "2026-08-28"
+          ]
+        },
+        "upper_back": {
+          "direct": 7,
+          "indirect": 3,
+          "dates": [
+            "2026-08-26"
+          ]
+        },
+        "lats": {
+          "direct": 8,
+          "indirect": 0,
+          "dates": [
+            "2026-08-26",
+            "2026-08-28"
+          ]
+        },
+        "biceps": {
+          "direct": 6,
+          "indirect": 4,
+          "dates": [
+            "2026-08-26",
+            "2026-08-28"
+          ]
+        },
+        "rear_delts": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-08-26"
+          ]
+        },
+        "side_delts": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-08-26"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 63,
+          "core": 6,
+          "cardio": 1
+        }
+      },
+      "unresolved": []
+    },
+    "2026-09-28": {
+      "actual": {},
+      "historical_prescription": {
+        "glutes": {
+          "direct": 22,
+          "indirect": 3,
+          "dates": [
+            "2026-09-28",
+            "2026-10-02"
+          ]
+        },
+        "hamstrings": {
+          "direct": 12,
+          "indirect": 4,
+          "dates": [
+            "2026-09-28",
+            "2026-10-02"
+          ]
+        },
+        "quads": {
+          "direct": 9,
+          "indirect": 0,
+          "dates": [
+            "2026-09-28",
+            "2026-10-02"
+          ]
+        },
+        "core": {
+          "direct": 3,
+          "indirect": 18,
+          "dates": [
+            "2026-09-28",
+            "2026-10-02"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 9,
+          "dates": [
+            "2026-09-28",
+            "2026-10-02"
+          ]
+        },
+        "chest": {
+          "direct": 9,
+          "indirect": 0,
+          "dates": [
+            "2026-09-30",
+            "2026-10-02"
+          ]
+        },
+        "front_delts": {
+          "direct": 9,
+          "indirect": 9,
+          "dates": [
+            "2026-09-30",
+            "2026-10-02"
+          ]
+        },
+        "triceps": {
+          "direct": 5,
+          "indirect": 13,
+          "dates": [
+            "2026-09-30",
+            "2026-10-02"
+          ]
+        },
+        "upper_back": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        "lats": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        "biceps": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        "rear_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        "side_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-09-30"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 46,
+          "core": 12,
+          "stability": 6,
+          "carry": 3,
+          "cardio": 1
+        }
+      },
+      "unresolved": []
+    },
+    "2026-10-26": {
+      "actual": {},
+      "historical_prescription": {
+        "quads": {
+          "direct": 14,
+          "indirect": 0,
+          "dates": [
+            "2026-10-26",
+            "2026-10-30"
+          ]
+        },
+        "glutes": {
+          "direct": 23,
+          "indirect": 3,
+          "dates": [
+            "2026-10-26",
+            "2026-10-30"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 17,
+          "dates": [
+            "2026-10-26",
+            "2026-10-30"
+          ]
+        },
+        "hamstrings": {
+          "direct": 9,
+          "indirect": 3,
+          "dates": [
+            "2026-10-26",
+            "2026-10-30"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 6,
+          "dates": [
+            "2026-10-26",
+            "2026-10-30"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-10-26"
+          ]
+        },
+        "chest": {
+          "direct": 6,
+          "indirect": 2,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "front_delts": {
+          "direct": 3,
+          "indirect": 6,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "triceps": {
+          "direct": 6,
+          "indirect": 6,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "upper_back": {
+          "direct": 9,
+          "indirect": 6,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "lats": {
+          "direct": 8,
+          "indirect": 0,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "biceps": {
+          "direct": 2,
+          "indirect": 6,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "rear_delts": {
+          "direct": 3,
+          "indirect": 6,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "side_delts": {
+          "direct": 6,
+          "indirect": 3,
+          "dates": [
+            "2026-10-28",
+            "2026-10-30"
+          ]
+        },
+        "calves": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-10-30"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 60,
+          "core": 6
+        }
+      },
+      "unresolved": []
+    },
+    "2026-11-16": {
+      "actual": {},
+      "historical_prescription": {
+        "quads": {
+          "direct": 14,
+          "indirect": 0,
+          "dates": [
+            "2026-11-16",
+            "2026-11-20"
+          ]
+        },
+        "glutes": {
+          "direct": 24,
+          "indirect": 3,
+          "dates": [
+            "2026-11-16",
+            "2026-11-20"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 20,
+          "dates": [
+            "2026-11-16",
+            "2026-11-20"
+          ]
+        },
+        "hamstrings": {
+          "direct": 9,
+          "indirect": 4,
+          "dates": [
+            "2026-11-16",
+            "2026-11-20"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 6,
+          "dates": [
+            "2026-11-16",
+            "2026-11-20"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 5,
+          "indirect": 0,
+          "dates": [
+            "2026-11-16",
+            "2026-11-20"
+          ]
+        },
+        "calves": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        "chest": {
+          "direct": 7,
+          "indirect": 3,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "front_delts": {
+          "direct": 6,
+          "indirect": 7,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "triceps": {
+          "direct": 5,
+          "indirect": 10,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "upper_back": {
+          "direct": 10,
+          "indirect": 3,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "lats": {
+          "direct": 11,
+          "indirect": 0,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "biceps": {
+          "direct": 6,
+          "indirect": 8,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "rear_delts": {
+          "direct": 2,
+          "indirect": 8,
+          "dates": [
+            "2026-11-18",
+            "2026-11-20"
+          ]
+        },
+        "side_delts": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-11-18"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 68,
+          "core": 4
+        }
+      },
+      "unresolved": []
+    },
+    "2026-11-23": {
+      "actual": {},
+      "historical_prescription": {
+        "quads": {
+          "direct": 10,
+          "indirect": 0,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "glutes": {
+          "direct": 14,
+          "indirect": 3,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 14,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "hamstrings": {
+          "direct": 7,
+          "indirect": 0,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 4,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "calves": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        "chest": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "front_delts": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "triceps": {
+          "direct": 3,
+          "indirect": 7,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "lats": {
+          "direct": 7,
+          "indirect": 0,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "biceps": {
+          "direct": 3,
+          "indirect": 7,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "upper_back": {
+          "direct": 3,
+          "indirect": 4,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "rear_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-11-26"
+          ]
+        },
+        "side_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-11-26"
+          ]
+        }
+      },
+      "planned": {},
+      "categories": {
+        "historical_prescription": {
+          "resistance": 44
+        }
+      },
+      "unresolved": []
+    },
+    "2026-11-30": {
+      "actual": {
+        "quads": {
+          "direct": 12,
+          "indirect": 0,
+          "dates": [
+            "2026-12-01",
+            "2026-12-05"
+          ]
+        },
+        "glutes": {
+          "direct": 21,
+          "indirect": 3,
+          "dates": [
+            "2026-12-01",
+            "2026-12-05"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 18,
+          "dates": [
+            "2026-12-01",
+            "2026-12-05"
+          ]
+        },
+        "hamstrings": {
+          "direct": 9,
+          "indirect": 3,
+          "dates": [
+            "2026-12-01",
+            "2026-12-05"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 6,
+          "dates": [
+            "2026-12-01",
+            "2026-12-05"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-12-01"
+          ]
+        },
+        "lats": {
+          "direct": 9,
+          "indirect": 0,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "biceps": {
+          "direct": 2,
+          "indirect": 9,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "upper_back": {
+          "direct": 9,
+          "indirect": 6,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "chest": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "front_delts": {
+          "direct": 3,
+          "indirect": 6,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "triceps": {
+          "direct": 2,
+          "indirect": 9,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "rear_delts": {
+          "direct": 3,
+          "indirect": 6,
+          "dates": [
+            "2026-12-03",
+            "2026-12-05"
+          ]
+        },
+        "side_delts": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-12-03"
+          ]
+        }
+      },
+      "historical_prescription": {},
+      "planned": {},
+      "categories": {
+        "actual": {
+          "power": 9,
+          "resistance": 54,
+          "carry": 5,
+          "core": 3
+        }
+      },
+      "unresolved": []
+    },
+    "2026-12-07": {
+      "actual": {
+        "quads": {
+          "direct": 11,
+          "indirect": 0,
+          "dates": [
+            "2026-12-07",
+            "2026-12-13"
+          ]
+        },
+        "glutes": {
+          "direct": 19,
+          "indirect": 3,
+          "dates": [
+            "2026-12-07",
+            "2026-12-13"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 16,
+          "dates": [
+            "2026-12-07",
+            "2026-12-13"
+          ]
+        },
+        "hamstrings": {
+          "direct": 8,
+          "indirect": 3,
+          "dates": [
+            "2026-12-07",
+            "2026-12-13"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 5,
+          "dates": [
+            "2026-12-07",
+            "2026-12-13"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-12-07"
+          ]
+        },
+        "chest": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "front_delts": {
+          "direct": 2,
+          "indirect": 3,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "triceps": {
+          "direct": 0,
+          "indirect": 5,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "lats": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "biceps": {
+          "direct": 0,
+          "indirect": 6,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "upper_back": {
+          "direct": 5,
+          "indirect": 3,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "rear_delts": {
+          "direct": 2,
+          "indirect": 3,
+          "dates": [
+            "2026-12-13"
+          ]
+        },
+        "side_delts": {
+          "direct": 0,
+          "indirect": 2,
+          "dates": [
+            "2026-12-13"
+          ]
+        }
+      },
+      "historical_prescription": {},
+      "planned": {},
+      "categories": {
+        "actual": {
+          "power": 6,
+          "resistance": 37,
+          "core": 2,
+          "carry": 2
+        }
+      },
+      "unresolved": []
+    },
+    "2026-12-14": {
+      "actual": {
+        "lats": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "biceps": {
+          "direct": 2,
+          "indirect": 6,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "upper_back": {
+          "direct": 5,
+          "indirect": 3,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "chest": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "front_delts": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "triceps": {
+          "direct": 2,
+          "indirect": 6,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "rear_delts": {
+          "direct": 2,
+          "indirect": 3,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "side_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-12-15"
+          ]
+        },
+        "quads": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        "glutes": {
+          "direct": 12,
+          "indirect": 0,
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 9,
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        "hamstrings": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-12-17"
+          ]
+        },
+        "calves": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-17"
+          ]
+        }
+      },
+      "historical_prescription": {},
+      "planned": {
+        "quads": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "glutes": {
+          "direct": 5,
+          "indirect": 0,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 5,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "chest": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "front_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "triceps": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "hamstrings": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 2,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "lats": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "biceps": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "upper_back": {
+          "direct": 3,
+          "indirect": 3,
+          "dates": [
+            "2026-12-19"
+          ]
+        },
+        "rear_delts": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2026-12-19"
+          ]
+        }
+      },
+      "categories": {
+        "actual": {
+          "resistance": 33,
+          "cardio": 0,
+          "power": 3
+        },
+        "planned": {
+          "power": 3,
+          "resistance": 14,
+          "core": 2,
+          "carry": 2
+        }
+      },
+      "unresolved": [
+        {
+          "date": "2026-12-15",
+          "exercise": "Flat treadmill walk",
+          "sets_reps": "8 min",
+          "kind": "actual",
+          "reason": "set count not explicit"
+        }
+      ]
+    }
+  }
+}
