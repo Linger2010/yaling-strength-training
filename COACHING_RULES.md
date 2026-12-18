@@ -22,3 +22,6 @@ Budget warm-up, working repetitions, rest, transitions, equipment setup, cardio 
 
 ## Cardio preference
 User dislikes dedicated cardio and considers 9 minutes too long. Default lifting sessions to short easy 2–3 minute warm-up and no dedicated cardio finisher unless agreed. Discuss preferred separate walking or short bouts for cardiovascular health; do not use cardio as filler or assume walks completed.
+
+## Cooldown preference
+No mandatory timed cooldown; optional brief mobility if desired. Do not pad session duration with stretching or cardio. Prefer measurable progressive resistance over unchallenging accessory work when appropriate.
