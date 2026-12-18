@@ -1,0 +1,2084 @@
+{
+  "schema_version": 1,
+  "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
+  "progression_blob_sha": "87249fc3e3202fdb9d54769cd00d01a028573749",
+  "groups": {
+    "1½-rep reverse lunge": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 171,
+          "exercise": "1½-rep reverse lunge",
+          "actual": "3 x 10 EA, a bit challenging",
+          "sets_reps": "3 × 10 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "3 x 10 EA, a bit challenging "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Ab crunch machine": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Alternating Bicep Curl": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Arnold press": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Assisted neutral-grip pull-up": {
+      "historical_count": 2,
+      "actual_count": 3,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 151,
+          "exercise": "Assisted neutral-grip pull-up",
+          "actual": "60lb assistance, all 8 reps every set",
+          "sets_reps": "3 × 8",
+          "load": null,
+          "unit": null,
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": null,
+          "feedback": "60lb assistance, all 8 reps every set"
+        },
+        {
+          "date": "2026-12-13",
+          "index": 178,
+          "exercise": "Assisted neutral-grip pull-up",
+          "actual": "60 lb assistance",
+          "sets_reps": "8/8/7",
+          "load": 60,
+          "unit": "assistance",
+          "reps": [
+            8,
+            8,
+            7
+          ],
+          "rir": null,
+          "feedback": "Final set very hard; next time 120 s rest, maintain assistance."
+        },
+        {
+          "date": "2026-12-15",
+          "index": 186,
+          "exercise": "Assisted neutral-grip pull-up",
+          "actual": "60 lb assistance",
+          "sets_reps": "3 × 8",
+          "load": 60,
+          "unit": "assistance",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": null,
+          "feedback": "Hard but a little easier than last time; painless right shoulder cracking sometimes."
+        }
+      ],
+      "comparisons": [
+        {
+          "from": "2026-12-13",
+          "to": "2026-12-15",
+          "load_change": 0,
+          "total_rep_change": 1,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
+      "flags": [
+        "performance_improvement_review",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Banded glute kickback": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Banded lateral walk": {
+      "historical_count": 1,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 173,
+          "exercise": "Banded lateral walk",
+          "actual": "Loops 5 and 7, 2 x 12 EA way, not hard",
+          "sets_reps": "2 × 12 EA way",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "Loops 5 and 7, 2 x 12 EA way, not hard "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "progression_opportunity_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Banded RDL": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 170,
+          "exercise": "Banded RDL",
+          "actual": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter",
+          "sets_reps": "3 × 15",
+          "load": null,
+          "unit": null,
+          "reps": [
+            15,
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "technique_or_equipment_review",
+        "progression_opportunity_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Barbell back squat": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Barbell incline press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Barbell RDL": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Bear plank shoulder taps": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Bent-over row (DB)": {
+      "historical_count": 3,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Box step up and balance": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Bulgarian split squat": {
+      "historical_count": 4,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Bulgarian split squat (rear foot on couch)": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 168,
+          "exercise": "Bulgarian split squat (rear foot on couch)",
+          "actual": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard",
+          "sets_reps": "3 × 12 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "effort_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Cable abductions": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Cable face pull": {
+      "historical_count": 0,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 155,
+          "exercise": "Cable face pull",
+          "actual": "10 / 15 / 15lb",
+          "sets_reps": "3 × 15",
+          "load": null,
+          "unit": null,
+          "reps": [
+            15,
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "10 / 15 / 15lb"
+        },
+        {
+          "date": "2026-12-15",
+          "index": 190,
+          "exercise": "Cable face pull",
+          "actual": "10 / 15 lb",
+          "sets_reps": "2 × 15",
+          "load": null,
+          "unit": null,
+          "reps": [
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": ""
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Chest-supported DB row": {
+      "historical_count": 2,
+      "actual_count": 3,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 153,
+          "exercise": "Chest-supported DB row",
+          "actual": "15 / 20 / 20lb",
+          "sets_reps": "3 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "15 / 20 / 20lb"
+        },
+        {
+          "date": "2026-12-13",
+          "index": 180,
+          "exercise": "Chest-supported DB row",
+          "actual": "20 lb each",
+          "sets_reps": "3 × 12",
+          "load": 20,
+          "unit": "each",
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "Maintain."
+        },
+        {
+          "date": "2026-12-15",
+          "index": 188,
+          "exercise": "Chest-supported DB row",
+          "actual": "20 lb each",
+          "sets_reps": "3 × 12",
+          "load": 20,
+          "unit": "each",
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": ""
+        }
+      ],
+      "comparisons": [
+        {
+          "from": "2026-12-13",
+          "to": "2026-12-15",
+          "load_change": 0,
+          "total_rep_change": 0,
+          "sets_change": 0,
+          "signal": "same_output",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
+      "flags": [
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Close-grip DB press": {
+      "historical_count": 4,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Cross-body hammer curl": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB box step up": {
+      "historical_count": 1,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 164,
+          "exercise": "DB box step up",
+          "actual": "As planned: 15lb, ~2–3 left",
+          "sets_reps": "3 × 10 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "As planned: 15lb, ~2–3 left"
+        },
+        {
+          "date": "2026-12-17",
+          "index": 198,
+          "exercise": "DB box step up",
+          "actual": "15 lb each",
+          "sets_reps": "3 × 10 each",
+          "load": 15,
+          "unit": "each",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB hip thrust": {
+      "historical_count": 3,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB lateral lunge": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB pullover": {
+      "historical_count": 3,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB Russian Twist": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB situp to press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB Upright row": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB Y raises standing": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB Z press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dead bug": {
+      "historical_count": 1,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 175,
+          "exercise": "Dead bug",
+          "actual": "1 set of 20 EA",
+          "sets_reps": "2 × 10 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "1 set of 20 EA "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Deadbug pullover": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dual Dumbbell Sumo Deadlift": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell Bicep Curl to press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell Deadbug": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell Floor Press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell Front Raise": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell glute bridge": {
+      "historical_count": 1,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-17",
+          "index": 196,
+          "exercise": "Dumbbell glute bridge",
+          "actual": "30 lb",
+          "sets_reps": "3 × 15",
+          "load": 30,
+          "unit": "unspecified",
+          "reps": [
+            15,
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "Easy; 40 lb KB awkward to hold"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "technique_or_equipment_review",
+        "progression_opportunity_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell hamstring curl": {
+      "historical_count": 4,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell RDL": {
+      "historical_count": 5,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 145,
+          "exercise": "Dumbbell RDL",
+          "actual": "As planned, 25lb",
+          "sets_reps": "3 × 12",
+          "load": 25,
+          "unit": "unspecified",
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "As planned, 25lb"
+        },
+        {
+          "date": "2026-12-17",
+          "index": 197,
+          "exercise": "Dumbbell RDL",
+          "actual": "25 lb each",
+          "sets_reps": "3 × 12",
+          "load": 25,
+          "unit": "each",
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "1–2 RIR"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "effort_review",
+        "limited_confirmed_history"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell reverse lunge": {
+      "historical_count": 3,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 146,
+          "exercise": "Dumbbell reverse lunge",
+          "actual": "15lb dumbbells, all sets, ~1–2 left",
+          "sets_reps": "3 × 10 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "15lb dumbbells, all sets, ~1–2 left"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell sumo squat": {
+      "historical_count": 4,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Dumbbell Tate Press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Elevated Goblet Squat": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Farmer carry": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 149,
+          "exercise": "Farmer carry",
+          "actual": "As planned, 30lb EA hand",
+          "sets_reps": "2 × 0:40",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "As planned, 30lb EA hand"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Flat DB bench press": {
+      "historical_count": 3,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-13",
+          "index": 177,
+          "exercise": "Flat DB bench press",
+          "actual": "20 lb each",
+          "sets_reps": "3 × 10",
+          "load": 20,
+          "unit": "each",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "Neutral grip; upper arms approximately level with torso."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Flat treadmill walk": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-15",
+          "index": 193,
+          "exercise": "Flat treadmill walk",
+          "actual": "Approximately 3 mph, flat, easy",
+          "sets_reps": "8 min",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "Approximately 0.4 mi; distance calculated, not measured."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Goblet squat": {
+      "historical_count": 2,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 160,
+          "exercise": "Goblet squat",
+          "actual": "As planned: 30lb, ~2–3 left",
+          "sets_reps": "3 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "As planned: 30lb, ~2–3 left"
+        },
+        {
+          "date": "2026-12-13",
+          "index": 179,
+          "exercise": "Goblet squat",
+          "actual": "35 lb",
+          "sets_reps": "3 × 10",
+          "load": 35,
+          "unit": "unspecified",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "Maintain; aim for 12 reps."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hammer curl": {
+      "historical_count": 2,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 157,
+          "exercise": "Hammer curl",
+          "actual": "15lb all sets",
+          "sets_reps": "2 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "15lb all sets"
+        },
+        {
+          "date": "2026-12-15",
+          "index": 191,
+          "exercise": "Hammer curl",
+          "actual": "15 lb each",
+          "sets_reps": "12/10",
+          "load": 15,
+          "unit": "each",
+          "reps": [
+            12,
+            10
+          ],
+          "rir": null,
+          "feedback": "Second round hard; could not complete 12 reps."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "effort_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hammer curl to press": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hamstring bridge (heels on couch)": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 172,
+          "exercise": "Hamstring bridge (heels on couch)",
+          "actual": "Two legs, 3 x 10, very easy",
+          "sets_reps": "3 × 10",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "Two legs, 3 x 10, very easy "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "progression_opportunity_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hamstring rollouts": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Heavy DB suitcase hold": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hip abduction machine": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 148,
+          "exercise": "Hip abduction machine",
+          "actual": "105lb, both sets",
+          "sets_reps": "2 × 15",
+          "load": null,
+          "unit": null,
+          "reps": [
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "105lb, both sets"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hip abductions": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hip adductions": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Hip thrust machine": {
+      "historical_count": 2,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 144,
+          "exercise": "Hip thrust machine",
+          "actual": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left",
+          "sets_reps": "3 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "In & out knee tucks": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Incline DB fly": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Incline DB press": {
+      "historical_count": 2,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 152,
+          "exercise": "Incline DB press",
+          "actual": "20lb, all 10 reps every set, ~1–2 left",
+          "sets_reps": "3 × 10",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "20lb, all 10 reps every set, ~1–2 left"
+        },
+        {
+          "date": "2026-12-15",
+          "index": 187,
+          "exercise": "Incline DB press",
+          "actual": "20 lb each",
+          "sets_reps": "3 × 10",
+          "load": 20,
+          "unit": "each",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "Painless right shoulder cracking sometimes."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Incline powerwalk": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Incline push-up on Smith or rack bar": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 163,
+          "exercise": "Incline push-up on Smith or rack bar",
+          "actual": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking.",
+          "sets_reps": "3 × 8–10",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Kettlebell goblet squat": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-17",
+          "index": 195,
+          "exercise": "Kettlebell goblet squat",
+          "actual": "40 lb",
+          "sets_reps": "3 × 10",
+          "load": 40,
+          "unit": "unspecified",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "Approx. 1–2 RIR"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "effort_review",
+        "limited_confirmed_history"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Lateral raise": {
+      "historical_count": 5,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 156,
+          "exercise": "Lateral raise",
+          "actual": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder)",
+          "sets_reps": "3 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder)"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "symptom_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Leg curl machine": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 147,
+          "exercise": "Leg curl machine",
+          "actual": "30 / 30 / 35lb, ~1–2 left",
+          "sets_reps": "3 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "30 / 30 / 35lb, ~1–2 left"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Leg extension": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Leg Press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Leg raise to reverse crunch": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Low box jump": {
+      "historical_count": 0,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 142,
+          "exercise": "Low box jump",
+          "actual": "Mid-shin (half knee height), 3 x 4",
+          "sets_reps": "3 × 4",
+          "load": null,
+          "unit": null,
+          "reps": [
+            4,
+            4,
+            4
+          ],
+          "rir": null,
+          "feedback": "Mid-shin (half knee height), 3 x 4"
+        },
+        {
+          "date": "2026-12-17",
+          "index": 194,
+          "exercise": "Low box jump",
+          "actual": "3 × 4 at 8 inches",
+          "sets_reps": "3 × 4",
+          "load": null,
+          "unit": null,
+          "reps": [
+            4,
+            4,
+            4
+          ],
+          "rir": null,
+          "feedback": "Felt capable of more; confirmed in follow-up"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "progression_opportunity_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Low plank": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Med ball slam": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 159,
+          "exercise": "Med ball slam",
+          "actual": "8lb ball, all sets",
+          "sets_reps": "3 × 8",
+          "load": null,
+          "unit": null,
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": null,
+          "feedback": "8lb ball, all sets"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Medicine ball chest pass": {
+      "historical_count": 0,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 150,
+          "exercise": "Med ball chest pass (to wall)",
+          "actual": "6 / 8 / 8lb ball",
+          "sets_reps": "3 × 6",
+          "load": null,
+          "unit": null,
+          "reps": [
+            6,
+            6,
+            6
+          ],
+          "rir": null,
+          "feedback": "6 / 8 / 8lb ball"
+        },
+        {
+          "date": "2026-12-13",
+          "index": 176,
+          "exercise": "Medicine ball chest pass",
+          "actual": "8 lb",
+          "sets_reps": "3 × 6",
+          "load": 8,
+          "unit": "unspecified",
+          "reps": [
+            6,
+            6,
+            6
+          ],
+          "rir": null,
+          "feedback": "Bouncing ball; substituted for slams."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Pallof press": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 165,
+          "exercise": "Pallof press",
+          "actual": "5 / 10 / 10lb, square all 10 reps",
+          "sets_reps": "3 × 10 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "5 / 10 / 10lb, square all 10 reps"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Plank DB pull through": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Prone T raises": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-13",
+          "index": 183,
+          "exercise": "Prone T raises",
+          "actual": "Bodyweight",
+          "sets_reps": "2 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "Substitute for occupied face pull cable; control, thumbs up."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Renegade Row": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Reverse fly": {
+      "historical_count": 4,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Reverse grip bent row": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Reverse grip DB chest press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Rope cable tricep pushdown": {
+      "historical_count": 1,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 158,
+          "exercise": "Rope cable tricep pushdown",
+          "actual": "10 / 15lb (2 sets)",
+          "sets_reps": "2 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "10 / 15lb (2 sets)"
+        },
+        {
+          "date": "2026-12-15",
+          "index": 192,
+          "exercise": "Rope cable tricep pushdown",
+          "actual": "15 lb",
+          "sets_reps": "2 × 12",
+          "load": 15,
+          "unit": "unspecified",
+          "reps": [
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": ""
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Seated Calf Raise": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Seated DB shoulder press": {
+      "historical_count": 4,
+      "actual_count": 3,
+      "actual": [
+        {
+          "date": "2026-12-03",
+          "index": 154,
+          "exercise": "Seated shoulder press",
+          "actual": "15lb, all 10 reps every set",
+          "sets_reps": "3 × 10",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "15lb, all 10 reps every set"
+        },
+        {
+          "date": "2026-12-13",
+          "index": 182,
+          "exercise": "Seated DB shoulder press",
+          "actual": "15/20 lb each",
+          "sets_reps": "10/10",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10
+          ],
+          "rir": [
+            1,
+            1
+          ],
+          "feedback": "1 RIR at 20 lb, no discomfort; cautiously consolidate."
+        },
+        {
+          "date": "2026-12-15",
+          "index": 189,
+          "exercise": "Seated DB shoulder press",
+          "actual": "15 lb each",
+          "sets_reps": "3 × 10",
+          "load": 15,
+          "unit": "each",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "One extra set over plan; painless right shoulder cracking sometimes."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Seated Dumbbell Around the World": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Seated Overhead Dumbbell Tricep Extension": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Side plank hip abductions": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Side-lying hip abduction": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Single arm lat pulldown": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Single Leg Calf Raise": {
+      "historical_count": 1,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-17",
+          "index": 199,
+          "exercise": "Single Leg Calf Raise",
+          "actual": "20 lb",
+          "sets_reps": "3 × 15 each",
+          "load": 20,
+          "unit": "unspecified",
+          "reps": [
+            15,
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "symptom_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Single-arm DB row": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 161,
+          "exercise": "Single-arm DB row",
+          "actual": "As planned: 20lb, ~1 left",
+          "sets_reps": "3 × 12 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "As planned: 20lb, ~1 left"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Single-leg hip thrust (upper back on couch)": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 169,
+          "exercise": "Single-leg hip thrust (upper back on couch)",
+          "actual": "3 x 12 EA, pretty hard",
+          "sets_reps": "3 × 12 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "3 x 12 EA, pretty hard "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "effort_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Single-leg RDL": {
+      "historical_count": 4,
+      "actual_count": 2,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 162,
+          "exercise": "Single-leg RDL",
+          "actual": "As planned: 20lb, ~2–3 left",
+          "sets_reps": "3 × 10 EA",
+          "load": null,
+          "unit": null,
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "As planned: 20lb, ~2–3 left"
+        },
+        {
+          "date": "2026-12-13",
+          "index": 181,
+          "exercise": "Single-leg RDL",
+          "actual": "One 20 lb DB",
+          "sets_reps": "2 × 10 each",
+          "load": 20,
+          "unit": "single_db",
+          "reps": [
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "technique_or_equipment_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Skull crusher": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Smith machine squat": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-01",
+          "index": 143,
+          "exercise": "Smith machine squat",
+          "actual": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps",
+          "sets_reps": "3 × 8",
+          "load": null,
+          "unit": null,
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": null,
+          "feedback": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Smith reverse lunge": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Squat Hold": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Squat jump": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 167,
+          "exercise": "Squat jump",
+          "actual": "As planned, 3 x 5",
+          "sets_reps": "3 × 5",
+          "load": null,
+          "unit": null,
+          "reps": [
+            5,
+            5,
+            5
+          ],
+          "rir": null,
+          "feedback": "As planned, 3 x 5 "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Squat to calf raise": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Standing Banded Abduction": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Standing EZ Bar Curl": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Standing shoulder press": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Stationary bike": {
+      "historical_count": 0,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Suitcase carry": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-05",
+          "index": 166,
+          "exercise": "Suitcase carry",
+          "actual": "30 / 35 / 35lb",
+          "sets_reps": "3 × 0:30 EA side",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "30 / 35 / 35lb"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Suitcase march": {
+      "historical_count": 1,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-13",
+          "index": 184,
+          "exercise": "Suitcase march",
+          "actual": "35 lb",
+          "sets_reps": "2 × 30 s each",
+          "load": 35,
+          "unit": "unspecified",
+          "reps": null,
+          "rir": null,
+          "feedback": "Substitute for occupied Pallof cable; upright, slow march."
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Suitcase RDL": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Supported Dual Row": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Tricep Kickback DB": {
+      "historical_count": 1,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Wall sit": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-07",
+          "index": 174,
+          "exercise": "Wall sit",
+          "actual": "2 x 45 s, very hard",
+          "sets_reps": "2 × 0:45",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "2 x 45 s, very hard "
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "effort_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Wide bent-over row": {
+      "historical_count": 2,
+      "actual_count": 0,
+      "actual": [],
+      "comparisons": [],
+      "flags": [
+        "historical_only"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    }
+  }
+}
