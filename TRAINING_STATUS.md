@@ -49,3 +49,7 @@ User dislikes cardio, 9 min too long. Remove dedicated finisher; retain 3 min ea
 
 ## Dec 17 Saturday refinement
 User reports Dec 13 prone T raises did not feel challenging; replace with cable face pull 3 × 12–15 at 15 lb (10 fallback), 75 s rest, 2–3 RIR. Remove formal cooldown per preference; 60 min estimate includes setup and transitions, 18 resistance/core sets plus 3 power sets. Other loads and ankle conditions unchanged; Friday and Sunday unchanged. No completed performance changes; qualitative T raise feedback retrospective.
+
+Dec 17 execution clarification: user confirms all unreported workout execution followed the original prescription. Warm-up and cooldown (including prescribed walking pad activity) completed as planned; rest A 60 s, B 120 s, C 120 s per round, D 90 s per round. Step-up height 8 inches as default prescription; actual elapsed duration and subjective feedback not inferred. Explicit actual results override prescription.
+
+No change to Saturday or Sunday plan based on execution clarification.
