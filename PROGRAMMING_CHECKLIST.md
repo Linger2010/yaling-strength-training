@@ -6,7 +6,7 @@ Applies to every workout creation, revision, substitution, reschedule, readiness
 Create a dated audit in progress/programming-audits/ for each programming interaction (unique filename, never overwrite prior audit). Record target session dates, location, trigger, source commit or blob SHAs, counts, reviewed ranges, decisions and verification evidence. Use PASS, BLOCKED, PARTIAL or N/A (with reason). Never mark PASS for merely fetching, truncated output, or relying on memory. Read in batches or compact lossless structured representations until all required material has been reviewed. No silent omissions. If blocked, record the limitation and clearly label any necessary provisional decision; do not represent the plan as fully validated. Do not delay recording confirmed results. Keep audit private in training repo; no app publication.
 
 ## Gate A: Sources and readiness
-- [ ] A1 Freshly retrieve and review COACHING_RULES.md, this checklist, TRAINING_STATUS.md, CURRENT_WORKOUT.md, SCHEDULE.md, EQUIPMENT.md.
+- [ ] A1 Freshly retrieve and review COACHING_RULES.md, this checklist, EXERCISE_SELECTION.md, TRAINING_STATUS.md, CURRENT_WORKOUT.md, SCHEDULE.md, EQUIPMENT.md.
 - [ ] A2 Review complete data/sessions.json and data/exercise_records.json across all dates; record counts and blob SHAs. Distinguish actual, prescribed, skipped and unknown.
 - [ ] A3 Enumerate history/ from main; review every original note and complete archive/Yaling_Training_Handoff.md, including Shelby feedback and equipment inventories. Record filenames/count and reviewed ranges; disclose missing/truncated material.
 - [ ] A4 Verify progression index source SHA, record count and one-to-one source indices; regenerate if stale. Index supplements original history, never replaces it.
@@ -17,7 +17,7 @@ Create a dated audit in progress/programming-audits/ for each programming intera
 - [ ] B1 Define long-term, phase, weekly and session goals; justify phase transitions and split changes.
 - [ ] B2 Calculate muscle-specific weekly direct and indirect working volume, frequency and fatigue from actual completed plus planned sessions, clearly separated. Explain counting assumptions; do not count power or core as equivalent hypertrophy sets indiscriminately.
 - [ ] B3 For every proposed exercise review all comparable records and related variants; document latest exact match, longitudinal trend, RIR, technique, limiting factor, symptoms and progression opportunity. Distinguish actual loads from historical prescriptions; no false equivalence.
-- [ ] B4 For every exercise document why selected, why load/reps/sets/rest are appropriate, whether progress/maintain/reduce/substitute, and a concrete next progression trigger. Do not force increases or indefinite maintenance.
+- [ ] B4 For every exercise document why selected, why load/reps/sets/rest are appropriate, whether progress/maintain/reduce/substitute, and a concrete next progression trigger. Apply EXERCISE_SELECTION.md: compare feasible alternatives for primary slots and new/changed/problematic accessories, document selection, rejection, overlap, progression and fallback; justify retained accessories. Do not force increases or indefinite maintenance.
 - [ ] B5 Check movement/muscle coverage, complementary supersets, unilateral stability, core, power, bone health and cardiovascular goals across week. Preserve Shelby-style continuity; justify changes and avoid redundant fatigue.
 - [ ] B6 Check shoulder/wrist/ankle and other symptoms, pain-free alternatives, stop conditions and assessment advice when warranted. Normal default if expected recovered; conditional reduced dose if needed.
 - [ ] B7 Budget realistic warm-up, reps, rest, setup and transitions for approximately 60 minutes; respect short easy warm-up, no dedicated cardio finisher or timed cooldown unless agreed. No filler or rushed technique.
@@ -35,7 +35,8 @@ Create a dated audit in progress/programming-audits/ for each programming intera
 - Source snapshot and coverage: file paths, SHAs, counts, reviewed ranges:
 - Gate A statuses and evidence:
 - Gate B statuses and evidence:
-- Per-exercise decisions: exercise | comparable history/trend | latest exact record | prescription | rationale | progression trigger
+- Per-exercise decisions: exercise | comparable history/trend | latest exact record | slot and purpose | alternatives and tradeoffs | prescription and dose rationale | retain/change decision | progression and fallback trigger
+- Session movement slots, exercise order/pairing rationale, removed exercises and coverage:
 - Weekly muscle volume and counting assumptions:
 - Future sessions: date | change/retain | reason
 - Gate C statuses and evidence, commits:
