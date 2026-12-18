@@ -1,0 +1,981 @@
+{
+  "indirect_weight": 0.5,
+  "exercise_map": {
+    "Goblet squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Kettlebell goblet squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Elevated Goblet Squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Barbell back squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Smith machine squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Leg Press": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell sumo squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Squat Hold": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Wall sit": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Smith reverse lunge": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "DB lateral lunge": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Bulgarian split squat": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Bulgarian split squat (rear foot on couch)": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell reverse lunge": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "1½-rep reverse lunge": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "DB box step up": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Box step up and balance": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell RDL": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
+    "Barbell RDL": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
+    "Banded RDL": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
+    "Single-leg RDL": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
+    "Suitcase RDL": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
+    "Dual Dumbbell Sumo Deadlift": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
+    "Hip thrust machine": {
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "category": "resistance"
+    },
+    "DB hip thrust": {
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell glute bridge": {
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "category": "resistance"
+    },
+    "Single-leg hip thrust (upper back on couch)": {
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "category": "resistance"
+    },
+    "Banded glute kickback": {
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell hamstring curl": {
+      "direct": [
+        "hamstrings"
+      ],
+      "indirect": [
+        "glutes"
+      ],
+      "category": "resistance"
+    },
+    "Leg curl machine": {
+      "direct": [
+        "hamstrings"
+      ],
+      "indirect": [
+        "glutes"
+      ],
+      "category": "resistance"
+    },
+    "Hamstring rollouts": {
+      "direct": [
+        "hamstrings"
+      ],
+      "indirect": [
+        "glutes"
+      ],
+      "category": "resistance"
+    },
+    "Hamstring bridge (heels on couch)": {
+      "direct": [
+        "hamstrings"
+      ],
+      "indirect": [
+        "glutes"
+      ],
+      "category": "resistance"
+    },
+    "Leg extension": {
+      "direct": [
+        "quads"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Hip adductions": {
+      "direct": [
+        "adductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Hip abductions": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Cable abductions": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Hip abduction machine": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Banded lateral walk": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Standing Banded Abduction": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Side-lying hip abduction": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Side plank hip abductions": {
+      "direct": [
+        "hip_abductors"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Single Leg Calf Raise": {
+      "direct": [
+        "calves"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Seated Calf Raise": {
+      "direct": [
+        "calves"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Squat to calf raise": {
+      "direct": [
+        "quads",
+        "glutes",
+        "calves"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Barbell incline press": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "DB bench press": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Flat DB bench press": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Incline DB press": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell Floor Press": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Reverse grip DB chest press": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Incline push-up on Smith or rack bar": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "front_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Close-grip DB press": {
+      "direct": [
+        "triceps",
+        "chest"
+      ],
+      "indirect": [
+        "front_delts"
+      ],
+      "category": "resistance"
+    },
+    "Incline DB fly": {
+      "direct": [
+        "chest"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Arnold press": {
+      "direct": [
+        "front_delts"
+      ],
+      "indirect": [
+        "side_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Seated shoulder press": {
+      "direct": [
+        "front_delts"
+      ],
+      "indirect": [
+        "side_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Seated DB shoulder press": {
+      "direct": [
+        "front_delts"
+      ],
+      "indirect": [
+        "side_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Standing shoulder press": {
+      "direct": [
+        "front_delts"
+      ],
+      "indirect": [
+        "side_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "DB Z press": {
+      "direct": [
+        "front_delts"
+      ],
+      "indirect": [
+        "side_delts",
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Lateral raise": {
+      "direct": [
+        "side_delts"
+      ],
+      "indirect": [
+        "upper_back"
+      ],
+      "category": "resistance"
+    },
+    "DB Upright row": {
+      "direct": [
+        "side_delts"
+      ],
+      "indirect": [
+        "upper_back"
+      ],
+      "category": "resistance"
+    },
+    "Dumbbell Front Raise": {
+      "direct": [
+        "front_delts"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Reverse fly": {
+      "direct": [
+        "rear_delts",
+        "upper_back"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Cable face pull": {
+      "direct": [
+        "rear_delts",
+        "upper_back"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Prone T raises": {
+      "direct": [
+        "rear_delts",
+        "upper_back"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "DB Y raises standing": {
+      "direct": [
+        "shoulder_stability"
+      ],
+      "indirect": [],
+      "category": "stability"
+    },
+    "Seated Dumbbell Around the World": {
+      "direct": [
+        "shoulder_stability"
+      ],
+      "indirect": [],
+      "category": "stability"
+    },
+    "Assisted neutral-grip pull-up": {
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "upper_back"
+      ],
+      "category": "resistance"
+    },
+    "Single arm lat pulldown": {
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "upper_back"
+      ],
+      "category": "resistance"
+    },
+    "Lat pulldown": {
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "upper_back"
+      ],
+      "category": "resistance"
+    },
+    "Supported Dual Row": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "Chest-supported DB row": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "Bent-over row (DB)": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "Wide bent-over row": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "Reverse grip bent row": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "Single-arm DB row": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "Renegade Row": {
+      "direct": [
+        "upper_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "rear_delts"
+      ],
+      "category": "resistance"
+    },
+    "DB pullover": {
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "chest"
+      ],
+      "category": "resistance"
+    },
+    "Standing EZ Bar Curl": {
+      "direct": [
+        "biceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Alternating Bicep Curl": {
+      "direct": [
+        "biceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Hammer curl": {
+      "direct": [
+        "biceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Cross-body hammer curl": {
+      "direct": [
+        "biceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Seated Overhead Dumbbell Tricep Extension": {
+      "direct": [
+        "triceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Skull crusher": {
+      "direct": [
+        "triceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Tricep Kickback DB": {
+      "direct": [
+        "triceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Dumbbell Tate Press": {
+      "direct": [
+        "triceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Rope cable tricep pushdown": {
+      "direct": [
+        "triceps"
+      ],
+      "indirect": [],
+      "category": "resistance"
+    },
+    "Dumbbell Bicep Curl to press": {
+      "direct": [
+        "biceps",
+        "front_delts"
+      ],
+      "indirect": [
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Hammer curl to press": {
+      "direct": [
+        "biceps",
+        "front_delts"
+      ],
+      "indirect": [
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "DB situp to press": {
+      "direct": [
+        "core",
+        "front_delts"
+      ],
+      "indirect": [
+        "triceps"
+      ],
+      "category": "resistance"
+    },
+    "Ab crunch machine": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Deadbug": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Dead bug": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Deadbug pullover": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Dumbbell Deadbug": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Low plank": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "DB Russian Twist": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "In & out knee tucks": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Plank DB pull through": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Leg raise to reverse crunch": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Bear plank shoulder taps": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Pallof press": {
+      "direct": [
+        "core"
+      ],
+      "indirect": [],
+      "category": "core"
+    },
+    "Heavy DB suitcase hold": {
+      "direct": [
+        "core",
+        "grip"
+      ],
+      "indirect": [],
+      "category": "carry"
+    },
+    "Suitcase DB march": {
+      "direct": [
+        "core",
+        "grip"
+      ],
+      "indirect": [],
+      "category": "carry"
+    },
+    "Suitcase march": {
+      "direct": [
+        "core",
+        "grip"
+      ],
+      "indirect": [],
+      "category": "carry"
+    },
+    "Suitcase carry": {
+      "direct": [
+        "core",
+        "grip"
+      ],
+      "indirect": [],
+      "category": "carry"
+    },
+    "Farmer carry": {
+      "direct": [
+        "core",
+        "grip"
+      ],
+      "indirect": [],
+      "category": "carry"
+    },
+    "Low box jump": {
+      "direct": [],
+      "indirect": [],
+      "category": "power"
+    },
+    "Squat jump": {
+      "direct": [],
+      "indirect": [],
+      "category": "power"
+    },
+    "Med ball chest pass (to wall)": {
+      "direct": [],
+      "indirect": [],
+      "category": "power"
+    },
+    "Medicine ball chest pass": {
+      "direct": [],
+      "indirect": [],
+      "category": "power"
+    },
+    "Med ball slam": {
+      "direct": [],
+      "indirect": [],
+      "category": "power"
+    },
+    "Incline powerwalk": {
+      "direct": [],
+      "indirect": [],
+      "category": "cardio"
+    },
+    "Stationary bike": {
+      "direct": [],
+      "indirect": [],
+      "category": "cardio"
+    },
+    "Flat treadmill walk": {
+      "direct": [],
+      "indirect": [],
+      "category": "cardio"
+    }
+  }
+}
