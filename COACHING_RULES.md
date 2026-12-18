@@ -25,3 +25,6 @@ User dislikes dedicated cardio and considers 9 minutes too long. Default lifting
 
 ## Cooldown preference
 No mandatory timed cooldown; optional brief mobility if desired. Do not pad session duration with stretching or cardio. Prefer measurable progressive resistance over unchallenging accessory work when appropriate.
+
+## Derived exercise progression index
+Use data/exercise_progression.json as a derived lookup, not a replacement for complete original history. Regenerate after every exercise-record change using scripts/generate-exercise-progression.mjs (Node, from repository root), or equivalent deterministic generation. Verify source_blob_sha against the current exercise_records.json blob, record count and one-to-one source indices. If stale, regenerate before programming. Preserve actual vs prescribed, skipped entries, variants and original names; review alias mappings when new names appear. Latest completed is a convenience, not a progression decision. Evaluate RIR, technique, symptoms, phase and recovery independently. Do not infer exact loads from historical prescriptions.
