@@ -46,3 +46,6 @@ B approx. 1–2 RIR; C2 1–2 RIR; D1 15 lb each (5 lb was typo). Maintain KB 40
 
 ## Dec 17 Saturday reassessment and cardio preference
 User dislikes cardio, 9 min too long. Remove dedicated finisher; retain 3 min easy warm-up if comfortable. Add 2 low-load prone T raise sets for scapular control, longer warm-up and realistic compound setup/rest budget. 17 resistance/core sets plus 3 power sets. Goblet 35 DB default, conditional 40 trial only after 12 reps with >=3 RIR and recovered ankle/legs; KB 40 at 1–2 RIR is related but not equivalent. Bench 20 each, progress reps not 25; single-leg RDL 20 with support, no increase given balance/ankle; pulldown light trial, no exact machine record; Pallof 10, suitcase 35 with fallback 30. Friday and Sunday unchanged. No completed history changes. Cardiovascular goal can be addressed separately with preferred walking; no assumed completion.
+
+## Dec 17 Saturday refinement
+User reports Dec 13 prone T raises did not feel challenging; replace with cable face pull 3 × 12–15 at 15 lb (10 fallback), 75 s rest, 2–3 RIR. Remove formal cooldown per preference; 60 min estimate includes setup and transitions, 18 resistance/core sets plus 3 power sets. Other loads and ankle conditions unchanged; Friday and Sunday unchanged. No completed performance changes; qualitative T raise feedback retrospective.
