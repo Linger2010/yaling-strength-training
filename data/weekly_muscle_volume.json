@@ -1,5 +1,6 @@
 {
   "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
+  "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
   "plan_blob_sha": "4d5d075b57e9251b8d1dc1de4cc93948d920601b",
   "weeks": {
     "2026-07-06": {
@@ -427,8 +428,7 @@
       "categories": {
         "historical_prescription": {
           "resistance": 63,
-          "core": 6,
-          "cardio": 1
+          "core": 6
         }
       },
       "unresolved": []
@@ -542,8 +542,7 @@
           "resistance": 46,
           "core": 12,
           "stability": 6,
-          "carry": 3,
-          "cardio": 1
+          "carry": 3
         }
       },
       "unresolved": []
@@ -1164,7 +1163,7 @@
         "actual": {
           "power": 6,
           "resistance": 37,
-          "core": 2,
+          "core": 1,
           "carry": 2
         }
       },
@@ -1361,7 +1360,7 @@
       "categories": {
         "actual": {
           "resistance": 33,
-          "cardio": 0,
+          "cardio_minutes": 8,
           "power": 3
         },
         "planned": {
@@ -1371,15 +1370,7 @@
           "carry": 2
         }
       },
-      "unresolved": [
-        {
-          "date": "2026-12-15",
-          "exercise": "Flat treadmill walk",
-          "sets_reps": "8 min",
-          "kind": "actual",
-          "reason": "set count not explicit"
-        }
-      ]
+      "unresolved": []
     }
   }
 }
