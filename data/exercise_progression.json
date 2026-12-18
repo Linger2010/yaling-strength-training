@@ -1,0 +1,3826 @@
+{
+  "schema_version": 1,
+  "source": "data/exercise_records.json",
+  "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
+  "record_count": 200,
+  "group_count": 108,
+  "aliases": {
+    "Deadbug": "Dead bug",
+    "DB bench press": "Flat DB bench press",
+    "Med ball chest pass (to wall)": "Medicine ball chest pass",
+    "Seated shoulder press": "Seated DB shoulder press",
+    "Suitcase DB march": "Suitcase march"
+  },
+  "groups": {
+    "1½-rep reverse lunge": {
+      "history": [
+        {
+          "index": 171,
+          "date": "2026-12-07",
+          "exercise": "1½-rep reverse lunge",
+          "sets_reps": "3 × 10 EA",
+          "load": "Bodyweight",
+          "actual": "3 x 10 EA, a bit challenging",
+          "notes": "3 x 10 EA, a bit challenging | Focus: step back and lower until the back knee nearly touches, come halfway up, go back down, then stand. That's one rep. Front shin fairly upright, push through the front heel.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 171,
+        "date": "2026-12-07",
+        "exercise": "1½-rep reverse lunge",
+        "sets_reps": "3 × 10 EA",
+        "load": "Bodyweight",
+        "actual": "3 x 10 EA, a bit challenging",
+        "notes": "3 x 10 EA, a bit challenging | Focus: step back and lower until the back knee nearly touches, come halfway up, go back down, then stand. That's one rep. Front shin fairly upright, push through the front heel.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Ab crunch machine": {
+      "history": [
+        {
+          "index": 6,
+          "date": "2026-07-07",
+          "exercise": "Ab crunch machine",
+          "sets_reps": "2-3 × 12",
+          "load": "40-50lbs",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 34,
+          "date": "2026-08-18",
+          "exercise": "Ab crunch machine",
+          "sets_reps": "3 × 14",
+          "load": "40-50lb",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 34,
+        "date": "2026-08-18",
+        "exercise": "Ab crunch machine",
+        "sets_reps": "3 × 14",
+        "load": "40-50lb",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Alternating Bicep Curl": {
+      "history": [
+        {
+          "index": 27,
+          "date": "2026-08-13",
+          "exercise": "Alternating Bicep Curl",
+          "sets_reps": "3 × 10 EA side",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 27,
+        "date": "2026-08-13",
+        "exercise": "Alternating Bicep Curl",
+        "sets_reps": "3 × 10 EA side",
+        "load": "15lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Arnold press": {
+      "history": [
+        {
+          "index": 1,
+          "date": "2026-07-07",
+          "exercise": "Arnold press",
+          "sets_reps": "4 × 8",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 90,
+          "date": "2026-10-28",
+          "exercise": "Arnold press",
+          "sets_reps": "3 × 10",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 90,
+        "date": "2026-10-28",
+        "exercise": "Arnold press",
+        "sets_reps": "3 × 10",
+        "load": "15lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Assisted neutral-grip pull-up": {
+      "history": [
+        {
+          "index": 2,
+          "date": "2026-07-07",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "4 × 6-8",
+          "load": "50-60lb of resistance",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 136,
+          "date": "2026-11-26",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "4 × 6",
+          "load": "55lb",
+          "actual": null,
+          "notes": "-palms face eachother",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 151,
+          "date": "2026-12-03",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "3 × 8",
+          "load": "60lb assistance",
+          "actual": "60lb assistance, all 8 reps every set",
+          "notes": "60lb assistance, all 8 reps every set | Palms facing each other. Assistance raised to 60lb because reps went from 6 to 8.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 178,
+          "date": "2026-12-13",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "8/8/7",
+          "load": "60 lb assistance",
+          "actual": "60 lb assistance",
+          "notes": "Final set very hard; next time 120 s rest, maintain assistance.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 186,
+          "date": "2026-12-15",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "3 × 8",
+          "load": "60 lb assistance",
+          "actual": "60 lb assistance",
+          "notes": "Hard but a little easier than last time; painless right shoulder cracking sometimes.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 186,
+        "date": "2026-12-15",
+        "exercise": "Assisted neutral-grip pull-up",
+        "sets_reps": "3 × 8",
+        "load": "60 lb assistance",
+        "actual": "60 lb assistance",
+        "notes": "Hard but a little easier than last time; painless right shoulder cracking sometimes.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Banded glute kickback": {
+      "history": [
+        {
+          "index": 52,
+          "date": "2026-08-28",
+          "exercise": "Banded glute kickback",
+          "sets_reps": "3 × 15EA",
+          "load": "green band",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 52,
+        "date": "2026-08-28",
+        "exercise": "Banded glute kickback",
+        "sets_reps": "3 × 15EA",
+        "load": "green band",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Banded lateral walk": {
+      "history": [
+        {
+          "index": 38,
+          "date": "2026-08-24",
+          "exercise": "Banded lateral walk",
+          "sets_reps": "3 × 12 EA way",
+          "load": "green band",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 173,
+          "date": "2026-12-07",
+          "exercise": "Banded lateral walk",
+          "sets_reps": "2 × 12 EA way",
+          "load": "11-loop band: one foot in loop 5, the other in loop 7",
+          "actual": "Loops 5 and 7, 2 x 12 EA way, not hard",
+          "notes": "Loops 5 and 7, 2 x 12 EA way, not hard | Focus: step each foot into a loop so the band is snug with feet hip-width apart (start with loops 5 and 7; loops 5 and 6 is harder). Half squat, toes forward, push sideways with the trailing hip. Never let your feet come together.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 173,
+        "date": "2026-12-07",
+        "exercise": "Banded lateral walk",
+        "sets_reps": "2 × 12 EA way",
+        "load": "11-loop band: one foot in loop 5, the other in loop 7",
+        "actual": "Loops 5 and 7, 2 x 12 EA way, not hard",
+        "notes": "Loops 5 and 7, 2 x 12 EA way, not hard | Focus: step each foot into a loop so the band is snug with feet hip-width apart (start with loops 5 and 7; loops 5 and 6 is harder). Half squat, toes forward, push sideways with the trailing hip. Never let your feet come together.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Banded RDL": {
+      "history": [
+        {
+          "index": 170,
+          "date": "2026-12-07",
+          "exercise": "Banded RDL",
+          "sets_reps": "3 × 15",
+          "load": "11-loop band: stand on loop 6, hold loops 1 and 11",
+          "actual": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter",
+          "notes": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter | Focus: feet hip-width on loop 6 (the middle), one end in each hand. Soft knees, push hips back, 3 s down to mid-shin, flat back. Stand up by squeezing glutes hard against the band; the band is hardest at the top, which matches where glutes work hardest. Too easy: hold loops 2 and 10, then 3 and 9.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 170,
+        "date": "2026-12-07",
+        "exercise": "Banded RDL",
+        "sets_reps": "3 × 15",
+        "load": "11-loop band: stand on loop 6, hold loops 1 and 11",
+        "actual": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter",
+        "notes": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter | Focus: feet hip-width on loop 6 (the middle), one end in each hand. Soft knees, push hips back, 3 s down to mid-shin, flat back. Stand up by squeezing glutes hard against the band; the band is hardest at the top, which matches where glutes work hardest. Too easy: hold loops 2 and 10, then 3 and 9.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Barbell back squat": {
+      "history": [
+        {
+          "index": 128,
+          "date": "2026-11-24",
+          "exercise": "Barbell back squat",
+          "sets_reps": "4 × 5",
+          "load": "Bar → +7.5lb each side (bar assumed 35lb)",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 128,
+        "date": "2026-11-24",
+        "exercise": "Barbell back squat",
+        "sets_reps": "4 × 5",
+        "load": "Bar → +7.5lb each side (bar assumed 35lb)",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Barbell incline press": {
+      "history": [
+        {
+          "index": 0,
+          "date": "2026-07-07",
+          "exercise": "Barbell incline press",
+          "sets_reps": "4 × 8",
+          "load": "10lb plate EA side",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 0,
+        "date": "2026-07-07",
+        "exercise": "Barbell incline press",
+        "sets_reps": "4 × 8",
+        "load": "10lb plate EA side",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Barbell RDL": {
+      "history": [
+        {
+          "index": 129,
+          "date": "2026-11-24",
+          "exercise": "Barbell RDL",
+          "sets_reps": "4 × 6",
+          "load": "35lb bar + 10→20lb each side",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 129,
+        "date": "2026-11-24",
+        "exercise": "Barbell RDL",
+        "sets_reps": "4 × 6",
+        "load": "35lb bar + 10→20lb each side",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Bear plank shoulder taps": {
+      "history": [
+        {
+          "index": 103,
+          "date": "2026-10-30",
+          "exercise": "Bear plank shoulder taps",
+          "sets_reps": "2 × 20",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "SLOW",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 103,
+        "date": "2026-10-30",
+        "exercise": "Bear plank shoulder taps",
+        "sets_reps": "2 × 20",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "SLOW",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Bent-over row (DB)": {
+      "history": [
+        {
+          "index": 22,
+          "date": "2026-08-13",
+          "exercise": "Bent-over row (DB)",
+          "sets_reps": "4 × 10",
+          "load": "15-20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 44,
+          "date": "2026-08-26",
+          "exercise": "Bent-over row (DB)",
+          "sets_reps": "4 × 10",
+          "load": "15-20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 66,
+          "date": "2026-09-30",
+          "exercise": "Bent-over row (DB)",
+          "sets_reps": "3 × 10",
+          "load": "20-25lb Dumbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 66,
+        "date": "2026-09-30",
+        "exercise": "Bent-over row (DB)",
+        "sets_reps": "3 × 10",
+        "load": "20-25lb Dumbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Box step up and balance": {
+      "history": [
+        {
+          "index": 132,
+          "date": "2026-11-24",
+          "exercise": "Box step up and balance",
+          "sets_reps": "3 × 6EA leg",
+          "load": "10lb DB each hand",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 132,
+        "date": "2026-11-24",
+        "exercise": "Box step up and balance",
+        "sets_reps": "3 × 6EA leg",
+        "load": "10lb DB each hand",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Bulgarian split squat": {
+      "history": [
+        {
+          "index": 29,
+          "date": "2026-08-18",
+          "exercise": "Bulgarian split squat",
+          "sets_reps": "3 × 10 EA leg",
+          "load": "One 15lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 58,
+          "date": "2026-09-28",
+          "exercise": "Bulgarian split squat",
+          "sets_reps": "3 × 8 each",
+          "load": "15lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 96,
+          "date": "2026-10-30",
+          "exercise": "Bulgarian split squat",
+          "sets_reps": "3 × 8EA",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 122,
+          "date": "2026-11-20",
+          "exercise": "Bulgarian split squat",
+          "sets_reps": "3 × 8EA",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 122,
+        "date": "2026-11-20",
+        "exercise": "Bulgarian split squat",
+        "sets_reps": "3 × 8EA",
+        "load": "15lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Bulgarian split squat (rear foot on couch)": {
+      "history": [
+        {
+          "index": 168,
+          "date": "2026-12-07",
+          "exercise": "Bulgarian split squat (rear foot on couch)",
+          "sets_reps": "3 × 12 EA",
+          "load": "Bodyweight; backpack if easy",
+          "actual": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard",
+          "notes": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard | Focus: back foot laces-down on the couch, front heel stays down. 3 s down, 1 s pause at the bottom, push up through the front heel. The bottom is the hardest part, so own it. Too easy: wear the backpack, pause 2–3 s at the bottom, or do 1½ reps. No band here: it goes slack at the bottom.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 168,
+        "date": "2026-12-07",
+        "exercise": "Bulgarian split squat (rear foot on couch)",
+        "sets_reps": "3 × 12 EA",
+        "load": "Bodyweight; backpack if easy",
+        "actual": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard",
+        "notes": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard | Focus: back foot laces-down on the couch, front heel stays down. 3 s down, 1 s pause at the bottom, push up through the front heel. The bottom is the hardest part, so own it. Too easy: wear the backpack, pause 2–3 s at the bottom, or do 1½ reps. No band here: it goes slack at the bottom.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Cable abductions": {
+      "history": [
+        {
+          "index": 134,
+          "date": "2026-11-24",
+          "exercise": "Cable abductions",
+          "sets_reps": "2 × 12 EA",
+          "load": "10lb",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 134,
+        "date": "2026-11-24",
+        "exercise": "Cable abductions",
+        "sets_reps": "2 × 12 EA",
+        "load": "10lb",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Cable face pull": {
+      "history": [
+        {
+          "index": 155,
+          "date": "2026-12-03",
+          "exercise": "Cable face pull",
+          "sets_reps": "3 × 15",
+          "load": "10–15lb, rope",
+          "actual": "10 / 15 / 15lb",
+          "notes": "10 / 15 / 15lb | Standing. Pulley at forehead height, rope attachment, palms facing in. Step back until arms are straight. Pull rope toward eyes, splitting the ends apart, elbows high and wide. 1 s squeeze, slow return.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 190,
+          "date": "2026-12-15",
+          "exercise": "Cable face pull",
+          "sets_reps": "2 × 15",
+          "load": "10/15 lb",
+          "actual": "10 / 15 lb",
+          "notes": "",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 190,
+        "date": "2026-12-15",
+        "exercise": "Cable face pull",
+        "sets_reps": "2 × 15",
+        "load": "10/15 lb",
+        "actual": "10 / 15 lb",
+        "notes": "",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Chest-supported DB row": {
+      "history": [
+        {
+          "index": 15,
+          "date": "2026-07-23",
+          "exercise": "Chest-supported DB row",
+          "sets_reps": "4 × 12",
+          "load": "15-20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 89,
+          "date": "2026-10-28",
+          "exercise": "Chest-supported DB row",
+          "sets_reps": "3 × 12",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 153,
+          "date": "2026-12-03",
+          "exercise": "Chest-supported DB row",
+          "sets_reps": "3 × 12",
+          "load": "15–20lb dumbbells",
+          "actual": "15 / 20 / 20lb",
+          "notes": "15 / 20 / 20lb | Lie face down on bench at 30–45°, chest on pad, feet on floor. Both arms together, palms facing in. Pull elbows back toward hips, squeeze shoulder blades, 1 s pause.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 180,
+          "date": "2026-12-13",
+          "exercise": "Chest-supported DB row",
+          "sets_reps": "3 × 12",
+          "load": "20 lb each",
+          "actual": "20 lb each",
+          "notes": "Maintain.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 188,
+          "date": "2026-12-15",
+          "exercise": "Chest-supported DB row",
+          "sets_reps": "3 × 12",
+          "load": "20 lb each",
+          "actual": "20 lb each",
+          "notes": "",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 188,
+        "date": "2026-12-15",
+        "exercise": "Chest-supported DB row",
+        "sets_reps": "3 × 12",
+        "load": "20 lb each",
+        "actual": "20 lb each",
+        "notes": "",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Close-grip DB press": {
+      "history": [
+        {
+          "index": 71,
+          "date": "2026-09-30",
+          "exercise": "Close-grip DB press",
+          "sets_reps": "2 × 12",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 74,
+          "date": "2026-10-02",
+          "exercise": "Close-grip DB press",
+          "sets_reps": "3 × 10",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 97,
+          "date": "2026-10-30",
+          "exercise": "Close-grip DB press",
+          "sets_reps": "3 × 10",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 123,
+          "date": "2026-11-20",
+          "exercise": "Close-grip DB press",
+          "sets_reps": "3 × 10",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 123,
+        "date": "2026-11-20",
+        "exercise": "Close-grip DB press",
+        "sets_reps": "3 × 10",
+        "load": "20lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Cross-body hammer curl": {
+      "history": [
+        {
+          "index": 117,
+          "date": "2026-11-18",
+          "exercise": "Cross-body hammer curl",
+          "sets_reps": "3 × 10EA",
+          "load": "10-12lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 139,
+          "date": "2026-11-26",
+          "exercise": "Cross-body hammer curl",
+          "sets_reps": "3 × 16 alt",
+          "load": "10-15lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 139,
+        "date": "2026-11-26",
+        "exercise": "Cross-body hammer curl",
+        "sets_reps": "3 × 16 alt",
+        "load": "10-15lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB box step up": {
+      "history": [
+        {
+          "index": 73,
+          "date": "2026-10-02",
+          "exercise": "DB box step up",
+          "sets_reps": "3 × 8EA",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 164,
+          "date": "2026-12-05",
+          "exercise": "DB box step up",
+          "sets_reps": "3 × 10 EA",
+          "load": "15lb dumbbells",
+          "actual": "As planned: 15lb, ~2–3 left",
+          "notes": "As planned: 15lb, ~2–3 left | ",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 198,
+          "date": "2026-12-17",
+          "exercise": "DB box step up",
+          "sets_reps": "3 × 10 each",
+          "load": "15 lb each",
+          "actual": "15 lb each",
+          "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 198,
+        "date": "2026-12-17",
+        "exercise": "DB box step up",
+        "sets_reps": "3 × 10 each",
+        "load": "15 lb each",
+        "actual": "15 lb each",
+        "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "DB hip thrust": {
+      "history": [
+        {
+          "index": 57,
+          "date": "2026-09-28",
+          "exercise": "DB hip thrust",
+          "sets_reps": "4 × 10 reps",
+          "load": "40-50lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 82,
+          "date": "2026-10-26",
+          "exercise": "DB hip thrust",
+          "sets_reps": "3 × 12",
+          "load": "35lb Dummbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 105,
+          "date": "2026-11-16",
+          "exercise": "DB hip thrust",
+          "sets_reps": "4 × 10",
+          "load": "40lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 105,
+        "date": "2026-11-16",
+        "exercise": "DB hip thrust",
+        "sets_reps": "4 × 10",
+        "load": "40lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB lateral lunge": {
+      "history": [
+        {
+          "index": 11,
+          "date": "2026-07-10",
+          "exercise": "DB lateral lunge",
+          "sets_reps": "3 × 8EA",
+          "load": "10-15lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 11,
+        "date": "2026-07-10",
+        "exercise": "DB lateral lunge",
+        "sets_reps": "3 × 8EA",
+        "load": "10-15lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB pullover": {
+      "history": [
+        {
+          "index": 51,
+          "date": "2026-08-28",
+          "exercise": "DB pullover",
+          "sets_reps": "4 × 10",
+          "load": "10lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 95,
+          "date": "2026-10-28",
+          "exercise": "DB pullover",
+          "sets_reps": "2 × 12",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 115,
+          "date": "2026-11-18",
+          "exercise": "DB pullover",
+          "sets_reps": "3 × 10",
+          "load": "15-20lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 115,
+        "date": "2026-11-18",
+        "exercise": "DB pullover",
+        "sets_reps": "3 × 10",
+        "load": "15-20lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB Russian Twist": {
+      "history": [
+        {
+          "index": 63,
+          "date": "2026-09-28",
+          "exercise": "DB Russian Twist",
+          "sets_reps": "3 × 16",
+          "load": "20lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 63,
+        "date": "2026-09-28",
+        "exercise": "DB Russian Twist",
+        "sets_reps": "3 × 16",
+        "load": "20lb dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB situp to press": {
+      "history": [
+        {
+          "index": 78,
+          "date": "2026-10-02",
+          "exercise": "DB situp to press",
+          "sets_reps": "3 × 12",
+          "load": "10-15lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 78,
+        "date": "2026-10-02",
+        "exercise": "DB situp to press",
+        "sets_reps": "3 × 12",
+        "load": "10-15lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB Upright row": {
+      "history": [
+        {
+          "index": 101,
+          "date": "2026-10-30",
+          "exercise": "DB Upright row",
+          "sets_reps": "3 × 12",
+          "load": "10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 101,
+        "date": "2026-10-30",
+        "exercise": "DB Upright row",
+        "sets_reps": "3 × 12",
+        "load": "10lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB Y raises standing": {
+      "history": [
+        {
+          "index": 76,
+          "date": "2026-10-02",
+          "exercise": "DB Y raises standing",
+          "sets_reps": "3 × 10",
+          "load": "5-8lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 76,
+        "date": "2026-10-02",
+        "exercise": "DB Y raises standing",
+        "sets_reps": "3 × 10",
+        "load": "5-8lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "DB Z press": {
+      "history": [
+        {
+          "index": 114,
+          "date": "2026-11-18",
+          "exercise": "DB Z press",
+          "sets_reps": "3 × 10",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 114,
+        "date": "2026-11-18",
+        "exercise": "DB Z press",
+        "sets_reps": "3 × 10",
+        "load": "15lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dead bug": {
+      "history": [
+        {
+          "index": 41,
+          "date": "2026-08-24",
+          "exercise": "Deadbug",
+          "sets_reps": "3 × 20",
+          "load": "5lb DBs",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 175,
+          "date": "2026-12-07",
+          "exercise": "Dead bug",
+          "sets_reps": "2 × 10 EA",
+          "load": "Bodyweight",
+          "actual": "1 set of 20 EA",
+          "notes": "1 set of 20 EA | Focus: lower back pressed into the floor the whole time. Slowly lower opposite arm and leg, breathe out as they go down. If your back lifts, shorten the reach.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 175,
+        "date": "2026-12-07",
+        "exercise": "Dead bug",
+        "sets_reps": "2 × 10 EA",
+        "load": "Bodyweight",
+        "actual": "1 set of 20 EA",
+        "notes": "1 set of 20 EA | Focus: lower back pressed into the floor the whole time. Slowly lower opposite arm and leg, breathe out as they go down. If your back lifts, shorten the reach.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Deadbug pullover": {
+      "history": [
+        {
+          "index": 26,
+          "date": "2026-08-13",
+          "exercise": "Deadbug pullover",
+          "sets_reps": "3 × 12",
+          "load": "5-10lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 68,
+          "date": "2026-09-30",
+          "exercise": "Deadbug pullover",
+          "sets_reps": "3 × 10",
+          "load": "15-20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 68,
+        "date": "2026-09-30",
+        "exercise": "Deadbug pullover",
+        "sets_reps": "3 × 10",
+        "load": "15-20lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dual Dumbbell Sumo Deadlift": {
+      "history": [
+        {
+          "index": 10,
+          "date": "2026-07-10",
+          "exercise": "Dual Dumbbell Sumo Deadlift",
+          "sets_reps": "3 × 8",
+          "load": "20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 10,
+        "date": "2026-07-10",
+        "exercise": "Dual Dumbbell Sumo Deadlift",
+        "sets_reps": "3 × 8",
+        "load": "20lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell Bicep Curl to press": {
+      "history": [
+        {
+          "index": 55,
+          "date": "2026-08-28",
+          "exercise": "Dumbbell Bicep Curl to press",
+          "sets_reps": "3 × 10",
+          "load": "15lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 55,
+        "date": "2026-08-28",
+        "exercise": "Dumbbell Bicep Curl to press",
+        "sets_reps": "3 × 10",
+        "load": "15lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell Deadbug": {
+      "history": [
+        {
+          "index": 127,
+          "date": "2026-11-20",
+          "exercise": "Dumbbell Deadbug",
+          "sets_reps": "2 × 20",
+          "load": "2.5-5lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 127,
+        "date": "2026-11-20",
+        "exercise": "Dumbbell Deadbug",
+        "sets_reps": "2 × 20",
+        "load": "2.5-5lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell Floor Press": {
+      "history": [
+        {
+          "index": 43,
+          "date": "2026-08-26",
+          "exercise": "Dumbbell Floor Press",
+          "sets_reps": "4 × 10",
+          "load": "20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 43,
+        "date": "2026-08-26",
+        "exercise": "Dumbbell Floor Press",
+        "sets_reps": "4 × 10",
+        "load": "20lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell Front Raise": {
+      "history": [
+        {
+          "index": 53,
+          "date": "2026-08-28",
+          "exercise": "Dumbbell Front Raise",
+          "sets_reps": "3 × 12",
+          "load": "5lb dumbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 53,
+        "date": "2026-08-28",
+        "exercise": "Dumbbell Front Raise",
+        "sets_reps": "3 × 12",
+        "load": "5lb dumbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell glute bridge": {
+      "history": [
+        {
+          "index": 50,
+          "date": "2026-08-28",
+          "exercise": "Dumbbell glute bridge",
+          "sets_reps": "4 × 15",
+          "load": "30lb+ dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 196,
+          "date": "2026-12-17",
+          "exercise": "Dumbbell glute bridge",
+          "sets_reps": "3 × 15",
+          "load": "30 lb",
+          "actual": "30 lb",
+          "notes": "Easy; 40 lb KB awkward to hold",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 196,
+        "date": "2026-12-17",
+        "exercise": "Dumbbell glute bridge",
+        "sets_reps": "3 × 15",
+        "load": "30 lb",
+        "actual": "30 lb",
+        "notes": "Easy; 40 lb KB awkward to hold",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Dumbbell hamstring curl": {
+      "history": [
+        {
+          "index": 40,
+          "date": "2026-08-24",
+          "exercise": "Dumbbell hamstring curl",
+          "sets_reps": "3 × 12",
+          "load": "20lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 62,
+          "date": "2026-09-28",
+          "exercise": "Dumbbell hamstring curl",
+          "sets_reps": "3 × 10",
+          "load": "25lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 84,
+          "date": "2026-10-26",
+          "exercise": "Dumbbell hamstring curl",
+          "sets_reps": "3 × 12",
+          "load": "15-20lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 108,
+          "date": "2026-11-16",
+          "exercise": "Dumbbell hamstring curl",
+          "sets_reps": "3 × 12",
+          "load": "20lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 108,
+        "date": "2026-11-16",
+        "exercise": "Dumbbell hamstring curl",
+        "sets_reps": "3 × 12",
+        "load": "20lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell RDL": {
+      "history": [
+        {
+          "index": 8,
+          "date": "2026-07-10",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "4 × 8",
+          "load": "25lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 30,
+          "date": "2026-08-18",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "3 × 12",
+          "load": "20-25lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 36,
+          "date": "2026-08-24",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "4 × 12",
+          "load": "25lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 59,
+          "date": "2026-09-28",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "3 × 10",
+          "load": "25-30lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 81,
+          "date": "2026-10-26",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "3 × 12",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "(.3 second pause at top of rep!)",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 145,
+          "date": "2026-12-01",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "3 × 12",
+          "load": "25lb dumbbells",
+          "actual": "As planned, 25lb",
+          "notes": "As planned, 25lb | 3 s lowering",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 197,
+          "date": "2026-12-17",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "3 × 12",
+          "load": "25 lb each",
+          "actual": "25 lb each",
+          "notes": "1–2 RIR",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 197,
+        "date": "2026-12-17",
+        "exercise": "Dumbbell RDL",
+        "sets_reps": "3 × 12",
+        "load": "25 lb each",
+        "actual": "25 lb each",
+        "notes": "1–2 RIR",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Dumbbell reverse lunge": {
+      "history": [
+        {
+          "index": 37,
+          "date": "2026-08-24",
+          "exercise": "Dumbbell reverse lunge",
+          "sets_reps": "3 × 8EA",
+          "load": "15lb EA hand",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 83,
+          "date": "2026-10-26",
+          "exercise": "Dumbbell reverse lunge",
+          "sets_reps": "3 × 12 each",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 106,
+          "date": "2026-11-16",
+          "exercise": "Dumbbell reverse lunge",
+          "sets_reps": "3 × 8 EA",
+          "load": "25lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 146,
+          "date": "2026-12-01",
+          "exercise": "Dumbbell reverse lunge",
+          "sets_reps": "3 × 10 EA",
+          "load": "15–20lb dumbbells",
+          "actual": "15lb dumbbells, all sets, ~1–2 left",
+          "notes": "15lb dumbbells, all sets, ~1–2 left | ",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 146,
+        "date": "2026-12-01",
+        "exercise": "Dumbbell reverse lunge",
+        "sets_reps": "3 × 10 EA",
+        "load": "15–20lb dumbbells",
+        "actual": "15lb dumbbells, all sets, ~1–2 left",
+        "notes": "15lb dumbbells, all sets, ~1–2 left | ",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Dumbbell sumo squat": {
+      "history": [
+        {
+          "index": 39,
+          "date": "2026-08-24",
+          "exercise": "Dumbbell sumo squat",
+          "sets_reps": "3 × 12",
+          "load": "30lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 60,
+          "date": "2026-09-28",
+          "exercise": "Dumbbell sumo squat",
+          "sets_reps": "3 × 10",
+          "load": "45lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 87,
+          "date": "2026-10-26",
+          "exercise": "Dumbbell sumo squat",
+          "sets_reps": "2 × 14",
+          "load": "25lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 104,
+          "date": "2026-11-16",
+          "exercise": "Dumbbell sumo squat",
+          "sets_reps": "4 × 8",
+          "load": "40lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 104,
+        "date": "2026-11-16",
+        "exercise": "Dumbbell sumo squat",
+        "sets_reps": "4 × 8",
+        "load": "40lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Dumbbell Tate Press": {
+      "history": [
+        {
+          "index": 118,
+          "date": "2026-11-18",
+          "exercise": "Dumbbell Tate Press",
+          "sets_reps": "2 × 12",
+          "load": "5-10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 118,
+        "date": "2026-11-18",
+        "exercise": "Dumbbell Tate Press",
+        "sets_reps": "2 × 12",
+        "load": "5-10lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Elevated Goblet Squat": {
+      "history": [
+        {
+          "index": 120,
+          "date": "2026-11-20",
+          "exercise": "Elevated Goblet Squat",
+          "sets_reps": "4 × 8",
+          "load": "40lb Dumbbell",
+          "actual": null,
+          "notes": "(Elevate heels on two small dumbbells IF no plates available!)",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 120,
+        "date": "2026-11-20",
+        "exercise": "Elevated Goblet Squat",
+        "sets_reps": "4 × 8",
+        "load": "40lb Dumbbell",
+        "actual": null,
+        "notes": "(Elevate heels on two small dumbbells IF no plates available!)",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Farmer carry": {
+      "history": [
+        {
+          "index": 149,
+          "date": "2026-12-01",
+          "exercise": "Farmer carry",
+          "sets_reps": "2 × 0:40",
+          "load": "30lb dumbbells EA hand",
+          "actual": "As planned, 30lb EA hand",
+          "notes": "As planned, 30lb EA hand | Tall posture, slow steps",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 149,
+        "date": "2026-12-01",
+        "exercise": "Farmer carry",
+        "sets_reps": "2 × 0:40",
+        "load": "30lb dumbbells EA hand",
+        "actual": "As planned, 30lb EA hand",
+        "notes": "As planned, 30lb EA hand | Tall posture, slow steps",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Flat DB bench press": {
+      "history": [
+        {
+          "index": 14,
+          "date": "2026-07-23",
+          "exercise": "DB bench press",
+          "sets_reps": "4 × 10",
+          "load": "15-20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 21,
+          "date": "2026-08-13",
+          "exercise": "DB bench press",
+          "sets_reps": "4 × 8",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 65,
+          "date": "2026-09-30",
+          "exercise": "DB bench press",
+          "sets_reps": "4 × 8",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 177,
+          "date": "2026-12-13",
+          "exercise": "Flat DB bench press",
+          "sets_reps": "3 × 10",
+          "load": "20 lb each",
+          "actual": "20 lb each",
+          "notes": "Neutral grip; upper arms approximately level with torso.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 177,
+        "date": "2026-12-13",
+        "exercise": "Flat DB bench press",
+        "sets_reps": "3 × 10",
+        "load": "20 lb each",
+        "actual": "20 lb each",
+        "notes": "Neutral grip; upper arms approximately level with torso.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Flat treadmill walk": {
+      "history": [
+        {
+          "index": 193,
+          "date": "2026-12-15",
+          "exercise": "Flat treadmill walk",
+          "sets_reps": "8 min",
+          "load": "Bodyweight",
+          "actual": "Approximately 3 mph, flat, easy",
+          "notes": "Approximately 0.4 mi; distance calculated, not measured.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 193,
+        "date": "2026-12-15",
+        "exercise": "Flat treadmill walk",
+        "sets_reps": "8 min",
+        "load": "Bodyweight",
+        "actual": "Approximately 3 mph, flat, easy",
+        "notes": "Approximately 0.4 mi; distance calculated, not measured.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Goblet squat": {
+      "history": [
+        {
+          "index": 35,
+          "date": "2026-08-24",
+          "exercise": "Goblet squat",
+          "sets_reps": "4 × 12",
+          "load": "30lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 80,
+          "date": "2026-10-26",
+          "exercise": "Goblet squat",
+          "sets_reps": "3 × 15",
+          "load": "25lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 160,
+          "date": "2026-12-05",
+          "exercise": "Goblet squat",
+          "sets_reps": "3 × 12",
+          "load": "30lb dumbbell",
+          "actual": "As planned: 30lb, ~2–3 left",
+          "notes": "As planned: 30lb, ~2–3 left | ",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 179,
+          "date": "2026-12-13",
+          "exercise": "Goblet squat",
+          "sets_reps": "3 × 10",
+          "load": "35 lb",
+          "actual": "35 lb",
+          "notes": "Maintain; aim for 12 reps.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 179,
+        "date": "2026-12-13",
+        "exercise": "Goblet squat",
+        "sets_reps": "3 × 10",
+        "load": "35 lb",
+        "actual": "35 lb",
+        "notes": "Maintain; aim for 12 reps.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Hammer curl": {
+      "history": [
+        {
+          "index": 48,
+          "date": "2026-08-26",
+          "exercise": "Hammer curl",
+          "sets_reps": "3 × 10",
+          "load": "15lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 94,
+          "date": "2026-10-28",
+          "exercise": "Hammer curl",
+          "sets_reps": "2 × 12",
+          "load": "10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 157,
+          "date": "2026-12-03",
+          "exercise": "Hammer curl",
+          "sets_reps": "2 × 12",
+          "load": "12–15lb dumbbells",
+          "actual": "15lb all sets",
+          "notes": "15lb all sets | Palms facing each other the whole rep (like holding hammers). Elbows stay at your sides.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 191,
+          "date": "2026-12-15",
+          "exercise": "Hammer curl",
+          "sets_reps": "12/10",
+          "load": "15 lb each",
+          "actual": "15 lb each",
+          "notes": "Second round hard; could not complete 12 reps.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 191,
+        "date": "2026-12-15",
+        "exercise": "Hammer curl",
+        "sets_reps": "12/10",
+        "load": "15 lb each",
+        "actual": "15 lb each",
+        "notes": "Second round hard; could not complete 12 reps.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Hammer curl to press": {
+      "history": [
+        {
+          "index": 70,
+          "date": "2026-09-30",
+          "exercise": "Hammer curl to press",
+          "sets_reps": "3 × 8",
+          "load": "15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 125,
+          "date": "2026-11-20",
+          "exercise": "Hammer curl to press",
+          "sets_reps": "3 × 10",
+          "load": "15lb Dumbbells (10lb if you hit failure)",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 125,
+        "date": "2026-11-20",
+        "exercise": "Hammer curl to press",
+        "sets_reps": "3 × 10",
+        "load": "15lb Dumbbells (10lb if you hit failure)",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Hamstring bridge (heels on couch)": {
+      "history": [
+        {
+          "index": 172,
+          "date": "2026-12-07",
+          "exercise": "Hamstring bridge (heels on couch)",
+          "sets_reps": "3 × 10",
+          "load": "Bodyweight; single-leg if easy",
+          "actual": "Two legs, 3 x 10, very easy",
+          "notes": "Two legs, 3 x 10, very easy | Focus: lie on your back, heels on the couch, knees slightly bent. Dig heels down and lift hips until knees, hips and shoulders line up, 2 s hold, 3 s down. Should be felt in the back of the thighs. Too easy: one leg at a time. Replaces the hamstring curl.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 172,
+        "date": "2026-12-07",
+        "exercise": "Hamstring bridge (heels on couch)",
+        "sets_reps": "3 × 10",
+        "load": "Bodyweight; single-leg if easy",
+        "actual": "Two legs, 3 x 10, very easy",
+        "notes": "Two legs, 3 x 10, very easy | Focus: lie on your back, heels on the couch, knees slightly bent. Dig heels down and lift hips until knees, hips and shoulders line up, 2 s hold, 3 s down. Should be felt in the back of the thighs. Too easy: one leg at a time. Replaces the hamstring curl.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Hamstring rollouts": {
+      "history": [
+        {
+          "index": 131,
+          "date": "2026-11-24",
+          "exercise": "Hamstring rollouts",
+          "sets_reps": "3 × 10 reps",
+          "load": "Exercise ball",
+          "actual": null,
+          "notes": "Hands beside you for support",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 131,
+        "date": "2026-11-24",
+        "exercise": "Hamstring rollouts",
+        "sets_reps": "3 × 10 reps",
+        "load": "Exercise ball",
+        "actual": null,
+        "notes": "Hands beside you for support",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Heavy DB suitcase hold": {
+      "history": [
+        {
+          "index": 12,
+          "date": "2026-07-10",
+          "exercise": "Heavy DB suitcase hold",
+          "sets_reps": "3 × .40 EA",
+          "load": "25lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 12,
+        "date": "2026-07-10",
+        "exercise": "Heavy DB suitcase hold",
+        "sets_reps": "3 × .40 EA",
+        "load": "25lb dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Hip abduction machine": {
+      "history": [
+        {
+          "index": 148,
+          "date": "2026-12-01",
+          "exercise": "Hip abduction machine",
+          "sets_reps": "2 × 15",
+          "load": "95lb+",
+          "actual": "105lb, both sets",
+          "notes": "105lb, both sets | ",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 148,
+        "date": "2026-12-01",
+        "exercise": "Hip abduction machine",
+        "sets_reps": "2 × 15",
+        "load": "95lb+",
+        "actual": "105lb, both sets",
+        "notes": "105lb, both sets | ",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Hip abductions": {
+      "history": [
+        {
+          "index": 33,
+          "date": "2026-08-18",
+          "exercise": "Hip abductions",
+          "sets_reps": "3 × 12",
+          "load": "95lb +",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 33,
+        "date": "2026-08-18",
+        "exercise": "Hip abductions",
+        "sets_reps": "3 × 12",
+        "load": "95lb +",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Hip adductions": {
+      "history": [
+        {
+          "index": 32,
+          "date": "2026-08-18",
+          "exercise": "Hip adductions",
+          "sets_reps": "3 × 12",
+          "load": "70lb +",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 32,
+        "date": "2026-08-18",
+        "exercise": "Hip adductions",
+        "sets_reps": "3 × 12",
+        "load": "70lb +",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Hip thrust machine": {
+      "history": [
+        {
+          "index": 9,
+          "date": "2026-07-10",
+          "exercise": "Hip thrust machine",
+          "sets_reps": "4 × 8",
+          "load": "45lb plate + 10lb plate EA",
+          "actual": null,
+          "notes": "45 lb plate each side",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 28,
+          "date": "2026-08-18",
+          "exercise": "Hip thrust machine",
+          "sets_reps": "4 × 10-12",
+          "load": "35lb+ EACH side",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 144,
+          "date": "2026-12-01",
+          "exercise": "Hip thrust machine",
+          "sets_reps": "3 × 12",
+          "load": "35lb plate EA side",
+          "actual": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left",
+          "notes": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left | Starts at 35lb per side, matching what you did for 10–12 in August. 1 s squeeze at top. Go up only if 3+ reps left.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 144,
+        "date": "2026-12-01",
+        "exercise": "Hip thrust machine",
+        "sets_reps": "3 × 12",
+        "load": "35lb plate EA side",
+        "actual": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left",
+        "notes": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left | Starts at 35lb per side, matching what you did for 10–12 in August. 1 s squeeze at top. Go up only if 3+ reps left.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "In & out knee tucks": {
+      "history": [
+        {
+          "index": 64,
+          "date": "2026-09-28",
+          "exercise": "In & out knee tucks",
+          "sets_reps": "3 × 16",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "SLOW PACED / feel the burn",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 102,
+          "date": "2026-10-30",
+          "exercise": "In & out knee tucks",
+          "sets_reps": "2 × 12",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "SLOW",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 102,
+        "date": "2026-10-30",
+        "exercise": "In & out knee tucks",
+        "sets_reps": "2 × 12",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "SLOW",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Incline DB fly": {
+      "history": [
+        {
+          "index": 17,
+          "date": "2026-07-23",
+          "exercise": "Incline DB fly",
+          "sets_reps": "3 × 12",
+          "load": "5lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 141,
+          "date": "2026-11-26",
+          "exercise": "Incline DB fly",
+          "sets_reps": "2 × 12",
+          "load": "5lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 141,
+        "date": "2026-11-26",
+        "exercise": "Incline DB fly",
+        "sets_reps": "2 × 12",
+        "load": "5lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Incline DB press": {
+      "history": [
+        {
+          "index": 88,
+          "date": "2026-10-28",
+          "exercise": "Incline DB press",
+          "sets_reps": "3 × 10",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 135,
+          "date": "2026-11-26",
+          "exercise": "Incline DB press",
+          "sets_reps": "4 × 8",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 152,
+          "date": "2026-12-03",
+          "exercise": "Incline DB press",
+          "sets_reps": "3 × 10",
+          "load": "20lb dumbbells",
+          "actual": "20lb, all 10 reps every set, ~1–2 left",
+          "notes": "20lb, all 10 reps every set, ~1–2 left | Bench at 30–45° (second or third notch up). Lower to upper chest, elbows about 45° from body. Neutral grip if right wrist complains.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 187,
+          "date": "2026-12-15",
+          "exercise": "Incline DB press",
+          "sets_reps": "3 × 10",
+          "load": "20 lb each",
+          "actual": "20 lb each",
+          "notes": "Painless right shoulder cracking sometimes.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 187,
+        "date": "2026-12-15",
+        "exercise": "Incline DB press",
+        "sets_reps": "3 × 10",
+        "load": "20 lb each",
+        "actual": "20 lb each",
+        "notes": "Painless right shoulder cracking sometimes.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Incline powerwalk": {
+      "history": [
+        {
+          "index": 56,
+          "date": "2026-08-28",
+          "exercise": "Incline powerwalk",
+          "sets_reps": "1 × 10:00",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "Incline @10+; speed 3.0+",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 79,
+          "date": "2026-10-02",
+          "exercise": "Incline powerwalk",
+          "sets_reps": "1 × 10:00",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "Incline @10% +; Speed @3.0 +",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 79,
+        "date": "2026-10-02",
+        "exercise": "Incline powerwalk",
+        "sets_reps": "1 × 10:00",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "Incline @10% +; Speed @3.0 +",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Incline push-up on Smith or rack bar": {
+      "history": [
+        {
+          "index": 163,
+          "date": "2026-12-05",
+          "exercise": "Incline push-up on Smith or rack bar",
+          "sets_reps": "3 × 8–10",
+          "load": "Bodyweight; bar about hip height to start",
+          "actual": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking.",
+          "notes": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking. | Grip the bar so the wrist stays straight. Lower the bar one notch when 10 reps feel easy. Round dumbbells roll, so don't use them as handles. Skip if the right shoulder isn't fully normal and do an extra set of single-arm rows instead.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 163,
+        "date": "2026-12-05",
+        "exercise": "Incline push-up on Smith or rack bar",
+        "sets_reps": "3 × 8–10",
+        "load": "Bodyweight; bar about hip height to start",
+        "actual": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking.",
+        "notes": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking. | Grip the bar so the wrist stays straight. Lower the bar one notch when 10 reps feel easy. Round dumbbells roll, so don't use them as handles. Skip if the right shoulder isn't fully normal and do an extra set of single-arm rows instead.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Kettlebell goblet squat": {
+      "history": [
+        {
+          "index": 195,
+          "date": "2026-12-17",
+          "exercise": "Kettlebell goblet squat",
+          "sets_reps": "3 × 10",
+          "load": "40 lb",
+          "actual": "40 lb",
+          "notes": "Approx. 1–2 RIR",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 195,
+        "date": "2026-12-17",
+        "exercise": "Kettlebell goblet squat",
+        "sets_reps": "3 × 10",
+        "load": "40 lb",
+        "actual": "40 lb",
+        "notes": "Approx. 1–2 RIR",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Lateral raise": {
+      "history": [
+        {
+          "index": 19,
+          "date": "2026-07-23",
+          "exercise": "Lateral raise",
+          "sets_reps": "3 × 12",
+          "load": "5-10lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 25,
+          "date": "2026-08-13",
+          "exercise": "Lateral raise",
+          "sets_reps": "3 × 12",
+          "load": "5-10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 47,
+          "date": "2026-08-26",
+          "exercise": "Lateral raise",
+          "sets_reps": "3 × 10",
+          "load": "5-10lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 92,
+          "date": "2026-10-28",
+          "exercise": "Lateral raise",
+          "sets_reps": "3 × 12",
+          "load": "5-10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 116,
+          "date": "2026-11-18",
+          "exercise": "Lateral raise",
+          "sets_reps": "3 × 10",
+          "load": "5-8lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 156,
+          "date": "2026-12-03",
+          "exercise": "Lateral raise",
+          "sets_reps": "3 × 12",
+          "load": "8lb dumbbells",
+          "actual": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder)",
+          "notes": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder) | ",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 156,
+        "date": "2026-12-03",
+        "exercise": "Lateral raise",
+        "sets_reps": "3 × 12",
+        "load": "8lb dumbbells",
+        "actual": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder)",
+        "notes": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder) | ",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Leg curl machine": {
+      "history": [
+        {
+          "index": 147,
+          "date": "2026-12-01",
+          "exercise": "Leg curl machine",
+          "sets_reps": "3 × 12",
+          "load": "Start ~30–40lb",
+          "actual": "30 / 30 / 35lb, ~1–2 left",
+          "notes": "30 / 30 / 35lb, ~1–2 left | Pick a weight where the last 2 reps are hard",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 147,
+        "date": "2026-12-01",
+        "exercise": "Leg curl machine",
+        "sets_reps": "3 × 12",
+        "load": "Start ~30–40lb",
+        "actual": "30 / 30 / 35lb, ~1–2 left",
+        "notes": "30 / 30 / 35lb, ~1–2 left | Pick a weight where the last 2 reps are hard",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Leg extension": {
+      "history": [
+        {
+          "index": 31,
+          "date": "2026-08-18",
+          "exercise": "Leg extension",
+          "sets_reps": "3 × 12",
+          "load": "40lb",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 31,
+        "date": "2026-08-18",
+        "exercise": "Leg extension",
+        "sets_reps": "3 × 12",
+        "load": "40lb",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Leg Press": {
+      "history": [
+        {
+          "index": 130,
+          "date": "2026-11-24",
+          "exercise": "Leg Press",
+          "sets_reps": "3 × 8",
+          "load": "20lb EA side",
+          "actual": null,
+          "notes": "(Add 5lb each round if possible)",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 130,
+        "date": "2026-11-24",
+        "exercise": "Leg Press",
+        "sets_reps": "3 × 8",
+        "load": "20lb EA side",
+        "actual": null,
+        "notes": "(Add 5lb each round if possible)",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Leg raise to reverse crunch": {
+      "history": [
+        {
+          "index": 86,
+          "date": "2026-10-26",
+          "exercise": "Leg raise to reverse crunch",
+          "sets_reps": "2 × 12",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 111,
+          "date": "2026-11-16",
+          "exercise": "Leg raise to reverse crunch",
+          "sets_reps": "2 × 12",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 111,
+        "date": "2026-11-16",
+        "exercise": "Leg raise to reverse crunch",
+        "sets_reps": "2 × 12",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Low box jump": {
+      "history": [
+        {
+          "index": 142,
+          "date": "2026-12-01",
+          "exercise": "Low box jump",
+          "sets_reps": "3 × 4",
+          "load": "Bodyweight; mid-shin to just below knee",
+          "actual": "Mid-shin (half knee height), 3 x 4",
+          "notes": "Mid-shin (half knee height), 3 x 4 | Trains power: max effort every jump, low reps, full rest. If easy, raise the box instead of adding reps. Height: mid-shin (~12 in) for set 1, up to just below the knee (16–18 in) if landings stay soft; knee height is the ceiling. Land quietly in a quarter squat; if you must tuck your knees to your chest, the box is too high. Always step down. During rest: 5 slow hip airplanes EA side.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 194,
+          "date": "2026-12-17",
+          "exercise": "Low box jump",
+          "sets_reps": "3 × 4",
+          "load": "Bodyweight, 8-inch box",
+          "actual": "3 × 4 at 8 inches",
+          "notes": "Felt capable of more; confirmed in follow-up",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 194,
+        "date": "2026-12-17",
+        "exercise": "Low box jump",
+        "sets_reps": "3 × 4",
+        "load": "Bodyweight, 8-inch box",
+        "actual": "3 × 4 at 8 inches",
+        "notes": "Felt capable of more; confirmed in follow-up",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Low plank": {
+      "history": [
+        {
+          "index": 42,
+          "date": "2026-08-24",
+          "exercise": "Low plank",
+          "sets_reps": "3 × .45 sec",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 42,
+        "date": "2026-08-24",
+        "exercise": "Low plank",
+        "sets_reps": "3 × .45 sec",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Med ball slam": {
+      "history": [
+        {
+          "index": 159,
+          "date": "2026-12-05",
+          "exercise": "Med ball slam",
+          "sets_reps": "3 × 8",
+          "load": "8–10lb ball",
+          "actual": "8lb ball, all sets",
+          "notes": "8lb ball, all sets | Every rep fast and hard. Heavier ball before more reps.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 159,
+        "date": "2026-12-05",
+        "exercise": "Med ball slam",
+        "sets_reps": "3 × 8",
+        "load": "8–10lb ball",
+        "actual": "8lb ball, all sets",
+        "notes": "8lb ball, all sets | Every rep fast and hard. Heavier ball before more reps.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Medicine ball chest pass": {
+      "history": [
+        {
+          "index": 150,
+          "date": "2026-12-03",
+          "exercise": "Med ball chest pass (to wall)",
+          "sets_reps": "3 × 6",
+          "load": "6–10lb ball (heavier if 6 feels light)",
+          "actual": "6 / 8 / 8lb ball",
+          "notes": "6 / 8 / 8lb ball | Trains speed: 6 max-speed throws, then rest. If 6 feels light, use a heavier ball, not more throws. During rest: band external rotations x10, right side.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 176,
+          "date": "2026-12-13",
+          "exercise": "Medicine ball chest pass",
+          "sets_reps": "3 × 6",
+          "load": "8 lb",
+          "actual": "8 lb",
+          "notes": "Bouncing ball; substituted for slams.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 176,
+        "date": "2026-12-13",
+        "exercise": "Medicine ball chest pass",
+        "sets_reps": "3 × 6",
+        "load": "8 lb",
+        "actual": "8 lb",
+        "notes": "Bouncing ball; substituted for slams.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Pallof press": {
+      "history": [
+        {
+          "index": 165,
+          "date": "2026-12-05",
+          "exercise": "Pallof press",
+          "sets_reps": "3 × 10 EA",
+          "load": "Cable, 5–10lb",
+          "actual": "5 / 10 / 10lb, square all 10 reps",
+          "notes": "5 / 10 / 10lb, square all 10 reps | Single handle at chest height. Stand side-on, step out until the cable is tight, feet hip-width, knees soft. Hold the handle at your breastbone, press straight out, hold 2 s, bring back. Don't let it twist you. 10 reps, then turn around for the other side. Go up one plate only if it's easy to stay square.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 165,
+        "date": "2026-12-05",
+        "exercise": "Pallof press",
+        "sets_reps": "3 × 10 EA",
+        "load": "Cable, 5–10lb",
+        "actual": "5 / 10 / 10lb, square all 10 reps",
+        "notes": "5 / 10 / 10lb, square all 10 reps | Single handle at chest height. Stand side-on, step out until the cable is tight, feet hip-width, knees soft. Hold the handle at your breastbone, press straight out, hold 2 s, bring back. Don't let it twist you. 10 reps, then turn around for the other side. Go up one plate only if it's easy to stay square.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Plank DB pull through": {
+      "history": [
+        {
+          "index": 72,
+          "date": "2026-09-30",
+          "exercise": "Plank DB pull through",
+          "sets_reps": "3 × 14",
+          "load": "15-20lb",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 72,
+        "date": "2026-09-30",
+        "exercise": "Plank DB pull through",
+        "sets_reps": "3 × 14",
+        "load": "15-20lb",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Prone T raises": {
+      "history": [
+        {
+          "index": 183,
+          "date": "2026-12-13",
+          "exercise": "Prone T raises",
+          "sets_reps": "2 × 12",
+          "load": "Bodyweight",
+          "actual": "Bodyweight",
+          "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 183,
+        "date": "2026-12-13",
+        "exercise": "Prone T raises",
+        "sets_reps": "2 × 12",
+        "load": "Bodyweight",
+        "actual": "Bodyweight",
+        "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Renegade Row": {
+      "history": [
+        {
+          "index": 121,
+          "date": "2026-11-20",
+          "exercise": "Renegade Row",
+          "sets_reps": "4 × 16",
+          "load": "10-15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 121,
+        "date": "2026-11-20",
+        "exercise": "Renegade Row",
+        "sets_reps": "4 × 16",
+        "load": "10-15lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Reverse fly": {
+      "history": [
+        {
+          "index": 16,
+          "date": "2026-07-23",
+          "exercise": "Reverse fly",
+          "sets_reps": "3 × 12",
+          "load": "5lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 46,
+          "date": "2026-08-26",
+          "exercise": "Reverse fly",
+          "sets_reps": "3 × 12",
+          "load": "5lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 91,
+          "date": "2026-10-28",
+          "exercise": "Reverse fly",
+          "sets_reps": "3 × 10",
+          "load": "5-10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 119,
+          "date": "2026-11-18",
+          "exercise": "Reverse fly",
+          "sets_reps": "2 × 12",
+          "load": "5-10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 119,
+        "date": "2026-11-18",
+        "exercise": "Reverse fly",
+        "sets_reps": "2 × 12",
+        "load": "5-10lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Reverse grip bent row": {
+      "history": [
+        {
+          "index": 113,
+          "date": "2026-11-18",
+          "exercise": "Reverse grip bent row",
+          "sets_reps": "4 × 10",
+          "load": "25lbs",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 113,
+        "date": "2026-11-18",
+        "exercise": "Reverse grip bent row",
+        "sets_reps": "4 × 10",
+        "load": "25lbs",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Reverse grip DB chest press": {
+      "history": [
+        {
+          "index": 112,
+          "date": "2026-11-18",
+          "exercise": "Reverse grip DB chest press",
+          "sets_reps": "4 × 8",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 112,
+        "date": "2026-11-18",
+        "exercise": "Reverse grip DB chest press",
+        "sets_reps": "4 × 8",
+        "load": "20lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Rope cable tricep pushdown": {
+      "history": [
+        {
+          "index": 140,
+          "date": "2026-11-26",
+          "exercise": "Rope cable tricep pushdown",
+          "sets_reps": "3 × 10",
+          "load": "10-15lb",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 158,
+          "date": "2026-12-03",
+          "exercise": "Rope cable tricep pushdown",
+          "sets_reps": "2 × 12",
+          "load": "10–15lb",
+          "actual": "10 / 15lb (2 sets)",
+          "notes": "10 / 15lb (2 sets) | ",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 192,
+          "date": "2026-12-15",
+          "exercise": "Rope cable tricep pushdown",
+          "sets_reps": "2 × 12",
+          "load": "15 lb",
+          "actual": "15 lb",
+          "notes": "",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 192,
+        "date": "2026-12-15",
+        "exercise": "Rope cable tricep pushdown",
+        "sets_reps": "2 × 12",
+        "load": "15 lb",
+        "actual": "15 lb",
+        "notes": "",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Seated Calf Raise": {
+      "history": [
+        {
+          "index": 133,
+          "date": "2026-11-24",
+          "exercise": "Seated Calf Raise",
+          "sets_reps": "3 × 12 reps",
+          "load": "15-20lb EA side",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 133,
+        "date": "2026-11-24",
+        "exercise": "Seated Calf Raise",
+        "sets_reps": "3 × 12 reps",
+        "load": "15-20lb EA side",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Seated DB shoulder press": {
+      "history": [
+        {
+          "index": 18,
+          "date": "2026-07-23",
+          "exercise": "Seated shoulder press",
+          "sets_reps": "3 × 8",
+          "load": "15-20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 23,
+          "date": "2026-08-13",
+          "exercise": "Seated shoulder press",
+          "sets_reps": "3 × 8",
+          "load": "15-20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 67,
+          "date": "2026-09-30",
+          "exercise": "Seated shoulder press",
+          "sets_reps": "3 × 8",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 138,
+          "date": "2026-11-26",
+          "exercise": "Seated shoulder press",
+          "sets_reps": "3 × 8",
+          "load": "20lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 154,
+          "date": "2026-12-03",
+          "exercise": "Seated shoulder press",
+          "sets_reps": "3 × 10",
+          "load": "15lb dumbbells",
+          "actual": "15lb, all 10 reps every set",
+          "notes": "15lb, all 10 reps every set | Bench upright (80–90°), back against the pad. Press straight up from shoulder height, palms facing in. Don't arch your lower back off the pad.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 182,
+          "date": "2026-12-13",
+          "exercise": "Seated DB shoulder press",
+          "sets_reps": "10/10",
+          "load": "15/20 lb each",
+          "actual": "15/20 lb each",
+          "notes": "1 RIR at 20 lb, no discomfort; cautiously consolidate.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 189,
+          "date": "2026-12-15",
+          "exercise": "Seated DB shoulder press",
+          "sets_reps": "3 × 10",
+          "load": "15 lb each",
+          "actual": "15 lb each",
+          "notes": "One extra set over plan; painless right shoulder cracking sometimes.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 189,
+        "date": "2026-12-15",
+        "exercise": "Seated DB shoulder press",
+        "sets_reps": "3 × 10",
+        "load": "15 lb each",
+        "actual": "15 lb each",
+        "notes": "One extra set over plan; painless right shoulder cracking sometimes.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Seated Dumbbell Around the World": {
+      "history": [
+        {
+          "index": 69,
+          "date": "2026-09-30",
+          "exercise": "Seated Dumbbell Around the World",
+          "sets_reps": "3 × 8",
+          "load": "5lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 69,
+        "date": "2026-09-30",
+        "exercise": "Seated Dumbbell Around the World",
+        "sets_reps": "3 × 8",
+        "load": "5lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Seated Overhead Dumbbell Tricep Extension": {
+      "history": [
+        {
+          "index": 4,
+          "date": "2026-07-07",
+          "exercise": "Seated Overhead Dumbbell Tricep Extension",
+          "sets_reps": "3 × 10",
+          "load": "15-20lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 4,
+        "date": "2026-07-07",
+        "exercise": "Seated Overhead Dumbbell Tricep Extension",
+        "sets_reps": "3 × 10",
+        "load": "15-20lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Side plank hip abductions": {
+      "history": [
+        {
+          "index": 126,
+          "date": "2026-11-20",
+          "exercise": "Side plank hip abductions",
+          "sets_reps": "2 × 8 EA",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 126,
+        "date": "2026-11-20",
+        "exercise": "Side plank hip abductions",
+        "sets_reps": "2 × 8 EA",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Side-lying hip abduction": {
+      "history": [
+        {
+          "index": 85,
+          "date": "2026-10-26",
+          "exercise": "Side-lying hip abduction",
+          "sets_reps": "3 × 15 EA",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 109,
+          "date": "2026-11-16",
+          "exercise": "Side-lying hip abduction",
+          "sets_reps": "3 × 15 EA",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 109,
+        "date": "2026-11-16",
+        "exercise": "Side-lying hip abduction",
+        "sets_reps": "3 × 15 EA",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Single arm lat pulldown": {
+      "history": [
+        {
+          "index": 24,
+          "date": "2026-08-13",
+          "exercise": "Single arm lat pulldown",
+          "sets_reps": "3 × 10 EA side",
+          "load": "30+ lbs",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 24,
+        "date": "2026-08-13",
+        "exercise": "Single arm lat pulldown",
+        "sets_reps": "3 × 10 EA side",
+        "load": "30+ lbs",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Single Leg Calf Raise": {
+      "history": [
+        {
+          "index": 110,
+          "date": "2026-11-16",
+          "exercise": "Single Leg Calf Raise",
+          "sets_reps": "2 × 12 EA",
+          "load": "20lb Dumbbell (Only one hand)",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 199,
+          "date": "2026-12-17",
+          "exercise": "Single Leg Calf Raise",
+          "sets_reps": "3 × 15 each",
+          "load": "20 lb",
+          "actual": "20 lb",
+          "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 199,
+        "date": "2026-12-17",
+        "exercise": "Single Leg Calf Raise",
+        "sets_reps": "3 × 15 each",
+        "load": "20 lb",
+        "actual": "20 lb",
+        "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Single-arm DB row": {
+      "history": [
+        {
+          "index": 161,
+          "date": "2026-12-05",
+          "exercise": "Single-arm DB row",
+          "sets_reps": "3 × 12 EA",
+          "load": "20lb dumbbell",
+          "actual": "As planned: 20lb, ~1 left",
+          "notes": "As planned: 20lb, ~1 left | Hand on bench, neutral grip",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 161,
+        "date": "2026-12-05",
+        "exercise": "Single-arm DB row",
+        "sets_reps": "3 × 12 EA",
+        "load": "20lb dumbbell",
+        "actual": "As planned: 20lb, ~1 left",
+        "notes": "As planned: 20lb, ~1 left | Hand on bench, neutral grip",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Single-leg hip thrust (upper back on couch)": {
+      "history": [
+        {
+          "index": 169,
+          "date": "2026-12-07",
+          "exercise": "Single-leg hip thrust (upper back on couch)",
+          "sets_reps": "3 × 12 EA",
+          "load": "Bodyweight",
+          "actual": "3 x 12 EA, pretty hard",
+          "notes": "3 x 12 EA, pretty hard | Focus: upper back on the couch edge, one foot planted, other knee pulled toward your chest. Drive through the heel, squeeze glutes 2 s at the top without arching your lower back, 2 s down. Hips stay level.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 169,
+        "date": "2026-12-07",
+        "exercise": "Single-leg hip thrust (upper back on couch)",
+        "sets_reps": "3 × 12 EA",
+        "load": "Bodyweight",
+        "actual": "3 x 12 EA, pretty hard",
+        "notes": "3 x 12 EA, pretty hard | Focus: upper back on the couch edge, one foot planted, other knee pulled toward your chest. Drive through the heel, squeeze glutes 2 s at the top without arching your lower back, 2 s down. Hips stay level.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Single-leg RDL": {
+      "history": [
+        {
+          "index": 61,
+          "date": "2026-09-28",
+          "exercise": "Single-leg RDL",
+          "sets_reps": "3 × 8 EA",
+          "load": "20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 75,
+          "date": "2026-10-02",
+          "exercise": "Single-leg RDL",
+          "sets_reps": "3 × 8EA",
+          "load": "15-20lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 98,
+          "date": "2026-10-30",
+          "exercise": "Single-leg RDL",
+          "sets_reps": "3 × 8EA",
+          "load": "25lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 107,
+          "date": "2026-11-16",
+          "exercise": "Single-leg RDL",
+          "sets_reps": "3 × 10 EA",
+          "load": "25lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 162,
+          "date": "2026-12-05",
+          "exercise": "Single-leg RDL",
+          "sets_reps": "3 × 10 EA",
+          "load": "20lb dumbbell",
+          "actual": "As planned: 20lb, ~2–3 left",
+          "notes": "As planned: 20lb, ~2–3 left | For balance as much as strength: slow and controlled.",
+          "status": "completed",
+          "source": "actual report"
+        },
+        {
+          "index": 181,
+          "date": "2026-12-13",
+          "exercise": "Single-leg RDL",
+          "sets_reps": "2 × 10 each",
+          "load": "One 20 lb DB",
+          "actual": "One 20 lb DB",
+          "notes": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 181,
+        "date": "2026-12-13",
+        "exercise": "Single-leg RDL",
+        "sets_reps": "2 × 10 each",
+        "load": "One 20 lb DB",
+        "actual": "One 20 lb DB",
+        "notes": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Skull crusher": {
+      "history": [
+        {
+          "index": 20,
+          "date": "2026-07-23",
+          "exercise": "Skull crusher",
+          "sets_reps": "3 × 12",
+          "load": "5lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 93,
+          "date": "2026-10-28",
+          "exercise": "Skull crusher",
+          "sets_reps": "3 × 12",
+          "load": "10lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 93,
+        "date": "2026-10-28",
+        "exercise": "Skull crusher",
+        "sets_reps": "3 × 12",
+        "load": "10lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Smith machine squat": {
+      "history": [
+        {
+          "index": 143,
+          "date": "2026-12-01",
+          "exercise": "Smith machine squat",
+          "sets_reps": "3 × 8",
+          "load": "Planned: barbell back squat, bar + 5lb EA side",
+          "actual": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps",
+          "notes": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps | Swapped from barbell back squat because the rack was taken. Same weight all 3 sets; add 2.5lb per side only if a set leaves 3+ reps.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 143,
+        "date": "2026-12-01",
+        "exercise": "Smith machine squat",
+        "sets_reps": "3 × 8",
+        "load": "Planned: barbell back squat, bar + 5lb EA side",
+        "actual": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps",
+        "notes": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps | Swapped from barbell back squat because the rack was taken. Same weight all 3 sets; add 2.5lb per side only if a set leaves 3+ reps.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Smith reverse lunge": {
+      "history": [
+        {
+          "index": 7,
+          "date": "2026-07-10",
+          "exercise": "Smith reverse lunge",
+          "sets_reps": "4 × 8EA",
+          "load": "10lb plate EA side",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 7,
+        "date": "2026-07-10",
+        "exercise": "Smith reverse lunge",
+        "sets_reps": "4 × 8EA",
+        "load": "10lb plate EA side",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Squat Hold": {
+      "history": [
+        {
+          "index": 13,
+          "date": "2026-07-10",
+          "exercise": "Squat Hold",
+          "sets_reps": "3 × .40",
+          "load": "Bodyweight",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 13,
+        "date": "2026-07-10",
+        "exercise": "Squat Hold",
+        "sets_reps": "3 × .40",
+        "load": "Bodyweight",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Squat jump": {
+      "history": [
+        {
+          "index": 167,
+          "date": "2026-12-07",
+          "exercise": "Squat jump",
+          "sets_reps": "3 × 5",
+          "load": "Bodyweight",
+          "actual": "As planned, 3 x 5",
+          "notes": "As planned, 3 x 5 | Focus: jump as high as you can, land softly and quietly in a quarter squat, then stand and reset before the next rep. Stop the set if jumps get lower or landings get loud.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 167,
+        "date": "2026-12-07",
+        "exercise": "Squat jump",
+        "sets_reps": "3 × 5",
+        "load": "Bodyweight",
+        "actual": "As planned, 3 x 5",
+        "notes": "As planned, 3 x 5 | Focus: jump as high as you can, land softly and quietly in a quarter squat, then stand and reset before the next rep. Stop the set if jumps get lower or landings get loud.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Squat to calf raise": {
+      "history": [
+        {
+          "index": 100,
+          "date": "2026-10-30",
+          "exercise": "Squat to calf raise",
+          "sets_reps": "3 × 15",
+          "load": "15lb Dumbbell goblet position",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 100,
+        "date": "2026-10-30",
+        "exercise": "Squat to calf raise",
+        "sets_reps": "3 × 15",
+        "load": "15lb Dumbbell goblet position",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Standing Banded Abduction": {
+      "history": [
+        {
+          "index": 54,
+          "date": "2026-08-28",
+          "exercise": "Standing Banded Abduction",
+          "sets_reps": "3 × 12EA",
+          "load": "green band",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 54,
+        "date": "2026-08-28",
+        "exercise": "Standing Banded Abduction",
+        "sets_reps": "3 × 12EA",
+        "load": "green band",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Standing EZ Bar Curl": {
+      "history": [
+        {
+          "index": 3,
+          "date": "2026-07-07",
+          "exercise": "Standing EZ Bar Curl",
+          "sets_reps": "3 × 8",
+          "load": "20-30lb Bar",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 3,
+        "date": "2026-07-07",
+        "exercise": "Standing EZ Bar Curl",
+        "sets_reps": "3 × 8",
+        "load": "20-30lb Bar",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Standing shoulder press": {
+      "history": [
+        {
+          "index": 45,
+          "date": "2026-08-26",
+          "exercise": "Standing shoulder press",
+          "sets_reps": "3 × 10",
+          "load": "15-20lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 45,
+        "date": "2026-08-26",
+        "exercise": "Standing shoulder press",
+        "sets_reps": "3 × 10",
+        "load": "15-20lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Stationary bike": {
+      "history": [
+        {
+          "index": 185,
+          "date": "2026-12-13",
+          "exercise": "Stationary bike",
+          "sets_reps": "Skipped",
+          "load": "—",
+          "actual": "—",
+          "notes": "No makeup needed.",
+          "status": "skipped",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": null
+    },
+    "Suitcase carry": {
+      "history": [
+        {
+          "index": 166,
+          "date": "2026-12-05",
+          "exercise": "Suitcase carry",
+          "sets_reps": "3 × 0:30 EA side",
+          "load": "30–35lb dumbbell",
+          "actual": "30 / 35 / 35lb",
+          "notes": "30 / 35 / 35lb | Stay level, don't lean",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 166,
+        "date": "2026-12-05",
+        "exercise": "Suitcase carry",
+        "sets_reps": "3 × 0:30 EA side",
+        "load": "30–35lb dumbbell",
+        "actual": "30 / 35 / 35lb",
+        "notes": "30 / 35 / 35lb | Stay level, don't lean",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Suitcase march": {
+      "history": [
+        {
+          "index": 77,
+          "date": "2026-10-02",
+          "exercise": "Suitcase DB march",
+          "sets_reps": "3 × .30sec EA",
+          "load": "25lb dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 184,
+          "date": "2026-12-13",
+          "exercise": "Suitcase march",
+          "sets_reps": "2 × 30 s each",
+          "load": "35 lb",
+          "actual": "35 lb",
+          "notes": "Substitute for occupied Pallof cable; upright, slow march.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 184,
+        "date": "2026-12-13",
+        "exercise": "Suitcase march",
+        "sets_reps": "2 × 30 s each",
+        "load": "35 lb",
+        "actual": "35 lb",
+        "notes": "Substitute for occupied Pallof cable; upright, slow march.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Suitcase RDL": {
+      "history": [
+        {
+          "index": 124,
+          "date": "2026-11-20",
+          "exercise": "Suitcase RDL",
+          "sets_reps": "3 × 10",
+          "load": "25lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 124,
+        "date": "2026-11-20",
+        "exercise": "Suitcase RDL",
+        "sets_reps": "3 × 10",
+        "load": "25lb Dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Supported Dual Row": {
+      "history": [
+        {
+          "index": 5,
+          "date": "2026-07-07",
+          "exercise": "Supported Dual Row",
+          "sets_reps": "3 × 8-10",
+          "load": "20lb Dummbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 5,
+        "date": "2026-07-07",
+        "exercise": "Supported Dual Row",
+        "sets_reps": "3 × 8-10",
+        "load": "20lb Dummbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Tricep Kickback DB": {
+      "history": [
+        {
+          "index": 49,
+          "date": "2026-08-26",
+          "exercise": "Tricep Kickback DB",
+          "sets_reps": "3 × 10",
+          "load": "10lb dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 49,
+        "date": "2026-08-26",
+        "exercise": "Tricep Kickback DB",
+        "sets_reps": "3 × 10",
+        "load": "10lb dumbbells",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    },
+    "Wall sit": {
+      "history": [
+        {
+          "index": 174,
+          "date": "2026-12-07",
+          "exercise": "Wall sit",
+          "sets_reps": "2 × 0:45",
+          "load": "Bodyweight",
+          "actual": "2 x 45 s, very hard",
+          "notes": "2 x 45 s, very hard | Focus: back flat on the wall, thighs parallel to the floor, knees over ankles. Breathe steadily. Replaces the farmer carry.",
+          "status": "completed",
+          "source": "actual report"
+        }
+      ],
+      "latest_completed": {
+        "index": 174,
+        "date": "2026-12-07",
+        "exercise": "Wall sit",
+        "sets_reps": "2 × 0:45",
+        "load": "Bodyweight",
+        "actual": "2 x 45 s, very hard",
+        "notes": "2 x 45 s, very hard | Focus: back flat on the wall, thighs parallel to the floor, knees over ankles. Breathe steadily. Replaces the farmer carry.",
+        "status": "completed",
+        "source": "actual report"
+      }
+    },
+    "Wide bent-over row": {
+      "history": [
+        {
+          "index": 99,
+          "date": "2026-10-30",
+          "exercise": "Wide bent-over row",
+          "sets_reps": "3 × 10",
+          "load": "10-15lb Dumbbells",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        },
+        {
+          "index": 137,
+          "date": "2026-11-26",
+          "exercise": "Wide bent-over row",
+          "sets_reps": "3 × 10",
+          "load": "10-15lb Dumbbell",
+          "actual": null,
+          "notes": "",
+          "status": "completed",
+          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+        }
+      ],
+      "latest_completed": {
+        "index": 137,
+        "date": "2026-11-26",
+        "exercise": "Wide bent-over row",
+        "sets_reps": "3 × 10",
+        "load": "10-15lb Dumbbell",
+        "actual": null,
+        "notes": "",
+        "status": "completed",
+        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown"
+      }
+    }
+  }
+}
