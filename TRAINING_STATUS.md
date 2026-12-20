@@ -70,3 +70,6 @@ Saturday skipped due to significant hamstring soreness; Sunday general soreness 
 | D2 | Suitcase carry | 2 × 30 s each | 30 lb | 60 s after round | As planned |
 | E | Cable face pull | 3 × 15 | 15 lb | 75 s after set | Load as planned |
 15 resistance sets; week total 48 resistance, 6 power, 2 core, 2 carry. Post-session symptoms and RIR unknown. Monday recovery; no later prescribed sessions. Provisional progression: consolidate bench 20 lb or use 25 for lower reps only when recovered; goblet 35 achieved 36 reps, next load conditional on RIR and hamstring recovery; leg extension 25 baseline, pull-up 60 maintain pending effort/grip confirmation. Full review incomplete.
+
+
+Dec 20 post-workout feedback: hamstring soreness 2/10 (pre 3/10), energy 8/10, duration 50 min. Bench third set 6 reps at 25 lb each, estimated maximum 7 reps (~1 RIR, subjective). Right shoulder cracking during pull-up, no pain. Other exercise RIR and joint-specific feedback unconfirmed. Monday recovery retained; no later prescribed sessions; strength-phase transition conditional on delayed recovery and full review. Avoid automatic assistance reduction; consider physiotherapy for recurrent cracking with prior ache/weakness.
