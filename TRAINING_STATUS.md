@@ -59,3 +59,14 @@ Retain Saturday normal 60 min default, 14 resistance + 2 core + 2 carry + 3 powe
 
 ## Dec 20 readiness and reschedule
 Saturday skipped due to significant hamstring soreness; Sunday general soreness improving, 3/10, gym. Approved Sunday provisional plan: goblet 35 lb conditional, 2 × 10–12, 30/25 fallback; replace single-leg RDL with conditional leg extension; retain upper work; carry 30 lb conditional. No completed Sunday results. Monday recovery recommended; next phase pending feedback. Full historical audit incomplete.
+
+## Dec 20 completed
+| A | Medicine ball chest pass | 3 × 6 | 8 lb | 60 s after set | As planned |
+| B1 | Goblet squat | 3 × 12 | 35 lb | 120 s after round | Extra set |
+| B2 | Flat DB bench press | 12/12/6 | 20/20/25 lb each | 120 s after round | Third set heavier |
+| C1 | Leg extension | 3 × 15 | 20/25/25 lb | 90–120 s after round | Extra set |
+| C2 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 90–120 s after round | Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed |
+| D1 | Pallof press | 2 × 10 each | 10 lb | 60 s after round | As planned |
+| D2 | Suitcase carry | 2 × 30 s each | 30 lb | 60 s after round | As planned |
+| E | Cable face pull | 3 × 15 | 15 lb | 75 s after set | Load as planned |
+15 resistance sets; week total 48 resistance, 6 power, 2 core, 2 carry. Post-session symptoms and RIR unknown. Monday recovery; no later prescribed sessions. Provisional progression: consolidate bench 20 lb or use 25 for lower reps only when recovered; goblet 35 achieved 36 reps, next load conditional on RIR and hamstring recovery; leg extension 25 baseline, pull-up 60 maintain pending effort/grip confirmation. Full review incomplete.
