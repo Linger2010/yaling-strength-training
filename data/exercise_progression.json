@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "797b2d6f67caa52b01f7a3bfe14cd5e902a7f70a",
+  "source_blob_sha": "3e8e5b6598719b56bc767249338f5b44c8786e01",
   "record_count": 208,
   "group_count": 108,
   "aliases": {
@@ -217,7 +217,7 @@
           "sets_reps": "3 × 8",
           "load": "60 lb assistance",
           "actual": "60 lb assistance",
-          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed",
+          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
           "status": "completed",
           "source": "actual report",
           "rest": "90–120 s after round"
@@ -230,7 +230,7 @@
         "sets_reps": "3 × 8",
         "load": "60 lb assistance",
         "actual": "60 lb assistance",
-        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed",
+        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
         "status": "completed",
         "source": "actual report",
         "rest": "90–120 s after round"
@@ -1893,7 +1893,7 @@
           "sets_reps": "12/12/6",
           "load": "20/20/25 lb each",
           "actual": "20/20/25 lb each",
-          "notes": "Third set heavier",
+          "notes": "Third set heavier; third set estimated 1 RIR (6 reps, estimated limit 7)",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
@@ -1906,7 +1906,7 @@
         "sets_reps": "12/12/6",
         "load": "20/20/25 lb each",
         "actual": "20/20/25 lb each",
-        "notes": "Third set heavier",
+        "notes": "Third set heavier; third set estimated 1 RIR (6 reps, estimated limit 7)",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"

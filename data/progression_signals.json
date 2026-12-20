@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "797b2d6f67caa52b01f7a3bfe14cd5e902a7f70a",
-  "progression_blob_sha": "50075ffbedfd853bfa1a49cdc2c0252f6354c2ae",
+  "source_blob_sha": "3e8e5b6598719b56bc767249338f5b44c8786e01",
+  "progression_blob_sha": "3b4ee20fa3c6d104bd37a39bbecd127f00a5c5b8",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -128,7 +128,7 @@
             8
           ],
           "rir": null,
-          "feedback": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed"
+          "feedback": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain"
         }
       ],
       "comparisons": [
@@ -898,14 +898,17 @@
             12,
             6
           ],
-          "rir": null,
-          "feedback": "Third set heavier"
+          "rir": [
+            1,
+            1
+          ],
+          "feedback": "Third set heavier; third set estimated 1 RIR (6 reps, estimated limit 7)"
         }
       ],
       "comparisons": [],
       "flags": [
+        "effort_review",
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
