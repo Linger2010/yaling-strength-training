@@ -2398,5 +2398,101 @@
     "status": "completed",
     "source": "actual report",
     "original_row": "| D2 | Single Leg Calf Raise | 3 × 15 each | 20 lb | Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Medicine ball chest pass",
+    "sets_reps": "3 × 6",
+    "load": "8 lb",
+    "rest": "60 s after set",
+    "actual": "8 lb",
+    "notes": "As planned",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A | Medicine ball chest pass | 3 × 6 | 8 lb | 60 s after set | As planned |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Goblet squat",
+    "sets_reps": "3 × 12",
+    "load": "35 lb",
+    "rest": "120 s after round",
+    "actual": "35 lb",
+    "notes": "Extra set",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B1 | Goblet squat | 3 × 12 | 35 lb | 120 s after round | Extra set |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Flat DB bench press",
+    "sets_reps": "12/12/6",
+    "load": "20/20/25 lb each",
+    "rest": "120 s after round",
+    "actual": "20/20/25 lb each",
+    "notes": "Third set heavier",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B2 | Flat DB bench press | 12/12/6 | 20/20/25 lb each | 120 s after round | Third set heavier |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Leg extension",
+    "sets_reps": "3 × 15",
+    "load": "20/25/25 lb",
+    "rest": "90–120 s after round",
+    "actual": "20/25/25 lb",
+    "notes": "Extra set",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C1 | Leg extension | 3 × 15 | 20/25/25 lb | 90–120 s after round | Extra set |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Assisted neutral-grip pull-up",
+    "sets_reps": "3 × 8",
+    "load": "60 lb assistance",
+    "rest": "90–120 s after round",
+    "actual": "60 lb assistance",
+    "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C2 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 90–120 s after round | Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Pallof press",
+    "sets_reps": "2 × 10 each",
+    "load": "10 lb",
+    "rest": "60 s after round",
+    "actual": "10 lb",
+    "notes": "As planned",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D1 | Pallof press | 2 × 10 each | 10 lb | 60 s after round | As planned |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Suitcase carry",
+    "sets_reps": "2 × 30 s each",
+    "load": "30 lb",
+    "rest": "60 s after round",
+    "actual": "30 lb",
+    "notes": "As planned",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D2 | Suitcase carry | 2 × 30 s each | 30 lb | 60 s after round | As planned |"
+  },
+  {
+    "date": "2026-12-20",
+    "exercise": "Cable face pull",
+    "sets_reps": "3 × 15",
+    "load": "15 lb",
+    "rest": "75 s after set",
+    "actual": "15 lb",
+    "notes": "Load as planned",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E | Cable face pull | 3 × 15 | 15 lb | 75 s after set | Load as planned |"
   }
 ]
