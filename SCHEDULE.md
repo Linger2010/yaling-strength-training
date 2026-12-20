@@ -5,5 +5,7 @@
 - Thu Dec 17: lower at home — completed, 15 resistance sets; 3 × 4 box jumps
 - Fri Dec 18: recovery; easy walking only if ankle comfortable
 - Sat Dec 19: skipped due to hamstring soreness
-- Sun Dec 20: recovery-adjusted full body, Bella Vista Barbell, 50–60 min; replaces Pilates
+- Sun Dec 20: recovery-adjusted full body, Bella Vista Barbell, completed; 15 resistance sets; replaces Pilates
 All lifting conditional on readiness. Detailed plans in CURRENT_WORKOUT.md. No bands needed.
+
+- Mon Dec 21: recovery recommended; next phase pending readiness.
