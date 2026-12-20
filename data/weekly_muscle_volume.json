@@ -1,7 +1,7 @@
 {
   "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "59c7c55ace647315dee536a1efd8d00d29aaa0df",
+  "plan_blob_sha": "9be4d8d3e63195f8de2e65c4b505a221c423f3ca",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1273,87 +1273,73 @@
       "historical_prescription": {},
       "planned": {
         "quads": {
-          "direct": 3,
+          "direct": 4,
           "indirect": 0,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "glutes": {
-          "direct": 5,
+          "direct": 2,
           "indirect": 0,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "core": {
           "direct": 0,
-          "indirect": 5,
+          "indirect": 2,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "chest": {
           "direct": 3,
           "indirect": 0,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "front_delts": {
           "direct": 0,
           "indirect": 3,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "triceps": {
           "direct": 0,
           "indirect": 3,
           "dates": [
-            "2026-12-19"
-          ]
-        },
-        "hamstrings": {
-          "direct": 2,
-          "indirect": 0,
-          "dates": [
-            "2026-12-19"
-          ]
-        },
-        "grip": {
-          "direct": 0,
-          "indirect": 2,
-          "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "lats": {
           "direct": 3,
           "indirect": 0,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "biceps": {
           "direct": 0,
           "indirect": 3,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "upper_back": {
           "direct": 3,
           "indirect": 3,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         },
         "rear_delts": {
           "direct": 3,
           "indirect": 0,
           "dates": [
-            "2026-12-19"
+            "2026-12-20"
           ]
         }
       },
@@ -1365,7 +1351,7 @@
         },
         "planned": {
           "power": 3,
-          "resistance": 14,
+          "resistance": 13,
           "core": 2,
           "carry": 2
         }
