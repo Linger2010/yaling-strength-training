@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
-  "record_count": 200,
+  "source_blob_sha": "797b2d6f67caa52b01f7a3bfe14cd5e902a7f70a",
+  "record_count": 208,
   "group_count": 108,
   "aliases": {
     "Deadbug": "Dead bug",
@@ -209,19 +209,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": ""
+        },
+        {
+          "index": 204,
+          "date": "2026-12-20",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "3 × 8",
+          "load": "60 lb assistance",
+          "actual": "60 lb assistance",
+          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "90–120 s after round"
         }
       ],
       "latest_completed": {
-        "index": 186,
-        "date": "2026-12-15",
+        "index": 204,
+        "date": "2026-12-20",
         "exercise": "Assisted neutral-grip pull-up",
         "sets_reps": "3 × 8",
         "load": "60 lb assistance",
         "actual": "60 lb assistance",
-        "notes": "Hard but a little easier than last time; painless right shoulder cracking sometimes.",
+        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed",
         "status": "completed",
         "source": "actual report",
-        "rest": ""
+        "rest": "90–120 s after round"
       }
     },
     "Banded glute kickback": {
@@ -657,19 +669,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s after each set"
+        },
+        {
+          "index": 207,
+          "date": "2026-12-20",
+          "exercise": "Cable face pull",
+          "sets_reps": "3 × 15",
+          "load": "15 lb",
+          "actual": "15 lb",
+          "notes": "Load as planned",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "75 s after set"
         }
       ],
       "latest_completed": {
-        "index": 190,
-        "date": "2026-12-15",
+        "index": 207,
+        "date": "2026-12-20",
         "exercise": "Cable face pull",
-        "sets_reps": "2 × 15",
-        "load": "10/15 lb",
-        "actual": "10 / 15 lb",
-        "notes": "",
+        "sets_reps": "3 × 15",
+        "load": "15 lb",
+        "actual": "15 lb",
+        "notes": "Load as planned",
         "status": "completed",
         "source": "actual report",
-        "rest": "60 s after each set"
+        "rest": "75 s after set"
       }
     },
     "Chest-supported DB row": {
@@ -1861,19 +1885,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": ""
+        },
+        {
+          "index": 202,
+          "date": "2026-12-20",
+          "exercise": "Flat DB bench press",
+          "sets_reps": "12/12/6",
+          "load": "20/20/25 lb each",
+          "actual": "20/20/25 lb each",
+          "notes": "Third set heavier",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s after round"
         }
       ],
       "latest_completed": {
-        "index": 177,
-        "date": "2026-12-13",
+        "index": 202,
+        "date": "2026-12-20",
         "exercise": "Flat DB bench press",
-        "sets_reps": "3 × 10",
-        "load": "20 lb each",
-        "actual": "20 lb each",
-        "notes": "Neutral grip; upper arms approximately level with torso.",
+        "sets_reps": "12/12/6",
+        "load": "20/20/25 lb each",
+        "actual": "20/20/25 lb each",
+        "notes": "Third set heavier",
         "status": "completed",
         "source": "actual report",
-        "rest": ""
+        "rest": "120 s after round"
       }
     },
     "Flat treadmill walk": {
@@ -1953,19 +1989,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": ""
+        },
+        {
+          "index": 201,
+          "date": "2026-12-20",
+          "exercise": "Goblet squat",
+          "sets_reps": "3 × 12",
+          "load": "35 lb",
+          "actual": "35 lb",
+          "notes": "Extra set",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s after round"
         }
       ],
       "latest_completed": {
-        "index": 179,
-        "date": "2026-12-13",
+        "index": 201,
+        "date": "2026-12-20",
         "exercise": "Goblet squat",
-        "sets_reps": "3 × 10",
+        "sets_reps": "3 × 12",
         "load": "35 lb",
         "actual": "35 lb",
-        "notes": "Maintain; aim for 12 reps.",
+        "notes": "Extra set",
         "status": "completed",
         "source": "actual report",
-        "rest": ""
+        "rest": "120 s after round"
       }
     },
     "Hammer curl": {
@@ -2661,19 +2709,31 @@
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": "90 s"
+        },
+        {
+          "index": 203,
+          "date": "2026-12-20",
+          "exercise": "Leg extension",
+          "sets_reps": "3 × 15",
+          "load": "20/25/25 lb",
+          "actual": "20/25/25 lb",
+          "notes": "Extra set",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "90–120 s after round"
         }
       ],
       "latest_completed": {
-        "index": 31,
-        "date": "2026-08-18",
+        "index": 203,
+        "date": "2026-12-20",
         "exercise": "Leg extension",
-        "sets_reps": "3 × 12",
-        "load": "40lb",
-        "actual": null,
-        "notes": "",
+        "sets_reps": "3 × 15",
+        "load": "20/25/25 lb",
+        "actual": "20/25/25 lb",
+        "notes": "Extra set",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
-        "rest": "90 s"
+        "source": "actual report",
+        "rest": "90–120 s after round"
       }
     },
     "Leg Press": {
@@ -2865,19 +2925,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s"
+        },
+        {
+          "index": 200,
+          "date": "2026-12-20",
+          "exercise": "Medicine ball chest pass",
+          "sets_reps": "3 × 6",
+          "load": "8 lb",
+          "actual": "8 lb",
+          "notes": "As planned",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after set"
         }
       ],
       "latest_completed": {
-        "index": 176,
-        "date": "2026-12-13",
+        "index": 200,
+        "date": "2026-12-20",
         "exercise": "Medicine ball chest pass",
         "sets_reps": "3 × 6",
         "load": "8 lb",
         "actual": "8 lb",
-        "notes": "Bouncing ball; substituted for slams.",
+        "notes": "As planned",
         "status": "completed",
         "source": "actual report",
-        "rest": "60 s"
+        "rest": "60 s after set"
       }
     },
     "Pallof press": {
@@ -2893,19 +2965,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s"
+        },
+        {
+          "index": 205,
+          "date": "2026-12-20",
+          "exercise": "Pallof press",
+          "sets_reps": "2 × 10 each",
+          "load": "10 lb",
+          "actual": "10 lb",
+          "notes": "As planned",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
-        "index": 165,
-        "date": "2026-12-05",
+        "index": 205,
+        "date": "2026-12-20",
         "exercise": "Pallof press",
-        "sets_reps": "3 × 10 EA",
-        "load": "Cable, 5–10lb",
-        "actual": "5 / 10 / 10lb, square all 10 reps",
-        "notes": "5 / 10 / 10lb, square all 10 reps | Single handle at chest height. Stand side-on, step out until the cable is tight, feet hip-width, knees soft. Hold the handle at your breastbone, press straight out, hold 2 s, bring back. Don't let it twist you. 10 reps, then turn around for the other side. Go up one plate only if it's easy to stay square.",
+        "sets_reps": "2 × 10 each",
+        "load": "10 lb",
+        "actual": "10 lb",
+        "notes": "As planned",
         "status": "completed",
         "source": "actual report",
-        "rest": "60 s"
+        "rest": "60 s after round"
       }
     },
     "Plank DB pull through": {
@@ -3922,19 +4006,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s"
+        },
+        {
+          "index": 206,
+          "date": "2026-12-20",
+          "exercise": "Suitcase carry",
+          "sets_reps": "2 × 30 s each",
+          "load": "30 lb",
+          "actual": "30 lb",
+          "notes": "As planned",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
-        "index": 166,
-        "date": "2026-12-05",
+        "index": 206,
+        "date": "2026-12-20",
         "exercise": "Suitcase carry",
-        "sets_reps": "3 × 0:30 EA side",
-        "load": "30–35lb dumbbell",
-        "actual": "30 / 35 / 35lb",
-        "notes": "30 / 35 / 35lb | Stay level, don't lean",
+        "sets_reps": "2 × 30 s each",
+        "load": "30 lb",
+        "actual": "30 lb",
+        "notes": "As planned",
         "status": "completed",
         "source": "actual report",
-        "rest": "60 s"
+        "rest": "60 s after round"
       }
     },
     "Suitcase march": {

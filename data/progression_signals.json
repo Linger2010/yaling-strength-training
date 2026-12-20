@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "ed5ded34dd61507c25389ed0e37fc251fed73e08",
-  "progression_blob_sha": "8472cd9cbeec4979e3255b10a1388af4df282cab",
+  "source_blob_sha": "797b2d6f67caa52b01f7a3bfe14cd5e902a7f70a",
+  "progression_blob_sha": "50075ffbedfd853bfa1a49cdc2c0252f6354c2ae",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -64,7 +64,7 @@
     },
     "Assisted neutral-grip pull-up": {
       "historical_count": 2,
-      "actual_count": 3,
+      "actual_count": 4,
       "actual": [
         {
           "date": "2026-12-03",
@@ -113,6 +113,22 @@
           ],
           "rir": null,
           "feedback": "Hard but a little easier than last time; painless right shoulder cracking sometimes."
+        },
+        {
+          "date": "2026-12-20",
+          "index": 204,
+          "exercise": "Assisted neutral-grip pull-up",
+          "actual": "60 lb assistance",
+          "sets_reps": "3 × 8",
+          "load": 60,
+          "unit": "assistance",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": null,
+          "feedback": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed"
         }
       ],
       "comparisons": [
@@ -124,10 +140,18 @@
           "sets_change": 0,
           "signal": "more_reps",
           "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-15",
+          "to": "2026-12-20",
+          "load_change": 0,
+          "total_rep_change": 0,
+          "sets_change": 0,
+          "signal": "same_output",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "performance_improvement_review",
         "rir_unknown"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -311,7 +335,7 @@
     },
     "Cable face pull": {
       "historical_count": 0,
-      "actual_count": 2,
+      "actual_count": 3,
       "actual": [
         {
           "date": "2026-12-03",
@@ -343,11 +367,26 @@
           ],
           "rir": null,
           "feedback": ""
+        },
+        {
+          "date": "2026-12-20",
+          "index": 207,
+          "exercise": "Cable face pull",
+          "actual": "15 lb",
+          "sets_reps": "3 × 15",
+          "load": 15,
+          "unit": "unspecified",
+          "reps": [
+            15,
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "Load as planned"
         }
       ],
       "comparisons": [],
       "flags": [
-        "limited_confirmed_history",
         "rir_unknown",
         "manual_comparison_required"
       ],
@@ -828,7 +867,7 @@
     },
     "Flat DB bench press": {
       "historical_count": 3,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-13",
@@ -845,12 +884,29 @@
           ],
           "rir": null,
           "feedback": "Neutral grip; upper arms approximately level with torso."
+        },
+        {
+          "date": "2026-12-20",
+          "index": 202,
+          "exercise": "Flat DB bench press",
+          "actual": "20/20/25 lb each",
+          "sets_reps": "12/12/6",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12,
+            6
+          ],
+          "rir": null,
+          "feedback": "Third set heavier"
         }
       ],
       "comparisons": [],
       "flags": [
         "limited_confirmed_history",
-        "rir_unknown"
+        "rir_unknown",
+        "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -881,7 +937,7 @@
     },
     "Goblet squat": {
       "historical_count": 2,
-      "actual_count": 2,
+      "actual_count": 3,
       "actual": [
         {
           "date": "2026-12-05",
@@ -914,11 +970,26 @@
           ],
           "rir": null,
           "feedback": "Maintain; aim for 12 reps."
+        },
+        {
+          "date": "2026-12-20",
+          "index": 201,
+          "exercise": "Goblet squat",
+          "actual": "35 lb",
+          "sets_reps": "3 × 12",
+          "load": 35,
+          "unit": "unspecified",
+          "reps": [
+            12,
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "Extra set"
         }
       ],
       "comparisons": [],
       "flags": [
-        "limited_confirmed_history",
         "rir_unknown",
         "manual_comparison_required"
       ],
@@ -1297,11 +1368,30 @@
     },
     "Leg extension": {
       "historical_count": 1,
-      "actual_count": 0,
-      "actual": [],
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-20",
+          "index": 203,
+          "exercise": "Leg extension",
+          "actual": "20/25/25 lb",
+          "sets_reps": "3 × 15",
+          "load": null,
+          "unit": null,
+          "reps": [
+            15,
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "Extra set"
+        }
+      ],
       "comparisons": [],
       "flags": [
-        "historical_only"
+        "limited_confirmed_history",
+        "rir_unknown",
+        "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -1412,7 +1502,7 @@
     },
     "Medicine ball chest pass": {
       "historical_count": 0,
-      "actual_count": 2,
+      "actual_count": 3,
       "actual": [
         {
           "date": "2026-12-03",
@@ -1445,11 +1535,26 @@
           ],
           "rir": null,
           "feedback": "Bouncing ball; substituted for slams."
+        },
+        {
+          "date": "2026-12-20",
+          "index": 200,
+          "exercise": "Medicine ball chest pass",
+          "actual": "8 lb",
+          "sets_reps": "3 × 6",
+          "load": 8,
+          "unit": "unspecified",
+          "reps": [
+            6,
+            6,
+            6
+          ],
+          "rir": null,
+          "feedback": "As planned"
         }
       ],
       "comparisons": [],
       "flags": [
-        "limited_confirmed_history",
         "rir_unknown",
         "manual_comparison_required"
       ],
@@ -1457,7 +1562,7 @@
     },
     "Pallof press": {
       "historical_count": 0,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-05",
@@ -1474,11 +1579,25 @@
           ],
           "rir": null,
           "feedback": "5 / 10 / 10lb, square all 10 reps | Single handle at chest height. Stand side-on, step out until the cable is tight, feet hip-width, knees soft. Hold the handle at your breastbone, press straight out, hold 2 s, bring back. Don't let it twist you. 10 reps, then turn around for the other side. Go up one plate only if it's easy to stay square."
+        },
+        {
+          "date": "2026-12-20",
+          "index": 205,
+          "exercise": "Pallof press",
+          "actual": "10 lb",
+          "sets_reps": "2 × 10 each",
+          "load": 10,
+          "unit": "unspecified",
+          "reps": [
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "As planned"
         }
       ],
       "comparisons": [],
       "flags": [
-        "progression_opportunity_review",
         "limited_confirmed_history",
         "rir_unknown",
         "manual_comparison_required"
@@ -2000,7 +2119,7 @@
     },
     "Suitcase carry": {
       "historical_count": 0,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-05",
@@ -2013,6 +2132,18 @@
           "reps": null,
           "rir": null,
           "feedback": "30 / 35 / 35lb | Stay level, don't lean"
+        },
+        {
+          "date": "2026-12-20",
+          "index": 206,
+          "exercise": "Suitcase carry",
+          "actual": "30 lb",
+          "sets_reps": "2 × 30 s each",
+          "load": 30,
+          "unit": "unspecified",
+          "reps": null,
+          "rir": null,
+          "feedback": "As planned"
         }
       ],
       "comparisons": [],
