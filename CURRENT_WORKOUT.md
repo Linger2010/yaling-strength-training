@@ -51,7 +51,7 @@ Actual: 15 resistance sets; box jumps 3 × 4 at 8 inches, felt easy. B 3 × 10 4
 ## Sat Dec 19 · Skipped
 - Full body not performed due to significant hamstring soreness. Original prescription preserved in prior Git revision; no completed sets.
 ## Sun Dec 20 · Full body at Bella Vista Barbell · Completed
-Actual: 15 resistance, 3 power, 2 core, 2 carry sets. B1 3 × 12 at 35 lb; B2 12/12/6 at 20/20/25 lb each; C1 3 × 15 at 20/25/25 lb; C2 assisted pull-ups 3 × 8 at 60 lb assistance; E 3 × 15 at 15 lb; others as planned. Original prescription below, not actual.
+Actual: 15 resistance, 3 power, 2 core, 2 carry sets. B1 3 × 12 at 35 lb; B2 12/12/6 at 20/20/25 lb each; C1 3 × 15 at 20/25/25 lb; C2 assisted pull-ups 3 × 8 at 60 lb assistance; E 3 × 15 at 15 lb; others as planned. Post-workout: 50 min; hamstring soreness 2/10; energy 8/10; bench third set estimated 1 RIR; painless right shoulder cracking during pull-ups. Original prescription below, not actual.
 **Focus:** Recovery-adjusted hypertrophy; general hamstring soreness 3/10, improving. Upper body 2–3 RIR, lower body 3–4 RIR. No loaded hinges or lower-body jumps. Provisional historical audit incomplete. 
 ### Warm-up · 8–10 minutes
 - Easy bike 2–3 min if comfortable; shoulder circles, wall slides 10, scapular retractions 10, bodyweight squats 10, external rotation isometric 2 × 20 s each, light press/pull rehearsal and squat rehearsal 25 lb × 6–8.
