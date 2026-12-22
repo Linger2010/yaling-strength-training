@@ -387,7 +387,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-01 | Hip abduction machine | 2 × 15 | 95lb+ | 105lb, both sets |
-| 2026-12-22 | Hip abduction machine | 2 × 15 | 105/110 lb | 105/110 lb; RIR not reported |
+| 2026-12-22 | Hip abduction machine | 2 × 15 | 105/110 lb | 105/110 lb; Maybe 2–3 RIR |
 
 ## hip abductions
 
@@ -408,7 +408,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-07-10 | Hip thrust machine | 4 × 8 | 45lb plate + 10lb plate EA | 45 lb each side, confirmed Dec 22; reps as prescribed |
 | 2026-08-18 | Hip thrust machine | 4 × 10-12 | 35lb+ EACH side |  |
 | 2026-12-01 | Hip thrust machine | 3 × 12 | 35lb plate EA side | 35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left |
-| 2026-12-22 | Hip thrust machine | 3 × 8 | 40/45/47.5 lb plates each side | 40/45/47.5 lb plates each side; Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included |
+| 2026-12-22 | Hip thrust machine | 3 × 8 | 40/45/47.5 lb plates each side | 40/45/47.5 lb plates each side; Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only; 95/105/110 lb with the 15 lb bar |
 
 ## in & out knee tucks
 
@@ -576,7 +576,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-11-24 | Seated Calf Raise | 3 × 12 reps | 15-20lb EA side |  |
-| 2026-12-22 | Seated Calf Raise | 2 × 12 | 15 lb each side | 15 lb each side; RIR not reported |
+| 2026-12-22 | Seated Calf Raise | 2 × 12 | 15 lb each side | 15 lb each side; Maybe 2–3 RIR |
 
 ## seated db around the world
 

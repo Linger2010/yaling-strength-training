@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "666a1da67ce36ded82ffad30122e8a72c312183b",
-  "progression_blob_sha": "4b585b40dcbdca18128c6923499928b47aa1fcbd",
+  "source_blob_sha": "5914e8d9aaa2f25776e9f90edb061b9a747d3fe2",
+  "progression_blob_sha": "bef4706c0e876da10bc277a35a0352e590633e77",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -559,7 +559,7 @@
             3,
             3
           ],
-          "feedback": "3 RIR; adjustable rack platform at setting 2, height not measured"
+          "feedback": "3 RIR; adjustable rack platform at setting 2, height not measured; rest as planned, confirmed by the user"
         }
       ],
       "comparisons": [
@@ -1230,14 +1230,16 @@
             15,
             15
           ],
-          "rir": null,
-          "feedback": "RIR not reported"
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "Maybe 2–3 RIR; rest as planned, confirmed by the user"
         }
       ],
       "comparisons": [],
       "flags": [
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -1302,7 +1304,7 @@
             2,
             3
           ],
-          "feedback": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included"
+          "feedback": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only; the machine bar adds 15 lb, so totals were 95/105/110 lb"
         }
       ],
       "comparisons": [],
@@ -1517,7 +1519,7 @@
             1,
             1
           ],
-          "feedback": "Maybe 1 RIR; planned 30 lb"
+          "feedback": "Maybe 1 RIR; planned 30 lb; rest as planned, confirmed by the user"
         }
       ],
       "comparisons": [],
@@ -1913,14 +1915,16 @@
             12,
             12
           ],
-          "rir": null,
-          "feedback": "RIR not reported"
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "Maybe 2–3 RIR; rest as planned, confirmed by the user"
         }
       ],
       "comparisons": [],
       "flags": [
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -2269,7 +2273,7 @@
             5
           ],
           "rir": null,
-          "feedback": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported)"
+          "feedback": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported); rest as planned, confirmed by the user"
         }
       ],
       "comparisons": [],

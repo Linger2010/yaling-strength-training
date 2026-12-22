@@ -5,7 +5,7 @@ Three sessions at Bella Vista Barbell: lower Tuesday, upper Thursday, full body 
 ## Mon Dec 21 · Recovery
 - Rest from lifting.
 ## Tue Dec 22 · Lower body strength · Completed
-Actual: barbell back squat 60 × 5, 65 × 5, 70 × 6 lb total (2–3 left). Hip thrust 40, 45, 47.5 lb each side × 8 (2–3 left). RDL 3 × 8 at 30 lb each (1–2 left). Step-ups 2 × 8 each leg at 20 lb each hand (3 left). Leg curl 2 × 12 at 40 lb (about 1 left). Hip abduction 105 and 110 lb × 15. Calf raises 2 × 12 at 15 lb each side. Squat jumps 3 × 5. No pain; feeling great and left ankle good afterwards. Original prescription below, not actual.
+Actual: barbell back squat 60 × 5, 65 × 5, 70 × 6 lb total (2–3 left). Hip thrust 40, 45, 47.5 lb each side × 8, or 95, 105, 110 lb with the 15 lb bar (2–3 left). RDL 3 × 8 at 30 lb each (1–2 left). Step-ups 2 × 8 each leg at 20 lb each hand (3 left). Leg curl 2 × 12 at 40 lb (about 1 left). Hip abduction 105 and 110 lb × 15 (2–3 left). Calf raises 2 × 12 at 15 lb each side (2–3 left). Squat jumps 3 × 5. No pain; feeling great and left ankle good afterwards. Original prescription below, not actual.
 **Focus:** Heavier squat, hip thrust and hinge for muscle and bone, plus a small dose of jumping. Target 2 RIR on squat, hip thrust and RDL; 1–2 RIR on the rest. 17 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 14, C 12, D 8, E 6, setup 4 minutes.
 ### Warm-up · 8 minutes
 - Easy bike 2–3 min.
