@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "d8e2f5f8d3f19f314cb76f83628ae11c2020c64e",
-  "progression_blob_sha": "ed826caa4961f85d9e2ec28dd1514f61458eaa14",
+  "source_blob_sha": "666a1da67ce36ded82ffad30122e8a72c312183b",
+  "progression_blob_sha": "4b585b40dcbdca18128c6923499928b47aa1fcbd",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -2260,12 +2260,16 @@
           "index": 208,
           "exercise": "Squat jump",
           "actual": "Bodyweight",
-          "sets_reps": "Not reported",
+          "sets_reps": "3 × 5",
           "load": null,
           "unit": null,
-          "reps": null,
+          "reps": [
+            5,
+            5,
+            5
+          ],
           "rir": null,
-          "feedback": "Completed; sets and reps not reported (plan was three sets of five)"
+          "feedback": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported)"
         }
       ],
       "comparisons": [],

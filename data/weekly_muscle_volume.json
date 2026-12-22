@@ -1,7 +1,7 @@
 {
-  "source_blob_sha": "d8e2f5f8d3f19f314cb76f83628ae11c2020c64e",
+  "source_blob_sha": "666a1da67ce36ded82ffad30122e8a72c312183b",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "60aaa6ba3924112c0d1a9bcb125a7d8860b6da61",
+  "plan_blob_sha": "a2a2bb449706a6dfc92911de7d09bb6c55f62c59",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1450,6 +1450,7 @@
       },
       "categories": {
         "actual": {
+          "power": 3,
           "resistance": 17
         },
         "planned": {
@@ -1459,15 +1460,7 @@
           "carry": 2
         }
       },
-      "unresolved": [
-        {
-          "date": "2026-12-22",
-          "exercise": "Squat jump",
-          "sets_reps": "Not reported",
-          "kind": "actual",
-          "reason": "set count not explicit"
-        }
-      ]
+      "unresolved": []
     }
   }
 }
