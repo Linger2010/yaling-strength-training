@@ -1,13 +1,14 @@
 # Training dashboard
 
-As of 2026-12-20. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
+As of 2026-12-22. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
 
-- Completed sessions: 27
+- Completed sessions: 28
 - Skipped sessions: 1 (2026-12-19, hamstring soreness; not counted as completed)
-- Exercise entries: 208 (including 1 skipped)
+- Exercise entries: 216 (including 1 skipped)
 - Exercise groups: 108 (107 with completed work, shown in the timeline; 1 skipped only)
-- Latest: 2026-12-20 full body at Bella Vista Barbell; 50 min; 15 resistance, 3 power, 2 core and 2 carry sets; energy 8/10 after; hamstring soreness 3/10 before, 2/10 after; right shoulder cracking without pain during assisted pull-ups; third bench set ~1 RIR (estimate), other RIR unknown.
-- Previous: 2026-12-17 home lower body; 15 confirmed resistance sets; 3 × 4 box jumps; duration unconfirmed; left ankle cracking and slight discomfort during calf raises.
+- Latest: 2026-12-22 lower body strength at Bella Vista Barbell; 17 resistance sets plus squat jumps (dose not reported); barbell back squat 60/65/70 lb total, hip thrust up to 47.5 lb each side; no pain reported; duration, energy and soreness not reported.
+- Previous: 2026-12-20 full body at Bella Vista Barbell; 50 min; 15 resistance, 3 power, 2 core and 2 carry sets; energy 8/10 after; hamstring soreness 3/10 before, 2/10 after; right shoulder cracking without pain during assisted pull-ups; third bench set ~1 RIR (estimate), other RIR unknown.
+- Earlier: 2026-12-17 home lower body; 15 confirmed resistance sets; 3 × 4 box jumps; duration unconfirmed; left ankle cracking and slight discomfort during calf raises.
 
 ## Monthly frequency
 
@@ -18,7 +19,7 @@ As of 2026-12-20. Counts reflect available records, not unrecorded workouts. All
 | 2026-09 | 2 |
 | 2026-10 | 4 |
 | 2026-11 | 5 |
-| 2026-12 | 8 |
+| 2026-12 | 9 |
 
 ## Recorded weekly frequency (Monday start)
 
@@ -36,6 +37,7 @@ As of 2026-12-20. Counts reflect available records, not unrecorded workouts. All
 | 2026-11-30 | 3 |
 | 2026-12-07 | 2 |
 | 2026-12-14 | 3 |
+| 2026-12-21 | 1 |
 
 Weeks without records are unknown, not necessarily zero training.
 

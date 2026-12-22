@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
-  "progression_blob_sha": "d80e346999f0539be6df100b8e780f5cfa755b83",
+  "source_blob_sha": "d8e2f5f8d3f19f314cb76f83628ae11c2020c64e",
+  "progression_blob_sha": "ed826caa4961f85d9e2ec28dd1514f61458eaa14",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -226,11 +226,33 @@
     },
     "Barbell back squat": {
       "historical_count": 1,
-      "actual_count": 0,
-      "actual": [],
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-22",
+          "index": 209,
+          "exercise": "Barbell back squat",
+          "actual": "60/65/70 lb total",
+          "sets_reps": "5/5/6",
+          "load": null,
+          "unit": null,
+          "reps": [
+            5,
+            5,
+            6
+          ],
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set"
+        }
+      ],
       "comparisons": [],
       "flags": [
-        "historical_only"
+        "progression_opportunity_review",
+        "limited_confirmed_history",
+        "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -484,7 +506,7 @@
     },
     "DB box step up": {
       "historical_count": 1,
-      "actual_count": 2,
+      "actual_count": 3,
       "actual": [
         {
           "date": "2026-12-05",
@@ -520,12 +542,39 @@
           ],
           "rir": null,
           "feedback": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed"
+        },
+        {
+          "date": "2026-12-22",
+          "index": 212,
+          "exercise": "DB box step up",
+          "actual": "20 lb each",
+          "sets_reps": "2 × 8 each",
+          "load": 20,
+          "unit": "each",
+          "reps": [
+            8,
+            8
+          ],
+          "rir": [
+            3,
+            3
+          ],
+          "feedback": "3 RIR; adjustable rack platform at setting 2, height not measured"
         }
       ],
-      "comparisons": [],
+      "comparisons": [
+        {
+          "from": "2026-12-17",
+          "to": "2026-12-22",
+          "load_change": 5,
+          "total_rep_change": -14,
+          "sets_change": -1,
+          "signal": "changed_dose",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
       "flags": [
-        "limited_confirmed_history",
-        "rir_unknown"
+        "reserve_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -740,7 +789,7 @@
     },
     "Dumbbell RDL": {
       "historical_count": 5,
-      "actual_count": 2,
+      "actual_count": 3,
       "actual": [
         {
           "date": "2026-12-01",
@@ -776,12 +825,40 @@
             2
           ],
           "feedback": "1–2 RIR"
+        },
+        {
+          "date": "2026-12-22",
+          "index": 211,
+          "exercise": "Dumbbell RDL",
+          "actual": "30 lb each",
+          "sets_reps": "3 × 8",
+          "load": 30,
+          "unit": "each",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "1–2 RIR; load per hand taken from the plan"
         }
       ],
-      "comparisons": [],
+      "comparisons": [
+        {
+          "from": "2026-12-17",
+          "to": "2026-12-22",
+          "load_change": 5,
+          "total_rep_change": -12,
+          "sets_change": 0,
+          "signal": "changed_dose",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
       "flags": [
-        "effort_review",
-        "limited_confirmed_history"
+        "effort_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -1124,7 +1201,7 @@
     },
     "Hip abduction machine": {
       "historical_count": 0,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-01",
@@ -1140,6 +1217,21 @@
           ],
           "rir": null,
           "feedback": "105lb, both sets"
+        },
+        {
+          "date": "2026-12-22",
+          "index": 214,
+          "exercise": "Hip abduction machine",
+          "actual": "105/110 lb",
+          "sets_reps": "2 × 15",
+          "load": null,
+          "unit": null,
+          "reps": [
+            15,
+            15
+          ],
+          "rir": null,
+          "feedback": "RIR not reported"
         }
       ],
       "comparisons": [],
@@ -1172,7 +1264,7 @@
     },
     "Hip thrust machine": {
       "historical_count": 2,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-01",
@@ -1192,11 +1284,29 @@
             2
           ],
           "feedback": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left"
+        },
+        {
+          "date": "2026-12-22",
+          "index": 210,
+          "exercise": "Hip thrust machine",
+          "actual": "40/45/47.5 lb plates each side",
+          "sets_reps": "3 × 8",
+          "load": null,
+          "unit": null,
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included"
         }
       ],
       "comparisons": [],
       "flags": [
-        "effort_review",
         "limited_confirmed_history",
         "manual_comparison_required"
       ],
@@ -1370,7 +1480,7 @@
     },
     "Leg curl machine": {
       "historical_count": 0,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-01",
@@ -1390,6 +1500,24 @@
             2
           ],
           "feedback": "30 / 30 / 35lb, ~1–2 left"
+        },
+        {
+          "date": "2026-12-22",
+          "index": 213,
+          "exercise": "Leg curl machine",
+          "actual": "40 lb",
+          "sets_reps": "2 × 12",
+          "load": 40,
+          "unit": "unspecified",
+          "reps": [
+            12,
+            12
+          ],
+          "rir": [
+            1,
+            1
+          ],
+          "feedback": "Maybe 1 RIR; planned 30 lb"
         }
       ],
       "comparisons": [],
@@ -1771,11 +1899,29 @@
     },
     "Seated Calf Raise": {
       "historical_count": 1,
-      "actual_count": 0,
-      "actual": [],
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-22",
+          "index": 215,
+          "exercise": "Seated Calf Raise",
+          "actual": "15 lb each side",
+          "sets_reps": "2 × 12",
+          "load": null,
+          "unit": null,
+          "reps": [
+            12,
+            12
+          ],
+          "rir": null,
+          "feedback": "RIR not reported"
+        }
+      ],
       "comparisons": [],
       "flags": [
-        "historical_only"
+        "limited_confirmed_history",
+        "rir_unknown",
+        "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -2091,7 +2237,7 @@
     },
     "Squat jump": {
       "historical_count": 0,
-      "actual_count": 1,
+      "actual_count": 2,
       "actual": [
         {
           "date": "2026-12-07",
@@ -2108,6 +2254,18 @@
           ],
           "rir": null,
           "feedback": "As planned, 3 x 5"
+        },
+        {
+          "date": "2026-12-22",
+          "index": 208,
+          "exercise": "Squat jump",
+          "actual": "Bodyweight",
+          "sets_reps": "Not reported",
+          "load": null,
+          "unit": null,
+          "reps": null,
+          "rir": null,
+          "feedback": "Completed; sets and reps not reported (plan was three sets of five)"
         }
       ],
       "comparisons": [],

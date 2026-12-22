@@ -2494,5 +2494,101 @@
     "status": "completed",
     "source": "actual report",
     "original_row": "| E | Cable face pull | 3 × 15 | 15 lb | 75 s after set | Load as planned |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Squat jump",
+    "sets_reps": "Not reported",
+    "load": "Bodyweight",
+    "rest": "Not reported",
+    "actual": "Bodyweight",
+    "notes": "Completed; sets and reps not reported (plan was three sets of five)",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A | Squat jump | Not reported | Bodyweight | Not reported | Completed; sets and reps not reported (plan was three sets of five) |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Barbell back squat",
+    "sets_reps": "5/5/6",
+    "load": "60/65/70 lb total",
+    "rest": "120 s after set",
+    "actual": "60/65/70 lb total",
+    "notes": "Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B | Barbell back squat | 5/5/6 | 60/65/70 lb total | 120 s after set | Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Hip thrust machine",
+    "sets_reps": "3 × 8",
+    "load": "40/45/47.5 lb plates each side",
+    "rest": "120 s",
+    "actual": "40/45/47.5 lb plates each side",
+    "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C1 | Hip thrust machine | 3 × 8 | 40/45/47.5 lb plates each side | 120 s | Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Dumbbell RDL",
+    "sets_reps": "3 × 8",
+    "load": "30 lb each",
+    "rest": "120 s",
+    "actual": "30 lb each",
+    "notes": "1–2 RIR; load per hand taken from the plan",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C2 | Dumbbell RDL | 3 × 8 | 30 lb each | 120 s | 1–2 RIR; load per hand taken from the plan |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "DB box step up",
+    "sets_reps": "2 × 8 each",
+    "load": "20 lb each",
+    "rest": "Not reported",
+    "actual": "20 lb each",
+    "notes": "3 RIR; adjustable rack platform at setting 2, height not measured",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D1 | DB box step up | 2 × 8 each | 20 lb each | Not reported | 3 RIR; adjustable rack platform at setting 2, height not measured |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Leg curl machine",
+    "sets_reps": "2 × 12",
+    "load": "40 lb",
+    "rest": "Not reported",
+    "actual": "40 lb",
+    "notes": "Maybe 1 RIR; planned 30 lb",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D2 | Leg curl machine | 2 × 12 | 40 lb | Not reported | Maybe 1 RIR; planned 30 lb |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Hip abduction machine",
+    "sets_reps": "2 × 15",
+    "load": "105/110 lb",
+    "rest": "Not reported",
+    "actual": "105/110 lb",
+    "notes": "RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E1 | Hip abduction machine | 2 × 15 | 105/110 lb | Not reported | RIR not reported |"
+  },
+  {
+    "date": "2026-12-22",
+    "exercise": "Seated Calf Raise",
+    "sets_reps": "2 × 12",
+    "load": "15 lb each side",
+    "rest": "Not reported",
+    "actual": "15 lb each side",
+    "notes": "RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E2 | Seated Calf Raise | 2 × 12 | 15 lb each side | Not reported | RIR not reported |"
   }
 ]

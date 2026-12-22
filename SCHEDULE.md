@@ -1,6 +1,6 @@
 # Schedule (Monday–Sunday) · Strength Week 1
 - Mon Dec 21: recovery
-- Tue Dec 22: lower body strength, Bella Vista Barbell — planned
+- Tue Dec 22: lower body strength, Bella Vista Barbell — completed, 17 resistance sets plus squat jumps
 - Wed Dec 23: rest; optional easy Pilates
 - Thu Dec 24: upper body strength, Bella Vista Barbell — planned; check holiday hours
 - Fri Dec 25: rest; no Pilates the day before full body
