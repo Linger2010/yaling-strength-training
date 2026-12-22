@@ -5,7 +5,7 @@ As of 2026-12-20. Counts reflect available records, not unrecorded workouts. All
 - Completed sessions: 27
 - Skipped sessions: 1 (2026-12-19, hamstring soreness; not counted as completed)
 - Exercise entries: 208 (including 1 skipped)
-- Exercise groups: 113
+- Exercise groups: 108 (107 with completed work, shown in the timeline; 1 skipped only)
 - Latest: 2026-12-20 full body at Bella Vista Barbell; 50 min; 15 resistance, 3 power, 2 core and 2 carry sets; energy 8/10 after; hamstring soreness 3/10 before, 2/10 after; right shoulder cracking without pain during assisted pull-ups; third bench set ~1 RIR (estimate), other RIR unknown.
 - Previous: 2026-12-17 home lower body; 15 confirmed resistance sets; 3 × 4 box jumps; duration unconfirmed; left ankle cracking and slight discomfort during calf raises.
 

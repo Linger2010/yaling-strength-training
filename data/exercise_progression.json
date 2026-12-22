@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "3e8e5b6598719b56bc767249338f5b44c8786e01",
+  "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
   "record_count": 208,
   "group_count": 108,
   "aliases": {
@@ -217,7 +217,7 @@
           "sets_reps": "3 × 8",
           "load": "60 lb assistance",
           "actual": "60 lb assistance",
-          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
+          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain; user confirmed Dec 22, 2026: neutral grip used",
           "status": "completed",
           "source": "actual report",
           "rest": "90–120 s after round"
@@ -230,7 +230,7 @@
         "sets_reps": "3 × 8",
         "load": "60 lb assistance",
         "actual": "60 lb assistance",
-        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
+        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain; user confirmed Dec 22, 2026: neutral grip used",
         "status": "completed",
         "source": "actual report",
         "rest": "90–120 s after round"
@@ -909,7 +909,7 @@
           "sets_reps": "3 × 10 each",
           "load": "15 lb each",
           "actual": "15 lb each",
-          "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+          "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -922,7 +922,7 @@
         "sets_reps": "3 × 10 each",
         "load": "15 lb each",
         "actual": "15 lb each",
-        "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+        "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"
@@ -2297,7 +2297,7 @@
           "sets_reps": "4 × 8",
           "load": "45lb plate + 10lb plate EA",
           "actual": null,
-          "notes": "45 lb plate each side",
+          "notes": "45 lb plate each side; user confirmed Dec 22, 2026: 45 lb each side",
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": "75 s"
@@ -2705,7 +2705,7 @@
           "sets_reps": "3 × 12",
           "load": "40lb",
           "actual": null,
-          "notes": "",
+          "notes": "user confirmed Dec 22, 2026: same machine as Dec 20, 2026; load used in August unconfirmed",
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": "90 s"
@@ -2717,7 +2717,7 @@
           "sets_reps": "3 × 15",
           "load": "20/25/25 lb",
           "actual": "20/25/25 lb",
-          "notes": "Extra set",
+          "notes": "Extra set; user confirmed Dec 22, 2026: same machine as Aug 18, 2026",
           "status": "completed",
           "source": "actual report",
           "rest": "90–120 s after round"
@@ -2730,7 +2730,7 @@
         "sets_reps": "3 × 15",
         "load": "20/25/25 lb",
         "actual": "20/25/25 lb",
-        "notes": "Extra set",
+        "notes": "Extra set; user confirmed Dec 22, 2026: same machine as Aug 18, 2026",
         "status": "completed",
         "source": "actual report",
         "rest": "90–120 s after round"
@@ -3029,7 +3029,7 @@
           "sets_reps": "2 × 12",
           "load": "Bodyweight",
           "actual": "Bodyweight",
-          "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+          "notes": "Substitute for occupied face pull cable; control, thumbs up. Later feedback (Dec 17): did not feel challenging.",
           "status": "completed",
           "source": "actual report",
           "rest": ""
@@ -3042,7 +3042,7 @@
         "sets_reps": "2 × 12",
         "load": "Bodyweight",
         "actual": "Bodyweight",
-        "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+        "notes": "Substitute for occupied face pull cable; control, thumbs up. Later feedback (Dec 17): did not feel challenging.",
         "status": "completed",
         "source": "actual report",
         "rest": ""
@@ -3549,7 +3549,7 @@
           "sets_reps": "3 × 15 each",
           "load": "20 lb",
           "actual": "20 lb",
-          "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+          "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed; correction Dec 22, 2026: \"pain unconfirmed\" superseded by the reported slight left ankle discomfort; swelling and instability still unconfirmed",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -3562,7 +3562,7 @@
         "sets_reps": "3 × 15 each",
         "load": "20 lb",
         "actual": "20 lb",
-        "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+        "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed; correction Dec 22, 2026: \"pain unconfirmed\" superseded by the reported slight left ankle discomfort; swelling and instability still unconfirmed",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"

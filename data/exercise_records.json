@@ -114,7 +114,7 @@
     "load": "45lb plate + 10lb plate EA",
     "rest": "75 s",
     "actual": null,
-    "notes": "45 lb plate each side",
+    "notes": "45 lb plate each side; user confirmed Dec 22, 2026: 45 lb each side",
     "status": "completed",
     "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
     "original_row": "| B | Hip thrust machine | 4 × 8 | 45lb plate + 10lb plate EA | 75 s | 45 lb plate each side |"
@@ -378,7 +378,7 @@
     "load": "40lb",
     "rest": "90 s",
     "actual": null,
-    "notes": "",
+    "notes": "user confirmed Dec 22, 2026: same machine as Dec 20, 2026; load used in August unconfirmed",
     "status": "completed",
     "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
     "original_row": "| C2 | Leg extension | 3 × 12 | 40lb | 90 s |  |"
@@ -2202,7 +2202,7 @@
     "load": "Bodyweight",
     "rest": "",
     "actual": "Bodyweight",
-    "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+    "notes": "Substitute for occupied face pull cable; control, thumbs up. Later feedback (Dec 17): did not feel challenging.",
     "status": "completed",
     "source": "actual report",
     "original_row": "| E1 | Prone T raises | 2 × 12 | Bodyweight | | Substitute for occupied face pull cable; control, thumbs up. |"
@@ -2382,7 +2382,7 @@
     "load": "15 lb each",
     "rest": "90 s after round",
     "actual": "15 lb each",
-    "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+    "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed",
     "status": "completed",
     "source": "actual report",
     "original_row": "| D1 | DB box step up | 3 × 10 each | 5 lb each | Extra set; height and reason for lower load unconfirmed |"
@@ -2394,7 +2394,7 @@
     "load": "20 lb",
     "rest": "90 s after round",
     "actual": "20 lb",
-    "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+    "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed; correction Dec 22, 2026: \"pain unconfirmed\" superseded by the reported slight left ankle discomfort; swelling and instability still unconfirmed",
     "status": "completed",
     "source": "actual report",
     "original_row": "| D2 | Single Leg Calf Raise | 3 × 15 each | 20 lb | Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed |"
@@ -2442,7 +2442,7 @@
     "load": "20/25/25 lb",
     "rest": "90–120 s after round",
     "actual": "20/25/25 lb",
-    "notes": "Extra set",
+    "notes": "Extra set; user confirmed Dec 22, 2026: same machine as Aug 18, 2026",
     "status": "completed",
     "source": "actual report",
     "original_row": "| C1 | Leg extension | 3 × 15 | 20/25/25 lb | 90–120 s after round | Extra set |"
@@ -2454,7 +2454,7 @@
     "load": "60 lb assistance",
     "rest": "90–120 s after round",
     "actual": "60 lb assistance",
-    "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
+    "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain; user confirmed Dec 22, 2026: neutral grip used",
     "status": "completed",
     "source": "actual report",
     "original_row": "| C2 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 90–120 s after round | Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed |"
