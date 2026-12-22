@@ -1,11 +1,13 @@
 # Training dashboard
 
-As of 2026-12-17. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
+As of 2026-12-20. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
 
-- Completed sessions: 26
-- Exercise entries: 200 (including 1 skipped)
+- Completed sessions: 27
+- Skipped sessions: 1 (2026-12-19, hamstring soreness; not counted as completed)
+- Exercise entries: 208 (including 1 skipped)
 - Exercise groups: 113
-- Latest: home lower body; 15 confirmed resistance sets; 3 × 4 box jumps; duration unconfirmed; left ankle cracking and slight discomfort during calf raises.
+- Latest: 2026-12-20 full body at Bella Vista Barbell; 50 min; 15 resistance, 3 power, 2 core and 2 carry sets; energy 8/10 after; hamstring soreness 3/10 before, 2/10 after; right shoulder cracking without pain during assisted pull-ups; third bench set ~1 RIR (estimate), other RIR unknown.
+- Previous: 2026-12-17 home lower body; 15 confirmed resistance sets; 3 × 4 box jumps; duration unconfirmed; left ankle cracking and slight discomfort during calf raises.
 
 ## Monthly frequency
 
@@ -16,7 +18,7 @@ As of 2026-12-17. Counts reflect available records, not unrecorded workouts. All
 | 2026-09 | 2 |
 | 2026-10 | 4 |
 | 2026-11 | 5 |
-| 2026-12 | 7 |
+| 2026-12 | 8 |
 
 ## Recorded weekly frequency (Monday start)
 
@@ -33,7 +35,7 @@ As of 2026-12-17. Counts reflect available records, not unrecorded workouts. All
 | 2026-11-23 | 2 |
 | 2026-11-30 | 3 |
 | 2026-12-07 | 2 |
-| 2026-12-14 | 2 |
+| 2026-12-14 | 3 |
 
 Weeks without records are unknown, not necessarily zero training.
 

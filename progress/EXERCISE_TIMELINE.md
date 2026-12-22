@@ -37,6 +37,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-03 | Assisted neutral-grip pull-up | 3 × 8 | 60lb assistance | 60lb assistance, all 8 reps every set |
 | 2026-12-13 | Assisted neutral-grip pull-up | 8/8/7 | 60 lb assistance | 60 lb assistance |
 | 2026-12-15 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance |
+| 2026-12-20 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance; right shoulder cracking, no pain; grip inferred from plan, not separately confirmed |
 
 ## banded glute kickback
 
@@ -122,6 +123,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-12-03 | Cable face pull | 3 × 15 | 10–15lb, rope | 10 / 15 / 15lb |
 | 2026-12-15 | Cable face pull | 2 × 15 | 10/15 lb | 10 / 15 lb |
+| 2026-12-20 | Cable face pull | 3 × 15 | 15 lb | 15 lb |
 
 ## chest-supported db row
 
@@ -169,7 +171,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells |  |
 | 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left |
-| 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; height unconfirmed |
+| 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; 8-inch default height per execution clarification |
 
 ## db deadbug
 
@@ -345,6 +347,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-13 | Flat DB bench press | 3 × 10 | 20 lb each | 20 lb each |
+| 2026-12-20 | Flat DB bench press | 12/12/6 | 20/20/25 lb each | 20/20/25 lb each; third set estimated ~1 RIR |
 
 ## flat treadmill walk
 
@@ -360,6 +363,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-26 | Goblet squat | 3 × 15 | 25lb Dumbbell |  |
 | 2026-12-05 | Goblet squat | 3 × 12 | 30lb dumbbell | As planned: 30lb, ~2–3 left |
 | 2026-12-13 | Goblet squat | 3 × 10 | 35 lb | 35 lb |
+| 2026-12-20 | Goblet squat | 3 × 12 | 35 lb | 35 lb; one extra set over plan |
 
 ## hammer curl
 
@@ -485,6 +489,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-08-18 | Leg extension | 3 × 12 | 40lb |  |
+| 2026-12-20 | Leg extension | 3 × 15 | 20/25/25 lb | 20/25/25 lb; one extra set over plan |
 
 ## leg press
 
@@ -529,12 +534,14 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-13 | Medicine ball chest pass | 3 × 6 | 8 lb | 8 lb |
+| 2026-12-20 | Medicine ball chest pass | 3 × 6 | 8 lb | 8 lb |
 
 ## pallof press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-05 | Pallof press | 3 × 10 EA | Cable, 5–10lb | 5 / 10 / 10lb, square all 10 reps |
+| 2026-12-20 | Pallof press | 2 × 10 each | 10 lb | 10 lb |
 
 ## plank db pull through
 
@@ -722,6 +729,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-05 | Suitcase carry | 3 × 0:30 EA side | 30–35lb dumbbell | 30 / 35 / 35lb |
+| 2026-12-20 | Suitcase carry | 2 × 30 s each | 30 lb | 30 lb |
 
 ## suitcase db march
 
