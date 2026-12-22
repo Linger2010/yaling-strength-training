@@ -1,7 +1,7 @@
 {
-  "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
+  "source_blob_sha": "d8e2f5f8d3f19f314cb76f83628ae11c2020c64e",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "21958c914d6bf0ea7e7f71ddc88a1f4d5f975adc",
+  "plan_blob_sha": "60aaa6ba3924112c0d1a9bcb125a7d8860b6da61",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1296,47 +1296,40 @@
       "unresolved": []
     },
     "2026-12-21": {
-      "actual": {},
-      "historical_prescription": {},
-      "planned": {
+      "actual": {
         "quads": {
-          "direct": 10,
+          "direct": 5,
           "indirect": 0,
           "dates": [
-            "2026-12-22",
-            "2026-12-26"
+            "2026-12-22"
           ]
         },
         "glutes": {
-          "direct": 16,
+          "direct": 11,
           "indirect": 2,
           "dates": [
-            "2026-12-22",
-            "2026-12-26"
+            "2026-12-22"
           ]
         },
         "core": {
           "direct": 0,
-          "indirect": 13,
+          "indirect": 8,
           "dates": [
-            "2026-12-22",
-            "2026-12-26"
+            "2026-12-22"
           ]
         },
         "hamstrings": {
-          "direct": 7,
+          "direct": 5,
           "indirect": 3,
           "dates": [
-            "2026-12-22",
-            "2026-12-26"
+            "2026-12-22"
           ]
         },
         "grip": {
           "direct": 0,
-          "indirect": 5,
+          "indirect": 3,
           "dates": [
-            "2026-12-22",
-            "2026-12-26"
+            "2026-12-22"
           ]
         },
         "hip_abductors": {
@@ -1352,7 +1345,10 @@
           "dates": [
             "2026-12-22"
           ]
-        },
+        }
+      },
+      "historical_prescription": {},
+      "planned": {
         "lats": {
           "direct": 11,
           "indirect": 0,
@@ -1415,17 +1411,63 @@
           "dates": [
             "2026-12-24"
           ]
+        },
+        "quads": {
+          "direct": 5,
+          "indirect": 0,
+          "dates": [
+            "2026-12-26"
+          ]
+        },
+        "glutes": {
+          "direct": 5,
+          "indirect": 0,
+          "dates": [
+            "2026-12-26"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 5,
+          "dates": [
+            "2026-12-26"
+          ]
+        },
+        "hamstrings": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-12-26"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 2,
+          "dates": [
+            "2026-12-26"
+          ]
         }
       },
       "categories": {
+        "actual": {
+          "resistance": 17
+        },
         "planned": {
-          "power": 9,
-          "resistance": 51,
+          "power": 6,
+          "resistance": 34,
           "core": 2,
           "carry": 2
         }
       },
-      "unresolved": []
+      "unresolved": [
+        {
+          "date": "2026-12-22",
+          "exercise": "Squat jump",
+          "sets_reps": "Not reported",
+          "kind": "actual",
+          "reason": "set count not explicit"
+        }
+      ]
     }
   }
 }

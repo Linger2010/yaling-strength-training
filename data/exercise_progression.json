@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
-  "record_count": 208,
+  "source_blob_sha": "d8e2f5f8d3f19f314cb76f83628ae11c2020c64e",
+  "record_count": 216,
   "group_count": 108,
   "aliases": {
     "Deadbug": "Dead bug",
@@ -345,19 +345,31 @@
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": ""
+        },
+        {
+          "index": 209,
+          "date": "2026-12-22",
+          "exercise": "Barbell back squat",
+          "sets_reps": "5/5/6",
+          "load": "60/65/70 lb total",
+          "actual": "60/65/70 lb total",
+          "notes": "Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s after set"
         }
       ],
       "latest_completed": {
-        "index": 128,
-        "date": "2026-11-24",
+        "index": 209,
+        "date": "2026-12-22",
         "exercise": "Barbell back squat",
-        "sets_reps": "4 × 5",
-        "load": "Bar → +7.5lb each side (bar assumed 35lb)",
-        "actual": null,
-        "notes": "",
+        "sets_reps": "5/5/6",
+        "load": "60/65/70 lb total",
+        "actual": "60/65/70 lb total",
+        "notes": "Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
-        "rest": ""
+        "source": "actual report",
+        "rest": "120 s after set"
       }
     },
     "Barbell incline press": {
@@ -913,19 +925,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
+        },
+        {
+          "index": 212,
+          "date": "2026-12-22",
+          "exercise": "DB box step up",
+          "sets_reps": "2 × 8 each",
+          "load": "20 lb each",
+          "actual": "20 lb each",
+          "notes": "3 RIR; adjustable rack platform at setting 2, height not measured",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "Not reported"
         }
       ],
       "latest_completed": {
-        "index": 198,
-        "date": "2026-12-17",
+        "index": 212,
+        "date": "2026-12-22",
         "exercise": "DB box step up",
-        "sets_reps": "3 × 10 each",
-        "load": "15 lb each",
-        "actual": "15 lb each",
-        "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed",
+        "sets_reps": "2 × 8 each",
+        "load": "20 lb each",
+        "actual": "20 lb each",
+        "notes": "3 RIR; adjustable rack platform at setting 2, height not measured",
         "status": "completed",
         "source": "actual report",
-        "rest": "90 s after round"
+        "rest": "Not reported"
       }
     },
     "DB hip thrust": {
@@ -1609,19 +1633,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
+        },
+        {
+          "index": 211,
+          "date": "2026-12-22",
+          "exercise": "Dumbbell RDL",
+          "sets_reps": "3 × 8",
+          "load": "30 lb each",
+          "actual": "30 lb each",
+          "notes": "1–2 RIR; load per hand taken from the plan",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s"
         }
       ],
       "latest_completed": {
-        "index": 197,
-        "date": "2026-12-17",
+        "index": 211,
+        "date": "2026-12-22",
         "exercise": "Dumbbell RDL",
-        "sets_reps": "3 × 12",
-        "load": "25 lb each",
-        "actual": "25 lb each",
-        "notes": "1–2 RIR",
+        "sets_reps": "3 × 8",
+        "load": "30 lb each",
+        "actual": "30 lb each",
+        "notes": "1–2 RIR; load per hand taken from the plan",
         "status": "completed",
         "source": "actual report",
-        "rest": "120 s after round"
+        "rest": "120 s"
       }
     },
     "Dumbbell reverse lunge": {
@@ -2217,19 +2253,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": ""
+        },
+        {
+          "index": 214,
+          "date": "2026-12-22",
+          "exercise": "Hip abduction machine",
+          "sets_reps": "2 × 15",
+          "load": "105/110 lb",
+          "actual": "105/110 lb",
+          "notes": "RIR not reported",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "Not reported"
         }
       ],
       "latest_completed": {
-        "index": 148,
-        "date": "2026-12-01",
+        "index": 214,
+        "date": "2026-12-22",
         "exercise": "Hip abduction machine",
         "sets_reps": "2 × 15",
-        "load": "95lb+",
-        "actual": "105lb, both sets",
-        "notes": "105lb, both sets | ",
+        "load": "105/110 lb",
+        "actual": "105/110 lb",
+        "notes": "RIR not reported",
         "status": "completed",
         "source": "actual report",
-        "rest": ""
+        "rest": "Not reported"
       }
     },
     "Hip abductions": {
@@ -2325,19 +2373,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": ""
+        },
+        {
+          "index": 210,
+          "date": "2026-12-22",
+          "exercise": "Hip thrust machine",
+          "sets_reps": "3 × 8",
+          "load": "40/45/47.5 lb plates each side",
+          "actual": "40/45/47.5 lb plates each side",
+          "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s"
         }
       ],
       "latest_completed": {
-        "index": 144,
-        "date": "2026-12-01",
+        "index": 210,
+        "date": "2026-12-22",
         "exercise": "Hip thrust machine",
-        "sets_reps": "3 × 12",
-        "load": "35lb plate EA side",
-        "actual": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left",
-        "notes": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left | Starts at 35lb per side, matching what you did for 10–12 in August. 1 s squeeze at top. Go up only if 3+ reps left.",
+        "sets_reps": "3 × 8",
+        "load": "40/45/47.5 lb plates each side",
+        "actual": "40/45/47.5 lb plates each side",
+        "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included",
         "status": "completed",
         "source": "actual report",
-        "rest": ""
+        "rest": "120 s"
       }
     },
     "In & out knee tucks": {
@@ -2681,19 +2741,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "75 s"
+        },
+        {
+          "index": 213,
+          "date": "2026-12-22",
+          "exercise": "Leg curl machine",
+          "sets_reps": "2 × 12",
+          "load": "40 lb",
+          "actual": "40 lb",
+          "notes": "Maybe 1 RIR; planned 30 lb",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "Not reported"
         }
       ],
       "latest_completed": {
-        "index": 147,
-        "date": "2026-12-01",
+        "index": 213,
+        "date": "2026-12-22",
         "exercise": "Leg curl machine",
-        "sets_reps": "3 × 12",
-        "load": "Start ~30–40lb",
-        "actual": "30 / 30 / 35lb, ~1–2 left",
-        "notes": "30 / 30 / 35lb, ~1–2 left | Pick a weight where the last 2 reps are hard",
+        "sets_reps": "2 × 12",
+        "load": "40 lb",
+        "actual": "40 lb",
+        "notes": "Maybe 1 RIR; planned 30 lb",
         "status": "completed",
         "source": "actual report",
-        "rest": "75 s"
+        "rest": "Not reported"
       }
     },
     "Leg extension": {
@@ -3261,19 +3333,31 @@
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": "90 s"
+        },
+        {
+          "index": 215,
+          "date": "2026-12-22",
+          "exercise": "Seated Calf Raise",
+          "sets_reps": "2 × 12",
+          "load": "15 lb each side",
+          "actual": "15 lb each side",
+          "notes": "RIR not reported",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "Not reported"
         }
       ],
       "latest_completed": {
-        "index": 133,
-        "date": "2026-11-24",
+        "index": 215,
+        "date": "2026-12-22",
         "exercise": "Seated Calf Raise",
-        "sets_reps": "3 × 12 reps",
-        "load": "15-20lb EA side",
-        "actual": null,
-        "notes": "",
+        "sets_reps": "2 × 12",
+        "load": "15 lb each side",
+        "actual": "15 lb each side",
+        "notes": "RIR not reported",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
-        "rest": "90 s"
+        "source": "actual report",
+        "rest": "Not reported"
       }
     },
     "Seated DB shoulder press": {
@@ -3849,19 +3933,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s"
+        },
+        {
+          "index": 208,
+          "date": "2026-12-22",
+          "exercise": "Squat jump",
+          "sets_reps": "Not reported",
+          "load": "Bodyweight",
+          "actual": "Bodyweight",
+          "notes": "Completed; sets and reps not reported (plan was three sets of five)",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "Not reported"
         }
       ],
       "latest_completed": {
-        "index": 167,
-        "date": "2026-12-07",
+        "index": 208,
+        "date": "2026-12-22",
         "exercise": "Squat jump",
-        "sets_reps": "3 × 5",
+        "sets_reps": "Not reported",
         "load": "Bodyweight",
-        "actual": "As planned, 3 x 5",
-        "notes": "As planned, 3 x 5 | Focus: jump as high as you can, land softly and quietly in a quarter squat, then stand and reset before the next rep. Stop the set if jumps get lower or landings get loud.",
+        "actual": "Bodyweight",
+        "notes": "Completed; sets and reps not reported (plan was three sets of five)",
         "status": "completed",
         "source": "actual report",
-        "rest": "60 s"
+        "rest": "Not reported"
       }
     },
     "Squat to calf raise": {

@@ -1,12 +1,11 @@
-# Training status — 2026-12-21
-## Current summary (written Dec 21, 2026 evening, Central time)
-- Phase: strength week 1 (Dec 21–27) planned. Hypertrophy week 3 (Dec 14–20) is complete.
-- Last completed: Dec 20 full body at Bella Vista Barbell, 50 min.
-- Readiness reported Dec 21: hamstrings not sore, slept very well, slight and improving muscle soreness around the shoulders and armpits, no shoulder, wrist or ankle pain. No bone density scan, fracture, condition or medication affecting training reported.
-- Next: Tue Dec 22 lower, Thu Dec 24 upper, Sat Dec 26 full body, all at Bella Vista Barbell (location confirmed).
-- Planned dose: 17, 19 and 15 resistance sets. Week 3 actual was 48; this plan is 51.
-- Watch: painless right shoulder cracking; left ankle during jumps and calf raises; hamstring soreness after hinges (it caused the Dec 19 skip).
-- Heavy lifts start at 2 RIR this first week, not to failure. Reassess Thursday and Saturday after each report.
+# Training status — 2026-12-22
+## Current summary (written Dec 22, 2026, Central time)
+- Phase: strength week 1 (Dec 21–27) under way, 1 of 3 sessions done.
+- Last completed: Dec 22 lower body at Bella Vista Barbell, 17 resistance sets plus squat jumps (sets and reps not reported). No pain reported. Duration, energy and soreness not reported.
+- Next: Thu Dec 24 upper, then Sat Dec 26 full body, both at Bella Vista Barbell. Thursday unchanged. Saturday loads unchanged, with a stricter hamstring rule on single-leg RDL.
+- Next lower session starting points: barbell squat 70 lb total for 5–6; hip thrust 47.5 lb each side for 8; RDL 30 lb each; leg curl 40 lb; step-ups slightly heavier at the same platform setting; hip abduction 110 lb; calf raises 15 lb each side toward 15 reps.
+- Why: squat and hip thrust ended with 2–3 left and step-ups with 3 left. RDL ended with 1–2 left and leg curl with about 1, so those hold.
+- Watch: hamstring soreness over the next 2 days (heavy hinges came before the Dec 19 skip); painless right shoulder cracking; left ankle.
 - Standing preferences: 60-minute sessions, cardio kept to a short warm-up; goals are muscle and bone density.
 
 # Dated log
@@ -86,3 +85,13 @@ Saturday skipped due to significant hamstring soreness; Sunday general soreness 
 
 
 Dec 20 post-workout feedback: hamstring soreness 2/10 (pre 3/10), energy 8/10, duration 50 min. Bench third set 6 reps at 25 lb each, estimated maximum 7 reps (~1 RIR, subjective). Right shoulder cracking during pull-up, no pain. Other exercise RIR and joint-specific feedback unconfirmed. Monday recovery retained; no later prescribed sessions; strength-phase transition conditional on delayed recovery and full review. Avoid automatic assistance reduction; consider physiotherapy for recurrent cracking with prior ache/weakness.
+
+## Status as of Dec 21, 2026 evening (before the week began)
+- Phase: strength week 1 (Dec 21–27) planned. Hypertrophy week 3 (Dec 14–20) is complete.
+- Last completed: Dec 20 full body at Bella Vista Barbell, 50 min.
+- Readiness reported Dec 21: hamstrings not sore, slept very well, slight and improving muscle soreness around the shoulders and armpits, no shoulder, wrist or ankle pain. No bone density scan, fracture, condition or medication affecting training reported.
+- Next: Tue Dec 22 lower, Thu Dec 24 upper, Sat Dec 26 full body, all at Bella Vista Barbell (location confirmed).
+- Planned dose: 17, 19 and 15 resistance sets. Week 3 actual was 48; this plan is 51.
+- Watch: painless right shoulder cracking; left ankle during jumps and calf raises; hamstring soreness after hinges (it caused the Dec 19 skip).
+- Heavy lifts start at 2 RIR this first week, not to failure. Reassess Thursday and Saturday after each report.
+- Standing preferences: 60-minute sessions, cardio kept to a short warm-up; goals are muscle and bone density.

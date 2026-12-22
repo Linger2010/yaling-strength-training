@@ -63,6 +63,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-11-24 | Barbell back squat | 4 × 5 | Bar → +7.5lb each side (bar assumed 35lb) |  |
+| 2026-12-22 | Barbell back squat | 5/5/6 | 60/65/70 lb total | 60/65/70 lb total; Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set |
 
 ## barbell incline press
 
@@ -164,6 +165,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells |  |
 | 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left |
 | 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; 8-inch default height per execution clarification |
+| 2026-12-22 | DB box step up | 2 × 8 each | 20 lb each | 20 lb each; 3 RIR; adjustable rack platform at setting 2, height not measured |
 
 ## db deadbug
 
@@ -306,6 +308,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-26 | Dumbbell RDL | 3 × 12 | 20lb Dumbbells |  |
 | 2026-12-01 | Dumbbell RDL | 3 × 12 | 25lb dumbbells | As planned, 25lb |
 | 2026-12-17 | Dumbbell RDL | 3 × 12 | 25 lb each | 1–2 RIR |
+| 2026-12-22 | Dumbbell RDL | 3 × 8 | 30 lb each | 30 lb each; 1–2 RIR; load per hand taken from the plan |
 
 ## elevated goblet squat
 
@@ -384,6 +387,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-01 | Hip abduction machine | 2 × 15 | 95lb+ | 105lb, both sets |
+| 2026-12-22 | Hip abduction machine | 2 × 15 | 105/110 lb | 105/110 lb; RIR not reported |
 
 ## hip abductions
 
@@ -404,6 +408,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-07-10 | Hip thrust machine | 4 × 8 | 45lb plate + 10lb plate EA | 45 lb each side, confirmed Dec 22; reps as prescribed |
 | 2026-08-18 | Hip thrust machine | 4 × 10-12 | 35lb+ EACH side |  |
 | 2026-12-01 | Hip thrust machine | 3 × 12 | 35lb plate EA side | 35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left |
+| 2026-12-22 | Hip thrust machine | 3 × 8 | 40/45/47.5 lb plates each side | 40/45/47.5 lb plates each side; Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included |
 
 ## in & out knee tucks
 
@@ -463,6 +468,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-01 | Leg curl machine | 3 × 12 | Start ~30–40lb | 30 / 30 / 35lb, ~1–2 left |
+| 2026-12-22 | Leg curl machine | 2 × 12 | 40 lb | 40 lb; Maybe 1 RIR; planned 30 lb |
 
 ## leg extension
 
@@ -570,6 +576,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-11-24 | Seated Calf Raise | 3 × 12 reps | 15-20lb EA side |  |
+| 2026-12-22 | Seated Calf Raise | 2 × 12 | 15 lb each side | 15 lb each side; RIR not reported |
 
 ## seated db around the world
 
@@ -674,6 +681,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-07 | Squat jump | 3 × 5 | Bodyweight | As planned, 3 x 5 |
+| 2026-12-22 | Squat jump | Not reported | Bodyweight | Bodyweight; Completed; sets and reps not reported (plan was three sets of five) |
 
 ## squat to calf raise
 

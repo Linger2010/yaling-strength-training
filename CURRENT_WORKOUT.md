@@ -4,7 +4,8 @@ Three sessions at Bella Vista Barbell: lower Tuesday, upper Thursday, full body 
 **Backups:** Every exercise lists what to do if the equipment is occupied or the weight is too heavy. Try a wait of about 2 minutes or swap the order within a block first. A weight is too heavy if you miss the lowest rep target or lose good form.
 ## Mon Dec 21 · Recovery
 - Rest from lifting.
-## Tue Dec 22 · Lower body strength (55–60 min)
+## Tue Dec 22 · Lower body strength · Completed
+Actual: barbell back squat 60 × 5, 65 × 5, 70 × 6 lb total (2–3 left). Hip thrust 40, 45, 47.5 lb each side × 8 (2–3 left). RDL 3 × 8 at 30 lb each (1–2 left). Step-ups 2 × 8 each leg at 20 lb each hand (3 left). Leg curl 2 × 12 at 40 lb (about 1 left). Hip abduction 105 and 110 lb × 15. Calf raises 2 × 12 at 15 lb each side. Squat jumps done, sets and reps not reported. No pain. Original prescription below, not actual.
 **Focus:** Heavier squat, hip thrust and hinge for muscle and bone, plus a small dose of jumping. Target 2 RIR on squat, hip thrust and RDL; 1–2 RIR on the rest. 17 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 14, C 12, D 8, E 6, setup 4 minutes.
 ### Warm-up · 8 minutes
 - Easy bike 2–3 min.
@@ -66,14 +67,14 @@ Muscle soreness around the shoulders of 0–3/10 that eases during the warm-up i
 - Easy bike 2–3 min.
 - Leg swings 10 each, bodyweight squats 10, hip hinges 10, wall slides 10, scapular push-ups on a bar 10.
 ### Block A · Power / straight sets — 3 sets
-- Squat jump — 3 × 5, bodyweight; Focus: Same as Tuesday, high jump, soft two-foot landing, full reset. Historical: Dec 7, 3 × 5, bodyweight. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
+- Squat jump — 3 × 5, bodyweight; Focus: Same as Tuesday, high jump, soft two-foot landing, full reset. Historical: Dec 22, completed, sets and reps not reported. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
 - Rest: 60 s after each set.
 ### Block B · Superset — 3 rounds
 - B1. Goblet squat — 3 × 8–10, 40 lb dumbbell; progress to 3 × 12 before adding load; Focus: One lighter set of 8 at 25 lb first. Elbows inside knees, even foot pressure. Historical: Dec 20, 3 × 12, 35 lb. If occupied: If the 40 is taken, use the 35 for 10–12 reps. If both are taken, Smith squat 3 × 8 at 50 lb total. If too heavy: 35 lb for 10–12 reps, then 30 lb if needed. Fallback: Use 35 lb if Tuesday soreness remains.
 - B2. Incline DB press — 3 × 8–10, 20 lb each; progress to 3 × 12 before 25 lb; Focus: Bench at 30–45 degrees, palms facing in, smooth lowering. Historical: Dec 15, 3 × 10, 20 lb each. If occupied: Incline push-up on a rack bar at about hip height, 3 × 8–10. If too heavy: 15 lb each for 12–15 reps.
 - Rest: 120 s after each round.
 ### Block C · Superset — 2 rounds + 1 pulldown set
-- C1. Single-leg RDL — 2 × 10 each, one 20 lb dumbbell; progress to steady balance and 12 reps each before adding load; Focus: Fingertips on a support, hips square, start left. Historical: Dec 13, 2 × 10 each, one 20 lb DB. If occupied: If the 20s are taken, use one 15 lb dumbbell for 12 reps each leg. If too heavy: One 10–15 lb dumbbell, keeping your fingertips on a support. Fallback: Omit it if hamstrings are sore above 3/10.
+- C1. Single-leg RDL — 2 × 10 each, one 20 lb dumbbell; progress to steady balance and 12 reps each before adding load; Focus: Fingertips on a support, hips square, start left. Historical: Dec 13, 2 × 10 each, one 20 lb DB. If occupied: If the 20s are taken, use one 15 lb dumbbell for 12 reps each leg. If too heavy: One 10–15 lb dumbbell, keeping your fingertips on a support. Fallback: Do 1 set if hamstring soreness is 2/10, and omit it above that. Tuesday's RDLs and leg curls were close to your limit.
 - C2. Lat pulldown — 3 × 10–12, start at 30 lb and adjust to 2 RIR; Focus: Palms facing each other if that handle is there, elbows toward ribs, no leaning back. Historical: No matching bilateral record. If occupied: Assisted neutral-grip pull-up, 3 × 6–8 at 60 lb assistance. If too heavy: Move the pin up one plate at a time until you get 10 clean reps.
 - Rest: 90 s after each round or extra set.
 ### Block D · Superset — 2 rounds
@@ -85,6 +86,6 @@ Muscle soreness around the shoulders of 0–3/10 that eases during the warm-up i
 - E2. Suitcase carry — 2 × 30 s each, 35 lb; progress to 40 s before adding load; Focus: Walk tall, no leaning, slow steps. Historical: Dec 20, 2 × 30 s each, 30 lb. If occupied: If the 35 is taken, carry 30 lb for 40 s each side. If too heavy: 30 lb, then 25 lb if you still lean.
 - Rest: 60 s after each round.
 ### Coaching notes
-Thursday's and Tuesday's results will change these loads, so check again before Saturday. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher.
+Rechecked after Tuesday; loads stay the same. Thursday's results may still change them, so check again before Saturday. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher.
 ## Sun Dec 27 · Rest
 - Optional easy Pilates.
