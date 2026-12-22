@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "3e8e5b6598719b56bc767249338f5b44c8786e01",
-  "progression_blob_sha": "3b4ee20fa3c6d104bd37a39bbecd127f00a5c5b8",
+  "source_blob_sha": "28fe24cd579bcab76a7dfde825997e8e94d2e48e",
+  "progression_blob_sha": "0f2785f80022c9a114d669db3f9040d2c8d5d09d",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -21,7 +21,7 @@
             10
           ],
           "rir": null,
-          "feedback": "3 x 10 EA, a bit challenging "
+          "feedback": "3 x 10 EA, a bit challenging"
         }
       ],
       "comparisons": [],
@@ -80,7 +80,7 @@
             8
           ],
           "rir": null,
-          "feedback": "60lb assistance, all 8 reps every set | Palms facing each other. Assistance raised to 60lb because reps went from 6 to 8."
+          "feedback": "60lb assistance, all 8 reps every set"
         },
         {
           "date": "2026-12-13",
@@ -152,6 +152,7 @@
         }
       ],
       "flags": [
+        "symptom_review",
         "rir_unknown"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -180,7 +181,7 @@
           "unit": null,
           "reps": null,
           "rir": null,
-          "feedback": "Loops 5 and 7, 2 x 12 EA way, not hard "
+          "feedback": "Loops 5 and 7, 2 x 12 EA way, not hard"
         }
       ],
       "comparisons": [],
@@ -210,7 +211,7 @@
             15
           ],
           "rir": null,
-          "feedback": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter "
+          "feedback": "Loops 2 and 10, 3 x 15, easy; couldn't hold shorter"
         }
       ],
       "comparisons": [],
@@ -311,7 +312,7 @@
             12
           ],
           "rir": null,
-          "feedback": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard "
+          "feedback": "Backpack (reMarkable, 2 small water bottles, other items; roughly 5–8lb), 3 x 12 EA, pretty hard"
         }
       ],
       "comparisons": [],
@@ -351,7 +352,7 @@
             15
           ],
           "rir": null,
-          "feedback": "10 / 15 / 15lb | Standing. Pulley at forehead height, rope attachment, palms facing in. Step back until arms are straight. Pull rope toward eyes, splitting the ends apart, elbows high and wide. 1 s squeeze, slow return."
+          "feedback": "10 / 15 / 15lb"
         },
         {
           "date": "2026-12-15",
@@ -410,7 +411,7 @@
             12
           ],
           "rir": null,
-          "feedback": "15 / 20 / 20lb | Lie face down on bench at 30–45°, chest on pad, feet on floor. Both arms together, palms facing in. Pull elbows back toward hips, squeeze shoulder blades, 1 s pause."
+          "feedback": "15 / 20 / 20lb"
         },
         {
           "date": "2026-12-13",
@@ -498,8 +499,11 @@
             10,
             10
           ],
-          "rir": null,
-          "feedback": "As planned: 15lb, ~2–3 left | "
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "As planned: 15lb, ~2–3 left"
         },
         {
           "date": "2026-12-17",
@@ -515,7 +519,7 @@
             10
           ],
           "rir": null,
-          "feedback": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification"
+          "feedback": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed"
         }
       ],
       "comparisons": [],
@@ -622,7 +626,7 @@
             10
           ],
           "rir": null,
-          "feedback": "1 set of 20 EA "
+          "feedback": "1 set of 20 EA"
         }
       ],
       "comparisons": [],
@@ -752,7 +756,7 @@
             12
           ],
           "rir": null,
-          "feedback": "As planned, 25lb | 3 s lowering"
+          "feedback": "As planned, 25lb"
         },
         {
           "date": "2026-12-17",
@@ -798,14 +802,17 @@
             10,
             10
           ],
-          "rir": null,
-          "feedback": "15lb dumbbells, all sets, ~1–2 left | "
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "15lb dumbbells, all sets, ~1–2 left"
         }
       ],
       "comparisons": [],
       "flags": [
+        "effort_review",
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -854,7 +861,7 @@
           "unit": null,
           "reps": null,
           "rir": null,
-          "feedback": "As planned, 30lb EA hand | Tall posture, slow steps"
+          "feedback": "As planned, 30lb EA hand"
         }
       ],
       "comparisons": [],
@@ -955,8 +962,11 @@
             12,
             12
           ],
-          "rir": null,
-          "feedback": "As planned: 30lb, ~2–3 left | "
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "As planned: 30lb, ~2–3 left"
         },
         {
           "date": "2026-12-13",
@@ -991,8 +1001,19 @@
           "feedback": "Extra set"
         }
       ],
-      "comparisons": [],
+      "comparisons": [
+        {
+          "from": "2026-12-13",
+          "to": "2026-12-20",
+          "load_change": 0,
+          "total_rep_change": 6,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "load unit not recorded; candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
       "flags": [
+        "performance_improvement_review",
         "rir_unknown",
         "manual_comparison_required"
       ],
@@ -1015,7 +1036,7 @@
             12
           ],
           "rir": null,
-          "feedback": "15lb all sets | Palms facing each other the whole rep (like holding hammers). Elbows stay at your sides."
+          "feedback": "15lb all sets"
         },
         {
           "date": "2026-12-15",
@@ -1069,7 +1090,7 @@
             10
           ],
           "rir": null,
-          "feedback": "Two legs, 3 x 10, very easy "
+          "feedback": "Two legs, 3 x 10, very easy"
         }
       ],
       "comparisons": [],
@@ -1118,7 +1139,7 @@
             15
           ],
           "rir": null,
-          "feedback": "105lb, both sets | "
+          "feedback": "105lb, both sets"
         }
       ],
       "comparisons": [],
@@ -1166,14 +1187,17 @@
             12,
             12
           ],
-          "rir": null,
-          "feedback": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left | Starts at 35lb per side, matching what you did for 10–12 in August. 1 s squeeze at top. Go up only if 3+ reps left."
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left"
         }
       ],
       "comparisons": [],
       "flags": [
+        "effort_review",
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -1215,8 +1239,11 @@
             10,
             10
           ],
-          "rir": null,
-          "feedback": "20lb, all 10 reps every set, ~1–2 left | Bench at 30–45° (second or third notch up). Lower to upper chest, elbows about 45° from body. Neutral grip if right wrist complains."
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "20lb, all 10 reps every set, ~1–2 left"
         },
         {
           "date": "2026-12-15",
@@ -1237,6 +1264,7 @@
       ],
       "comparisons": [],
       "flags": [
+        "symptom_review",
         "limited_confirmed_history",
         "rir_unknown"
       ],
@@ -1266,12 +1294,12 @@
           "unit": null,
           "reps": null,
           "rir": null,
-          "feedback": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking. | Grip the bar so the wrist stays straight. Lower the bar one notch when 10 reps feel easy. Round dumbbells roll, so don't use them as handles. Skip if the right shoulder isn't fully normal and do an extra set of single-arm rows instead."
+          "feedback": "Rack bar: set 1 at hip height, sets 2–3 one notch lower; 10 reps every set. Painless shoulder cracking."
         }
       ],
       "comparisons": [],
       "flags": [
-        "progression_opportunity_review",
+        "symptom_review",
         "limited_confirmed_history",
         "rir_unknown",
         "manual_comparison_required"
@@ -1328,7 +1356,7 @@
             12
           ],
           "rir": null,
-          "feedback": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder) | "
+          "feedback": "5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder)"
         }
       ],
       "comparisons": [],
@@ -1357,14 +1385,17 @@
             12,
             12
           ],
-          "rir": null,
-          "feedback": "30 / 30 / 35lb, ~1–2 left | Pick a weight where the last 2 reps are hard"
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "30 / 30 / 35lb, ~1–2 left"
         }
       ],
       "comparisons": [],
       "flags": [
+        "effort_review",
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -1436,7 +1467,7 @@
             4
           ],
           "rir": null,
-          "feedback": "Mid-shin (half knee height), 3 x 4 | Trains power: max effort every jump, low reps, full rest. If easy, raise the box instead of adding reps. Height: mid-shin (~12 in) for set 1, up to just below the knee (16–18 in) if landings stay soft; knee height is the ceiling. Land quietly in a quarter squat; if you must tuck your knees to your chest, the box is too high. Always step down. During rest: 5 slow hip airplanes EA side."
+          "feedback": "Mid-shin (half knee height), 3 x 4"
         },
         {
           "date": "2026-12-17",
@@ -1492,7 +1523,7 @@
             8
           ],
           "rir": null,
-          "feedback": "8lb ball, all sets | Every rep fast and hard. Heavier ball before more reps."
+          "feedback": "8lb ball, all sets"
         }
       ],
       "comparisons": [],
@@ -1521,7 +1552,7 @@
             6
           ],
           "rir": null,
-          "feedback": "6 / 8 / 8lb ball | Trains speed: 6 max-speed throws, then rest. If 6 feels light, use a heavier ball, not more throws. During rest: band external rotations x10, right side."
+          "feedback": "6 / 8 / 8lb ball"
         },
         {
           "date": "2026-12-13",
@@ -1556,7 +1587,17 @@
           "feedback": "As planned"
         }
       ],
-      "comparisons": [],
+      "comparisons": [
+        {
+          "from": "2026-12-13",
+          "to": "2026-12-20",
+          "load_change": 0,
+          "total_rep_change": 0,
+          "sets_change": 0,
+          "signal": "same_output",
+          "comparability": "load unit not recorded; candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
       "flags": [
         "rir_unknown",
         "manual_comparison_required"
@@ -1581,7 +1622,7 @@
             10
           ],
           "rir": null,
-          "feedback": "5 / 10 / 10lb, square all 10 reps | Single handle at chest height. Stand side-on, step out until the cable is tight, feet hip-width, knees soft. Hold the handle at your breastbone, press straight out, hold 2 s, bring back. Don't let it twist you. 10 reps, then turn around for the other side. Go up one plate only if it's easy to stay square."
+          "feedback": "5 / 10 / 10lb, square all 10 reps"
         },
         {
           "date": "2026-12-20",
@@ -1634,7 +1675,7 @@
             12
           ],
           "rir": null,
-          "feedback": "Substitute for occupied face pull cable; control, thumbs up."
+          "feedback": "Substitute for occupied face pull cable; control, thumbs up. Later feedback (Dec 17): did not feel challenging."
         }
       ],
       "comparisons": [],
@@ -1702,7 +1743,7 @@
             12
           ],
           "rir": null,
-          "feedback": "10 / 15lb (2 sets) | "
+          "feedback": "10 / 15lb (2 sets)"
         },
         {
           "date": "2026-12-15",
@@ -1756,7 +1797,7 @@
             10
           ],
           "rir": null,
-          "feedback": "15lb, all 10 reps every set | Bench upright (80–90°), back against the pad. Press straight up from shoulder height, palms facing in. Don't arch your lower back off the pad."
+          "feedback": "15lb, all 10 reps every set"
         },
         {
           "date": "2026-12-13",
@@ -1795,6 +1836,7 @@
       ],
       "comparisons": [],
       "flags": [
+        "symptom_review",
         "rir_unknown"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -1867,7 +1909,7 @@
             15
           ],
           "rir": null,
-          "feedback": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed"
+          "feedback": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed; correction Dec 22, 2026: \"pain unconfirmed\" superseded by the reported slight left ankle discomfort; swelling and instability still unconfirmed"
         }
       ],
       "comparisons": [],
@@ -1896,14 +1938,17 @@
             12,
             12
           ],
-          "rir": null,
-          "feedback": "As planned: 20lb, ~1 left | Hand on bench, neutral grip"
+          "rir": [
+            1,
+            1
+          ],
+          "feedback": "As planned: 20lb, ~1 left"
         }
       ],
       "comparisons": [],
       "flags": [
+        "effort_review",
         "limited_confirmed_history",
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -1926,7 +1971,7 @@
             12
           ],
           "rir": null,
-          "feedback": "3 x 12 EA, pretty hard "
+          "feedback": "3 x 12 EA, pretty hard"
         }
       ],
       "comparisons": [],
@@ -1955,8 +2000,11 @@
             10,
             10
           ],
-          "rir": null,
-          "feedback": "As planned: 20lb, ~2–3 left | For balance as much as strength: slow and controlled."
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "As planned: 20lb, ~2–3 left"
         },
         {
           "date": "2026-12-13",
@@ -2010,7 +2058,7 @@
             8
           ],
           "rir": null,
-          "feedback": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps | Swapped from barbell back squat because the rack was taken. Same weight all 3 sets; add 2.5lb per side only if a set leaves 3+ reps."
+          "feedback": "Smith machine instead (20lb bar): 45 / 50 / 50lb total (25 / 30 / 30lb plates across both sides), all 8 reps"
         }
       ],
       "comparisons": [],
@@ -2059,7 +2107,7 @@
             5
           ],
           "rir": null,
-          "feedback": "As planned, 3 x 5 "
+          "feedback": "As planned, 3 x 5"
         }
       ],
       "comparisons": [],
@@ -2134,7 +2182,7 @@
           "unit": null,
           "reps": null,
           "rir": null,
-          "feedback": "30 / 35 / 35lb | Stay level, don't lean"
+          "feedback": "30 / 35 / 35lb"
         },
         {
           "date": "2026-12-20",
@@ -2226,7 +2274,7 @@
           "unit": null,
           "reps": null,
           "rir": null,
-          "feedback": "2 x 45 s, very hard "
+          "feedback": "2 x 45 s, very hard"
         }
       ],
       "comparisons": [],

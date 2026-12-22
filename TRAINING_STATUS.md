@@ -1,4 +1,15 @@
-# Training status — 2026-12-15
+# Training status — 2026-12-20
+## Current summary (written Dec 22, 2026)
+- Phase: hypertrophy week 3 (Dec 14–20) complete. Strength phase is conditional on recovery and a full review; no later workout is prescribed.
+- Last completed: Dec 20 full body at Bella Vista Barbell, 50 min, energy 8/10 and hamstring soreness 2/10 afterwards. Dec 19 was skipped because of hamstring soreness.
+- Week 3 total: 48 resistance, 6 power, 2 core and 2 carry sets.
+- Watch: painless right shoulder cracking (latest Dec 20, pull-ups); slight left ankle discomfort during loaded single-leg calf raises on Dec 17.
+- Next: check current soreness, energy, sleep, shoulder and ankle before planning.
+- Superseded entries below: Dec 17 step-ups were 15 lb each at 8 inches, not 5 lb; Dec 17 box jumps were 3 × 4 at 8 inches; the Dec 7 session was in a hotel room, not at home.
+
+# Dated log
+Entries below are kept as written. Later entries and the summary above take precedence.
+## Status as of 2026-12-15
 Hypertrophy week 2 complete (2 sessions Dec 7–13). Last completed Dec 15 upper body, 45–60 min, 18 resistance sets plus 8 min easy flat walk. Week 3 Dec 14–20 began recovery-adjusted; Tuesday readiness improved substantially; Thursday normal hypertrophy anticipated, next heavier phase subject to feedback.
 ## Dec 14 readiness
 Cycle day 1; energy 4/10; hip/glute soreness 7/10; leg soreness 6/10; cramps 1/10; sleep 7–8 h; no other observations reported. Rest from lifting today.

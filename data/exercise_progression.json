@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "3e8e5b6598719b56bc767249338f5b44c8786e01",
+  "source_blob_sha": "28fe24cd579bcab76a7dfde825997e8e94d2e48e",
   "record_count": 208,
   "group_count": 108,
   "aliases": {
@@ -909,7 +909,7 @@
           "sets_reps": "3 × 10 each",
           "load": "15 lb each",
           "actual": "15 lb each",
-          "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+          "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -922,7 +922,7 @@
         "sets_reps": "3 × 10 each",
         "load": "15 lb each",
         "actual": "15 lb each",
-        "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification",
+        "notes": "Extra set; height unconfirmed; original 5 lb report corrected as typo.; default 8-inch height per execution clarification; correction Dec 22, 2026: \"height unconfirmed\" superseded, 8 inches as prescribed",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"
@@ -3029,7 +3029,7 @@
           "sets_reps": "2 × 12",
           "load": "Bodyweight",
           "actual": "Bodyweight",
-          "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+          "notes": "Substitute for occupied face pull cable; control, thumbs up. Later feedback (Dec 17): did not feel challenging.",
           "status": "completed",
           "source": "actual report",
           "rest": ""
@@ -3042,7 +3042,7 @@
         "sets_reps": "2 × 12",
         "load": "Bodyweight",
         "actual": "Bodyweight",
-        "notes": "Substitute for occupied face pull cable; control, thumbs up.",
+        "notes": "Substitute for occupied face pull cable; control, thumbs up. Later feedback (Dec 17): did not feel challenging.",
         "status": "completed",
         "source": "actual report",
         "rest": ""
@@ -3549,7 +3549,7 @@
           "sets_reps": "3 × 15 each",
           "load": "20 lb",
           "actual": "20 lb",
-          "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+          "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed; correction Dec 22, 2026: \"pain unconfirmed\" superseded by the reported slight left ankle discomfort; swelling and instability still unconfirmed",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -3562,7 +3562,7 @@
         "sets_reps": "3 × 15 each",
         "load": "20 lb",
         "actual": "20 lb",
-        "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed",
+        "notes": "Extra set; left ankle cracking, right ankle good; pain/swelling/instability unconfirmed; follow-up: slight left ankle discomfort toward end; prior gym calf machine symptom-free; swelling/instability unconfirmed; correction Dec 22, 2026: \"pain unconfirmed\" superseded by the reported slight left ankle discomfort; swelling and instability still unconfirmed",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"

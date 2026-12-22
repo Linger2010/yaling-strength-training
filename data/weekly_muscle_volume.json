@@ -1,5 +1,5 @@
 {
-  "source_blob_sha": "3e8e5b6598719b56bc767249338f5b44c8786e01",
+  "source_blob_sha": "28fe24cd579bcab76a7dfde825997e8e94d2e48e",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
   "plan_blob_sha": "5346273c85282bb87951f9cf60241f9b775921ee",
   "weeks": {
@@ -428,7 +428,8 @@
       "categories": {
         "historical_prescription": {
           "resistance": 63,
-          "core": 6
+          "core": 6,
+          "cardio_minutes": 10
         }
       },
       "unresolved": []
@@ -542,7 +543,8 @@
           "resistance": 46,
           "core": 12,
           "stability": 6,
-          "carry": 3
+          "carry": 3,
+          "cardio_minutes": 10
         }
       },
       "unresolved": []

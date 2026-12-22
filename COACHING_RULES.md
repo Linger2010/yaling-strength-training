@@ -43,3 +43,6 @@ Freshly review and apply EXERCISE_SELECTION.md before every programming decision
 
 ## Automated analytics validation
 GitHub Actions workflow .github/workflows/coaching-analytics.yml regenerates the three derived JSON files on relevant main pushes or manual dispatch and runs scripts/validate-coaching-data.mjs before committing only derived files. Verify workflow outcome and source freshness; do not rely on pending or failed automation. Same-interaction coaching and source review remain mandatory. Unknown historical set ranges remain unresolved rather than guessed. No automated workout changes. The workflow does not replace manual qualitative review or the programming audit.
+
+## Reading the load field in exercise records
+In data/exercise_records.json, rows dated Dec 1–7, 2026 use load (and sets_reps) for the prescription; the performed load and any changed dose are in actual. From Dec 13, 2026 load and sets_reps hold what was performed. For Shelby rows, dated before December 2026, both fields are prescriptions and actual is empty. Read actual first wherever it is present. Do not rewrite the original rows to make the fields uniform.
