@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "28fe24cd579bcab76a7dfde825997e8e94d2e48e",
+  "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
   "record_count": 208,
   "group_count": 108,
   "aliases": {
@@ -217,7 +217,7 @@
           "sets_reps": "3 × 8",
           "load": "60 lb assistance",
           "actual": "60 lb assistance",
-          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
+          "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain; user confirmed Dec 22, 2026: neutral grip used",
           "status": "completed",
           "source": "actual report",
           "rest": "90–120 s after round"
@@ -230,7 +230,7 @@
         "sets_reps": "3 × 8",
         "load": "60 lb assistance",
         "actual": "60 lb assistance",
-        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain",
+        "notes": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain; user confirmed Dec 22, 2026: neutral grip used",
         "status": "completed",
         "source": "actual report",
         "rest": "90–120 s after round"
@@ -2297,7 +2297,7 @@
           "sets_reps": "4 × 8",
           "load": "45lb plate + 10lb plate EA",
           "actual": null,
-          "notes": "45 lb plate each side",
+          "notes": "45 lb plate each side; user confirmed Dec 22, 2026: 45 lb each side",
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": "75 s"
@@ -2705,7 +2705,7 @@
           "sets_reps": "3 × 12",
           "load": "40lb",
           "actual": null,
-          "notes": "",
+          "notes": "user confirmed Dec 22, 2026: same machine as Dec 20, 2026; load used in August unconfirmed",
           "status": "completed",
           "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
           "rest": "90 s"
@@ -2717,7 +2717,7 @@
           "sets_reps": "3 × 15",
           "load": "20/25/25 lb",
           "actual": "20/25/25 lb",
-          "notes": "Extra set",
+          "notes": "Extra set; user confirmed Dec 22, 2026: same machine as Aug 18, 2026",
           "status": "completed",
           "source": "actual report",
           "rest": "90–120 s after round"
@@ -2730,7 +2730,7 @@
         "sets_reps": "3 × 15",
         "load": "20/25/25 lb",
         "actual": "20/25/25 lb",
-        "notes": "Extra set",
+        "notes": "Extra set; user confirmed Dec 22, 2026: same machine as Aug 18, 2026",
         "status": "completed",
         "source": "actual report",
         "rest": "90–120 s after round"

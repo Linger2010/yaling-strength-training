@@ -2,7 +2,7 @@
 
 See original handoff for all locations and constraints. Additional photo-confirmed equipment: Life Fitness lat pulldown (stack increments unknown); Hammer Strength fixed barbells 20–110 lb in 10 lb increments across rack, straight/EZ styles (confirm individual style weights); Life Fitness cable chest press, visible stack 5–95 lb, independent handles (effective resistance unknown). Bouncing medicine ball 8 lb; non-bouncing slam balls 15, 20, 25, 30 lb. Use bouncing ball for suitable wall passes, not overhead slams; do not jump from 8 to 15 lb automatically. No bands at gym; round dumbbells not push-up handles. Retain equipment photo observations without storing images of other gym users.
 
-Added Dec 22, 2026 from completed sessions: leg extension machine, 20 and 25 lb settings used Dec 20 (other increments unconfirmed); 6 lb medicine ball used for wall chest passes Dec 3 (bounce type unconfirmed). The 10 lb slam ball suggested in the original handoff does not match the slam balls listed above, which start at 15 lb.
+Added Dec 22, 2026 from completed sessions: leg extension machine, same machine as the Aug 18 session, 20 and 25 lb settings used Dec 20 (other increments unconfirmed); 6 lb medicine ball used for wall chest passes Dec 3 (bounce type unconfirmed). The 10 lb slam ball suggested in the original handoff does not match the slam balls listed above, which start at 15 lb.
 
 ## Home (original handoff, Dec 12)
 Dumbbells 5, 8, 10, 15, 20, 25, 30 lb; kettlebells 40 and 50 lb; 3 resistance bands; one loop band; walking pad (flat, max 3.8 mph). Band resistance and bench availability unconfirmed. Distinguish home from hotel room equipment.

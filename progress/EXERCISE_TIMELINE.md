@@ -37,7 +37,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-03 | Assisted neutral-grip pull-up | 3 × 8 | 60lb assistance | 60lb assistance, all 8 reps every set |
 | 2026-12-13 | Assisted neutral-grip pull-up | 8/8/7 | 60 lb assistance | 60 lb assistance |
 | 2026-12-15 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance |
-| 2026-12-20 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance; right shoulder cracking, no pain; grip inferred from plan, not separately confirmed |
+| 2026-12-20 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance; right shoulder cracking, no pain; neutral grip confirmed Dec 22 |
 
 ## banded glute kickback
 
@@ -401,7 +401,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | Hip thrust machine | 4 × 8 | 45lb plate + 10lb plate EA |  |
+| 2026-07-10 | Hip thrust machine | 4 × 8 | 45lb plate + 10lb plate EA | 45 lb each side, confirmed Dec 22; reps as prescribed |
 | 2026-08-18 | Hip thrust machine | 4 × 10-12 | 35lb+ EACH side |  |
 | 2026-12-01 | Hip thrust machine | 3 × 12 | 35lb plate EA side | 35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left |
 

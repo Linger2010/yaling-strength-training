@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "28fe24cd579bcab76a7dfde825997e8e94d2e48e",
-  "progression_blob_sha": "0f2785f80022c9a114d669db3f9040d2c8d5d09d",
+  "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
+  "progression_blob_sha": "d80e346999f0539be6df100b8e780f5cfa755b83",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -128,7 +128,7 @@
             8
           ],
           "rir": null,
-          "feedback": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain"
+          "feedback": "Pulldown occupied; planned fallback; grip inferred from fallback, not separately confirmed; right shoulder cracking, no pain; user confirmed Dec 22, 2026: neutral grip used"
         }
       ],
       "comparisons": [
@@ -1418,7 +1418,7 @@
             15
           ],
           "rir": null,
-          "feedback": "Extra set"
+          "feedback": "Extra set; user confirmed Dec 22, 2026: same machine as Aug 18, 2026"
         }
       ],
       "comparisons": [],
