@@ -1,0 +1,11 @@
+# Audit: backup options for strength week 1 (Dec 22, 24 and 26, 2026)
+- Trigger: Dec 21 evening Central, user asked for an occupied-equipment option and a too-heavy option on every exercise, visible in the app, then merge.
+- Sources: same evening as 2026-12-21-strength-week-1.md; records, sessions, history, archive and muscle map unchanged since that full review, so its Gate A results stand. No new readiness report.
+- Main prescriptions: unchanged, all three sessions reassessed and retained. B2 volume is unchanged because backups replace sets rather than add them.
+- Backups (B3/B4): 26 of 26 exercise entries have both notes. Each occupied option trains the same movement or muscle with gym equipment on record; where nothing suitable exists the note says to skip. Too-heavy options return to the last confirmed load where there is one, or the next lighter setting.
+- Loads without a confirmed record, to be calibrated on the day: leg press, barbell squat, fixed-bar RDL, cable abduction, lat pulldown, rope curl, half-kneeling press, close-grip floor press.
+- Unconfirmed equipment: exercise ball (used in the Nov 24 gym plan), 6 lb ball (used Dec 3), kneeling and floor space.
+- Shoulder limits kept (B6): no upright rows, dips or lateral raises above 5 lb; push-ups on a bar for the wrist.
+- B8: format gains two labels; the app is updated to show them. The rule is recorded in COACHING_RULES.md.
+- C1 PASS. C2 N/A, no completed work. C3 PASS: plan, rules and weekly volume updated; the rest not applicable. C4: checked in the app page locally; live check follows the merge and is reported in the project thread.
+- Verdict: ready.

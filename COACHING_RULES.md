@@ -46,3 +46,6 @@ GitHub Actions workflow .github/workflows/coaching-analytics.yml regenerates the
 
 ## Reading the load field in exercise records
 In data/exercise_records.json, rows dated Dec 1–7, 2026 use load (and sets_reps) for the prescription; the performed load and any changed dose are in actual. From Dec 13, 2026 load and sets_reps hold what was performed. For Shelby rows, dated before December 2026, both fields are prescriptions and actual is empty. Read actual first wherever it is present. Do not rewrite the original rows to make the fields uniform.
+
+## Backup options for every exercise
+Requested by the user Dec 21, 2026 (Central time): every exercise in every planned workout must carry two notes, `If occupied:` (what to do when the equipment is taken) and `If too heavy:` (the lighter load or easier version, with reps). Use equipment confirmed for that location and respect joint limits. Place them after `Historical:`. The app shows both on the exercise card. Keep `Fallback:` only for soreness, pain or symptom changes.
