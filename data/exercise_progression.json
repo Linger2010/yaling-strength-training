@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "666a1da67ce36ded82ffad30122e8a72c312183b",
+  "source_blob_sha": "5914e8d9aaa2f25776e9f90edb061b9a747d3fe2",
   "record_count": 216,
   "group_count": 108,
   "aliases": {
@@ -933,10 +933,10 @@
           "sets_reps": "2 × 8 each",
           "load": "20 lb each",
           "actual": "20 lb each",
-          "notes": "3 RIR; adjustable rack platform at setting 2, height not measured",
+          "notes": "3 RIR; adjustable rack platform at setting 2, height not measured; rest as planned, confirmed by the user",
           "status": "completed",
           "source": "actual report",
-          "rest": "Not reported"
+          "rest": "90 s after round"
         }
       ],
       "latest_completed": {
@@ -946,10 +946,10 @@
         "sets_reps": "2 × 8 each",
         "load": "20 lb each",
         "actual": "20 lb each",
-        "notes": "3 RIR; adjustable rack platform at setting 2, height not measured",
+        "notes": "3 RIR; adjustable rack platform at setting 2, height not measured; rest as planned, confirmed by the user",
         "status": "completed",
         "source": "actual report",
-        "rest": "Not reported"
+        "rest": "90 s after round"
       }
     },
     "DB hip thrust": {
@@ -2261,10 +2261,10 @@
           "sets_reps": "2 × 15",
           "load": "105/110 lb",
           "actual": "105/110 lb",
-          "notes": "RIR not reported",
+          "notes": "Maybe 2–3 RIR; rest as planned, confirmed by the user",
           "status": "completed",
           "source": "actual report",
-          "rest": "Not reported"
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
@@ -2274,10 +2274,10 @@
         "sets_reps": "2 × 15",
         "load": "105/110 lb",
         "actual": "105/110 lb",
-        "notes": "RIR not reported",
+        "notes": "Maybe 2–3 RIR; rest as planned, confirmed by the user",
         "status": "completed",
         "source": "actual report",
-        "rest": "Not reported"
+        "rest": "60 s after round"
       }
     },
     "Hip abductions": {
@@ -2381,7 +2381,7 @@
           "sets_reps": "3 × 8",
           "load": "40/45/47.5 lb plates each side",
           "actual": "40/45/47.5 lb plates each side",
-          "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included",
+          "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only; the machine bar adds 15 lb, so totals were 95/105/110 lb",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s"
@@ -2394,7 +2394,7 @@
         "sets_reps": "3 × 8",
         "load": "40/45/47.5 lb plates each side",
         "actual": "40/45/47.5 lb plates each side",
-        "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only, machine base not included",
+        "notes": "Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only; the machine bar adds 15 lb, so totals were 95/105/110 lb",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s"
@@ -2749,10 +2749,10 @@
           "sets_reps": "2 × 12",
           "load": "40 lb",
           "actual": "40 lb",
-          "notes": "Maybe 1 RIR; planned 30 lb",
+          "notes": "Maybe 1 RIR; planned 30 lb; rest as planned, confirmed by the user",
           "status": "completed",
           "source": "actual report",
-          "rest": "Not reported"
+          "rest": "90 s after round"
         }
       ],
       "latest_completed": {
@@ -2762,10 +2762,10 @@
         "sets_reps": "2 × 12",
         "load": "40 lb",
         "actual": "40 lb",
-        "notes": "Maybe 1 RIR; planned 30 lb",
+        "notes": "Maybe 1 RIR; planned 30 lb; rest as planned, confirmed by the user",
         "status": "completed",
         "source": "actual report",
-        "rest": "Not reported"
+        "rest": "90 s after round"
       }
     },
     "Leg extension": {
@@ -3341,10 +3341,10 @@
           "sets_reps": "2 × 12",
           "load": "15 lb each side",
           "actual": "15 lb each side",
-          "notes": "RIR not reported",
+          "notes": "Maybe 2–3 RIR; rest as planned, confirmed by the user",
           "status": "completed",
           "source": "actual report",
-          "rest": "Not reported"
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
@@ -3354,10 +3354,10 @@
         "sets_reps": "2 × 12",
         "load": "15 lb each side",
         "actual": "15 lb each side",
-        "notes": "RIR not reported",
+        "notes": "Maybe 2–3 RIR; rest as planned, confirmed by the user",
         "status": "completed",
         "source": "actual report",
-        "rest": "Not reported"
+        "rest": "60 s after round"
       }
     },
     "Seated DB shoulder press": {
@@ -3941,10 +3941,10 @@
           "sets_reps": "3 × 5",
           "load": "Bodyweight",
           "actual": "Bodyweight",
-          "notes": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported)",
+          "notes": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported); rest as planned, confirmed by the user",
           "status": "completed",
           "source": "actual report",
-          "rest": "Not reported"
+          "rest": "60 s after set"
         }
       ],
       "latest_completed": {
@@ -3954,10 +3954,10 @@
         "sets_reps": "3 × 5",
         "load": "Bodyweight",
         "actual": "Bodyweight",
-        "notes": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported)",
+        "notes": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported); rest as planned, confirmed by the user",
         "status": "completed",
         "source": "actual report",
-        "rest": "Not reported"
+        "rest": "60 s after set"
       }
     },
     "Squat to calf raise": {
