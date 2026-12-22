@@ -1,7 +1,7 @@
 {
   "source_blob_sha": "d435fa1f8876c016fb2b563c0e1186630bc4d87f",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "5346273c85282bb87951f9cf60241f9b775921ee",
+  "plan_blob_sha": "38f59bf120f58006d087ef034ab30515174d6304",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1289,6 +1289,138 @@
           "resistance": 48,
           "cardio_minutes": 8,
           "power": 6,
+          "core": 2,
+          "carry": 2
+        }
+      },
+      "unresolved": []
+    },
+    "2026-12-21": {
+      "actual": {},
+      "historical_prescription": {},
+      "planned": {
+        "quads": {
+          "direct": 10,
+          "indirect": 0,
+          "dates": [
+            "2026-12-22",
+            "2026-12-26"
+          ]
+        },
+        "glutes": {
+          "direct": 16,
+          "indirect": 2,
+          "dates": [
+            "2026-12-22",
+            "2026-12-26"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 13,
+          "dates": [
+            "2026-12-22",
+            "2026-12-26"
+          ]
+        },
+        "hamstrings": {
+          "direct": 7,
+          "indirect": 3,
+          "dates": [
+            "2026-12-22",
+            "2026-12-26"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 5,
+          "dates": [
+            "2026-12-22",
+            "2026-12-26"
+          ]
+        },
+        "hip_abductors": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-12-22"
+          ]
+        },
+        "calves": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2026-12-22"
+          ]
+        },
+        "lats": {
+          "direct": 11,
+          "indirect": 0,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "biceps": {
+          "direct": 2,
+          "indirect": 11,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "upper_back": {
+          "direct": 7,
+          "indirect": 8,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "chest": {
+          "direct": 6,
+          "indirect": 0,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "front_delts": {
+          "direct": 2,
+          "indirect": 6,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "triceps": {
+          "direct": 2,
+          "indirect": 8,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "rear_delts": {
+          "direct": 2,
+          "indirect": 5,
+          "dates": [
+            "2026-12-24",
+            "2026-12-26"
+          ]
+        },
+        "side_delts": {
+          "direct": 2,
+          "indirect": 2,
+          "dates": [
+            "2026-12-24"
+          ]
+        }
+      },
+      "categories": {
+        "planned": {
+          "power": 9,
+          "resistance": 51,
           "core": 2,
           "carry": 2
         }

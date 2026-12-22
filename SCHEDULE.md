@@ -1,11 +1,12 @@
-# Schedule (Monday–Sunday) · Hypertrophy Week 3
-- Mon Dec 14: rest / recovery
-- Tue Dec 15: upper + easy cardio, Bella Vista Barbell — completed
-- Wed Dec 16: rest / gentle mobility
-- Thu Dec 17: lower at home — completed, 15 resistance sets; 3 × 4 box jumps
-- Fri Dec 18: recovery; easy walking only if ankle comfortable
-- Sat Dec 19: skipped due to hamstring soreness
-- Sun Dec 20: recovery-adjusted full body, Bella Vista Barbell, completed; 15 resistance sets; replaces Pilates
+# Schedule (Monday–Sunday) · Strength Week 1
+- Mon Dec 21: recovery
+- Tue Dec 22: lower body strength, Bella Vista Barbell — planned
+- Wed Dec 23: rest; optional easy Pilates
+- Thu Dec 24: upper body strength, Bella Vista Barbell — planned; check holiday hours
+- Fri Dec 25: rest; no Pilates the day before full body
+- Sat Dec 26: full body muscle and balance, Bella Vista Barbell — planned; check holiday hours
+- Sun Dec 27: rest; optional easy Pilates
 All lifting conditional on readiness. Detailed plans in CURRENT_WORKOUT.md. No bands needed.
 
-- Mon Dec 21: recovery recommended; next phase pending readiness.
+## Previous week · Hypertrophy Week 3 (Dec 14–20)
+- Tue Dec 15 upper completed; Thu Dec 17 lower at home completed; Sat Dec 19 skipped; Sun Dec 20 full body completed.

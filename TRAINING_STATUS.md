@@ -1,11 +1,13 @@
-# Training status — 2026-12-20
-## Current summary (written Dec 22, 2026)
-- Phase: hypertrophy week 3 (Dec 14–20) complete. Strength phase is conditional on recovery and a full review; no later workout is prescribed.
-- Last completed: Dec 20 full body at Bella Vista Barbell, 50 min, energy 8/10 and hamstring soreness 2/10 afterwards. Dec 19 was skipped because of hamstring soreness.
-- Week 3 total: 48 resistance, 6 power, 2 core and 2 carry sets.
-- Watch: painless right shoulder cracking (latest Dec 20, pull-ups); slight left ankle discomfort during loaded single-leg calf raises on Dec 17.
-- Next: check current soreness, energy, sleep, shoulder and ankle before planning.
-- Superseded entries below: Dec 17 step-ups were 15 lb each at 8 inches, not 5 lb; Dec 17 box jumps were 3 × 4 at 8 inches; the Dec 7 session was in a hotel room, not at home.
+# Training status — 2026-12-21
+## Current summary (written Dec 21, 2026 evening, Central time)
+- Phase: strength week 1 (Dec 21–27) planned. Hypertrophy week 3 (Dec 14–20) is complete.
+- Last completed: Dec 20 full body at Bella Vista Barbell, 50 min.
+- Readiness reported Dec 21: hamstrings not sore, slept very well, slight and improving muscle soreness around the shoulders and armpits, no shoulder, wrist or ankle pain. No bone density scan, fracture, condition or medication affecting training reported.
+- Next: Tue Dec 22 lower, Thu Dec 24 upper, Sat Dec 26 full body, all at Bella Vista Barbell (location confirmed).
+- Planned dose: 17, 19 and 15 resistance sets. Week 3 actual was 48; this plan is 51.
+- Watch: painless right shoulder cracking; left ankle during jumps and calf raises; hamstring soreness after hinges (it caused the Dec 19 skip).
+- Heavy lifts start at 2 RIR this first week, not to failure. Reassess Thursday and Saturday after each report.
+- Standing preferences: 60-minute sessions, cardio kept to a short warm-up; goals are muscle and bone density.
 
 # Dated log
 Entries below are kept as written. Later entries and the summary above take precedence.
