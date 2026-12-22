@@ -5,7 +5,7 @@ Three sessions at Bella Vista Barbell: lower Tuesday, upper Thursday, full body 
 ## Mon Dec 21 · Recovery
 - Rest from lifting.
 ## Tue Dec 22 · Lower body strength · Completed
-Actual: barbell back squat 60 × 5, 65 × 5, 70 × 6 lb total (2–3 left). Hip thrust 40, 45, 47.5 lb each side × 8 (2–3 left). RDL 3 × 8 at 30 lb each (1–2 left). Step-ups 2 × 8 each leg at 20 lb each hand (3 left). Leg curl 2 × 12 at 40 lb (about 1 left). Hip abduction 105 and 110 lb × 15. Calf raises 2 × 12 at 15 lb each side. Squat jumps done, sets and reps not reported. No pain. Original prescription below, not actual.
+Actual: barbell back squat 60 × 5, 65 × 5, 70 × 6 lb total (2–3 left). Hip thrust 40, 45, 47.5 lb each side × 8 (2–3 left). RDL 3 × 8 at 30 lb each (1–2 left). Step-ups 2 × 8 each leg at 20 lb each hand (3 left). Leg curl 2 × 12 at 40 lb (about 1 left). Hip abduction 105 and 110 lb × 15. Calf raises 2 × 12 at 15 lb each side. Squat jumps 3 × 5. No pain; feeling great and left ankle good afterwards. Original prescription below, not actual.
 **Focus:** Heavier squat, hip thrust and hinge for muscle and bone, plus a small dose of jumping. Target 2 RIR on squat, hip thrust and RDL; 1–2 RIR on the rest. 17 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 14, C 12, D 8, E 6, setup 4 minutes.
 ### Warm-up · 8 minutes
 - Easy bike 2–3 min.
@@ -67,7 +67,7 @@ Muscle soreness around the shoulders of 0–3/10 that eases during the warm-up i
 - Easy bike 2–3 min.
 - Leg swings 10 each, bodyweight squats 10, hip hinges 10, wall slides 10, scapular push-ups on a bar 10.
 ### Block A · Power / straight sets — 3 sets
-- Squat jump — 3 × 5, bodyweight; Focus: Same as Tuesday, high jump, soft two-foot landing, full reset. Historical: Dec 22, completed, sets and reps not reported. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
+- Squat jump — 3 × 5, bodyweight; Focus: Same as Tuesday, high jump, soft two-foot landing, full reset. Historical: Dec 22, 3 × 5, bodyweight. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
 - Rest: 60 s after each set.
 ### Block B · Superset — 3 rounds
 - B1. Goblet squat — 3 × 8–10, 40 lb dumbbell; progress to 3 × 12 before adding load; Focus: One lighter set of 8 at 25 lb first. Elbows inside knees, even foot pressure. Historical: Dec 20, 3 × 12, 35 lb. If occupied: If the 40 is taken, use the 35 for 10–12 reps. If both are taken, Smith squat 3 × 8 at 50 lb total. If too heavy: 35 lb for 10–12 reps, then 30 lb if needed. Fallback: Use 35 lb if Tuesday soreness remains.

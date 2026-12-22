@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "d8e2f5f8d3f19f314cb76f83628ae11c2020c64e",
+  "source_blob_sha": "666a1da67ce36ded82ffad30122e8a72c312183b",
   "record_count": 216,
   "group_count": 108,
   "aliases": {
@@ -3938,10 +3938,10 @@
           "index": 208,
           "date": "2026-12-22",
           "exercise": "Squat jump",
-          "sets_reps": "Not reported",
+          "sets_reps": "3 × 5",
           "load": "Bodyweight",
           "actual": "Bodyweight",
-          "notes": "Completed; sets and reps not reported (plan was three sets of five)",
+          "notes": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported)",
           "status": "completed",
           "source": "actual report",
           "rest": "Not reported"
@@ -3951,10 +3951,10 @@
         "index": 208,
         "date": "2026-12-22",
         "exercise": "Squat jump",
-        "sets_reps": "Not reported",
+        "sets_reps": "3 × 5",
         "load": "Bodyweight",
         "actual": "Bodyweight",
-        "notes": "Completed; sets and reps not reported (plan was three sets of five)",
+        "notes": "As planned; dose confirmed by the user later on Dec 22 (first recorded as not reported)",
         "status": "completed",
         "source": "actual report",
         "rest": "Not reported"

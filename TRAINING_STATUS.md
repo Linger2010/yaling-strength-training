@@ -1,7 +1,7 @@
 # Training status — 2026-12-22
 ## Current summary (written Dec 22, 2026, Central time)
 - Phase: strength week 1 (Dec 21–27) under way, 1 of 3 sessions done.
-- Last completed: Dec 22 lower body at Bella Vista Barbell, 17 resistance sets plus squat jumps (sets and reps not reported). No pain reported. Duration, energy and soreness not reported.
+- Last completed: Dec 22 lower body at Bella Vista Barbell, 17 resistance sets plus 3 × 5 squat jumps. No pain; feeling great and left ankle good about 90 minutes later. Duration and next-day soreness not yet reported.
 - Next: Thu Dec 24 upper, then Sat Dec 26 full body, both at Bella Vista Barbell. Thursday unchanged. Saturday loads unchanged, with a stricter hamstring rule on single-leg RDL.
 - Next lower session starting points: barbell squat 70 lb total for 5–6; hip thrust 47.5 lb each side for 8; RDL 30 lb each; leg curl 40 lb; step-ups slightly heavier at the same platform setting; hip abduction 110 lb; calf raises 15 lb each side toward 15 reps.
 - Why: squat and hip thrust ended with 2–3 left and step-ups with 3 left. RDL ended with 1–2 left and leg curl with about 1, so those hold.

@@ -681,7 +681,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-12-07 | Squat jump | 3 × 5 | Bodyweight | As planned, 3 x 5 |
-| 2026-12-22 | Squat jump | Not reported | Bodyweight | Bodyweight; Completed; sets and reps not reported (plan was three sets of five) |
+| 2026-12-22 | Squat jump | 3 × 5 | Bodyweight | Bodyweight, as planned |
 
 ## squat to calf raise
 
