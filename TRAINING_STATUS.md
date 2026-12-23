@@ -1,12 +1,13 @@
-# Training status — 2026-12-22
-## Current summary (written Dec 22, 2026, Central time)
+# Training status — 2026-12-23
+## Current summary (written Dec 23, 2026, Central time)
+- Readiness Dec 23: lower back and hamstring muscles sore the day after Tuesday. Score and warning signs asked for, not yet reported.
 - Phase: strength week 1 (Dec 21–27) under way, 1 of 3 sessions done.
-- Last completed: Dec 22 lower body at Bella Vista Barbell, 17 resistance sets plus 3 × 5 squat jumps. No pain; feeling great and left ankle good about 90 minutes later. Duration and next-day soreness not yet reported.
-- Next: Thu Dec 24 upper, then Sat Dec 26 full body, both at Bella Vista Barbell. Thursday unchanged. Saturday loads unchanged, with a stricter hamstring rule on single-leg RDL.
-- Next lower session starting points: barbell squat 70 lb total for 5–6; hip thrust 47.5 lb each side for 8, then 50 lb each side for 6–8 if at least 2 are left (115 lb with the bar); RDL 30 lb each; leg curl 40 lb; step-ups slightly heavier at the same platform setting; hip abduction 110 lb; calf raises 15 lb each side toward 15 reps.
-- Why: squat and hip thrust ended with 2–3 left and step-ups with 3 left. Hip abduction and calf raises had maybe 2–3 left, so both add reps or a small step. RDL ended with 1–2 left and leg curl with about 1, so those hold.
+- Last completed: Dec 22 lower body at Bella Vista Barbell, 17 resistance sets plus 3 × 5 squat jumps. No pain; feeling great and left ankle good about 90 minutes later. Duration not reported.
+- Next: Thu Dec 24 upper, then Sat Dec 26 full body, both at Bella Vista Barbell. Thursday keeps its exercises and loads, with back-friendly setup and a soreness check first. Saturday drops the single-leg RDL for light step-ups and lowers the goblet squat to 35 lb and the carry to 30 lb.
+- Next lower session starting points: barbell squat 70 lb total for 5–6; hip thrust 47.5 lb each side for 8, then 50 lb each side for 6–8 if at least 2 are left (115 lb with the bar); RDL 25 lb each for 8–10 in 2–3 sets, returning to 30 only with a comfortable back; leg curl 40 lb; step-ups slightly heavier at the same platform setting; hip abduction 110 lb; calf raises 15 lb each side toward 15 reps.
+- Why: squat and hip thrust ended with 2–3 left and step-ups with 3 left. Hip abduction and calf raises had maybe 2–3 left, so both add reps or a small step. RDL ended with 1–2 left and leg curl with about 1, so the leg curl holds. The RDL steps back after the Dec 23 lower back soreness.
 - Hip thrust reference: heaviest on record is 55 lb each side for 8 on Jul 10 (125 lb with the bar), so Dec 22 is the best since then, not an all-time best. Work back toward 55 in small steps.
-- Watch: hamstring soreness over the next 2 days (heavy hinges came before the Dec 19 skip); painless right shoulder cracking; left ankle.
+- Watch: lower back and hamstring soreness over the next 2 days (heavy hinges came before the Dec 19 skip); painless right shoulder cracking; left ankle.
 - Standing preferences: 60-minute sessions, cardio kept to a short warm-up; goals are muscle and bone density.
 
 # Dated log

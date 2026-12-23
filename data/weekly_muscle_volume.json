@@ -1,7 +1,7 @@
 {
   "source_blob_sha": "dc920c8b994974da0b2927dc45d886faf4303f13",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "2280a202d0b8fd7aedb392c768d8be94889cc3f5",
+  "plan_blob_sha": "8be451f3921c8614fd2755b73d9ec3c09be43b17",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1413,7 +1413,7 @@
           ]
         },
         "quads": {
-          "direct": 5,
+          "direct": 7,
           "indirect": 0,
           "dates": [
             "2026-12-26"
@@ -1429,20 +1429,6 @@
         "core": {
           "direct": 0,
           "indirect": 5,
-          "dates": [
-            "2026-12-26"
-          ]
-        },
-        "hamstrings": {
-          "direct": 2,
-          "indirect": 0,
-          "dates": [
-            "2026-12-26"
-          ]
-        },
-        "grip": {
-          "direct": 0,
-          "indirect": 2,
           "dates": [
             "2026-12-26"
           ]
