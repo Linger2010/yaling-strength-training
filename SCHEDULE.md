@@ -1,10 +1,10 @@
 # Schedule (Monday–Sunday) · Strength Week 1
 - Mon Dec 21: recovery
 - Tue Dec 22: lower body strength, Bella Vista Barbell — completed, 17 resistance sets plus 3 × 5 squat jumps
-- Wed Dec 23: rest; easy walking and gentle mobility only, lower back and hamstrings sore
+- Wed Dec 23: rest; optional easy Pilates
 - Thu Dec 24: upper body strength, Bella Vista Barbell — planned; check holiday hours
 - Fri Dec 25: rest; no Pilates the day before full body
-- Sat Dec 26: full body muscle and balance, Bella Vista Barbell — planned, hinge removed; check holiday hours
+- Sat Dec 26: full body muscle and balance, Bella Vista Barbell — planned; check holiday hours
 - Sun Dec 27: rest; optional easy Pilates
 All lifting conditional on readiness. Detailed plans in CURRENT_WORKOUT.md. No bands needed.
 
