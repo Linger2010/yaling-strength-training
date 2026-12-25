@@ -1,9 +1,10 @@
 # Training dashboard
 
-As of 2026-12-22. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
+As of 2026-12-25. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
 
 - Completed sessions: 28
 - Skipped sessions: 1 (2026-12-19, hamstring soreness; not counted as completed)
+- Moved, not completed: the Dec 24 upper body session, now planned for 2026-12-26 (sore right wrist on Dec 24; no training Dec 24 or 25)
 - Exercise entries: 216 (including 1 skipped)
 - Exercise groups: 108 (107 with completed work, shown in the timeline; 1 skipped only)
 - Latest: 2026-12-22 lower body strength at Bella Vista Barbell; 17 resistance sets plus 3 × 5 squat jumps; barbell back squat 60/65/70 lb total, hip thrust up to 47.5 lb each side; no pain, feeling great and left ankle good afterwards; duration not reported.
