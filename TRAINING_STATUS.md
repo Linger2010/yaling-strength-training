@@ -2,9 +2,9 @@
 ## Current summary (written Dec 25, 2026, Central time)
 - Readiness Dec 25: muscle soreness mostly gone; right wrist "basically good now". No soreness score given.
 - Dec 24: right wrist sore in the morning; cause and severity not reported. No training on Dec 24 or 25. The upper body session was moved, not completed.
-- Phase: strength week 1 under way, 1 of 3 sessions done, extended to Dec 28.
+- Phase: strength week 1 under way, 1 session done and 1 left. The full body session was dropped at the user's request, because Monday Dec 28 starts a new week.
 - Last completed: Dec 22 lower body at Bella Vista Barbell, 17 resistance sets plus 3 × 5 squat jumps. No pain; feeling great and left ankle good about 90 minutes later. Duration not reported.
-- Next: Sat Dec 26 morning, upper body with the original exercises and loads and optional lighter wrist options. Then full body, tentatively Mon Dec 28; that day is not confirmed.
+- Next: Sat Dec 26 morning, upper body with the original exercises and loads and optional lighter wrist options. It is the last session of the week. The week of Dec 28 is not planned yet; core, carries, single-leg balance and quad work were missed this week and should be considered there.
 - Next lower session starting points: barbell squat 70 lb total for 5–6; hip thrust 47.5 lb each side for 8, then 50 lb each side for 6–8 if at least 2 are left (115 lb with the bar); RDL 30 lb each; leg curl 40 lb; step-ups slightly heavier at the same platform setting; hip abduction 110 lb; calf raises 15 lb each side toward 15 reps.
 - Why: squat and hip thrust ended with 2–3 left and step-ups with 3 left. Hip abduction and calf raises had maybe 2–3 left, so both add reps or a small step. RDL ended with 1–2 left and leg curl with about 1, so those hold.
 - Hip thrust reference: heaviest on record is 55 lb each side for 8 on Jul 10 (125 lb with the bar), so Dec 22 is the best since then, not an all-time best. Work back toward 55 in small steps.
