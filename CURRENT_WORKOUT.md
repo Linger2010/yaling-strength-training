@@ -1,5 +1,5 @@
-# Strength Week 1 · Dec 21–28
-Three sessions at Bella Vista Barbell: lower Tuesday Dec 22 (done), upper Saturday Dec 26, full body Monday Dec 28 (tentative). No bands needed.
+# Strength Week 1 · Dec 21–27
+Two sessions at Bella Vista Barbell: lower Tuesday Dec 22 (done) and upper Saturday Dec 26, the last session of the week. Full body was dropped this week. No bands needed.
 **How to train:** Straight sets = finish one exercise, resting after every set. Superset = do exercise 1, then exercise 2, then rest. RIR = reps you could still do with good form. The first lifts are heavier with fewer reps; smaller exercises stay at 8–15 reps to keep building muscle. Stop every set with at least 1 clean rep left. Do not train through pain or unusual weakness.
 **Backups:** Every exercise lists what to do if the equipment is occupied or the weight is too heavy. Try a wait of about 2 minutes or swap the order within a block first. A weight is too heavy if you miss the lowest rep target or lose good form.
 ## Mon Dec 21 · Recovery
@@ -65,31 +65,4 @@ Finish there: no cardio finisher and no required stretching. If you are running 
 ### Coaching notes
 Right wrist: keep it straight and palms facing in, as if holding a hammer. If it is comfortable in the warm-up, do the full plan. If it is only slightly noticeable, the lighter wrist options on the cards are there if you want them. Stop any exercise that causes wrist pain, and get the wrist checked if you have swelling, numbness, tingling, weakness, or pain at rest or at night. Optional, only if your back is still sore when you bend: walk or bike instead of rowing, pick dumbbells up from the rack or a bench, and do reverse flys lying face down if the cable is taken. Stop for sharp or worsening back pain, or pain, tingling, numbness or weakness going down a leg, and get it checked. Muscle soreness around the shoulders of 0–3/10 that eases during the warm-up is fine. If it is higher, stay at 20 lb for bench and rows and at 60 lb assistance. Painless cracking is acceptable; stop the exercise for pain, deep ache or weakness. If you are running late, skip Block E first.
 ## Sun Dec 27 · Rest
-- Easy walking only if you want it. No Pilates the day before full body.
-## Mon Dec 28 · Full body muscle and balance · Tentative (55–60 min)
-Tentative: the day is not confirmed yet, and Saturday's results may change the loads.
-**Focus:** Moderate loads, single-leg balance, core and carries. Target 2 RIR. 15 resistance sets, 3 power sets, 2 core sets, 2 carry sets. Time budget: warm-up 7, A 5, B 14, C 11, D 7, E 7, setup 5 minutes.
-### Warm-up · 7 minutes
-- Easy bike 2–3 min.
-- Leg swings 10 each, bodyweight squats 10, hip hinges 10, wall slides 10, scapular push-ups on a bar 10.
-### Block A · Power / straight sets — 3 sets
-- Squat jump — 3 × 5, bodyweight; Focus: Same as Dec 22, high jump, soft two-foot landing, full reset. Historical: Dec 22, 3 × 5, bodyweight. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
-- Rest: 60 s after each set.
-### Block B · Superset — 3 rounds
-- B1. Goblet squat — 3 × 8–10, 40 lb dumbbell; progress to 3 × 12 before adding load; Focus: One lighter set of 8 at 25 lb first. Elbows inside knees, even foot pressure. Historical: Dec 20, 3 × 12, 35 lb. If occupied: If the 40 is taken, use the 35 for 10–12 reps. If both are taken, Smith squat 3 × 8 at 50 lb total. If too heavy: 35 lb for 10–12 reps, then 30 lb if needed. Fallback: Use 35 lb if your legs are still sore.
-- B2. Incline DB press — 3 × 8–10, 20 lb each; progress to 3 × 12 before 25 lb; Focus: Bench at 30–45 degrees, palms facing in, smooth lowering. Historical: Dec 15, 3 × 10, 20 lb each. If occupied: Incline push-up on a rack bar at about hip height, 3 × 8–10. If too heavy: 15 lb each for 12–15 reps.
-- Rest: 120 s after each round.
-### Block C · Superset — 2 rounds + 1 pulldown set
-- C1. Single-leg RDL — 2 × 10 each, one 20 lb dumbbell; progress to steady balance and 12 reps each before adding load; Focus: Fingertips on a support, hips square, start left. Historical: Dec 13, 2 × 10 each, one 20 lb DB. If occupied: If the 20s are taken, use one 15 lb dumbbell for 12 reps each leg. If too heavy: One 10–15 lb dumbbell, keeping your fingertips on a support. Fallback: Do 1 set if hamstring soreness is 2/10, and omit it above that. The Dec 22 RDLs and leg curls were close to your limit.
-- C2. Lat pulldown — 3 × 10–12, start at 30 lb and adjust to 2 RIR; Focus: Palms facing each other if that handle is there, elbows toward ribs, no leaning back. Historical: No matching bilateral record. If occupied: Assisted neutral-grip pull-up, 3 × 6–8 at 60 lb assistance. If too heavy: Move the pin up one plate at a time until you get 10 clean reps.
-- Rest: 90 s after each round or extra set.
-### Block D · Superset — 2 rounds
-- D1. Leg extension — 2 × 12–15, 25 lb; progress to 30 lb when both sets reach 15 with 2 RIR; Focus: Knee lined up with the pivot, pause at the top, slow return. Historical: Dec 20, 3 × 15, 20/25/25 lb. If occupied: Bodyweight split squat, 2 × 10 each leg, holding on for balance. If too heavy: Drop to 20 lb for 15 reps.
-- D2. Chest-supported DB row — 2 × 12, 20 lb each; Focus: Lighter than Saturday, smooth reps, pause 1 second. Historical: Dec 15, 3 × 12, 20 lb each. If occupied: Single-arm row with your free hand on a rack or box, 2 × 12 each arm at 20 lb. If too heavy: 15 lb each for 12–15 reps.
-- Rest: 75 s after each round.
-### Block E · Superset — 2 rounds
-- E1. Pallof press — 2 × 12 each, 10 lb; progress to the next plate when 12 each stays square; Focus: Hips and shoulders square, hold 2 seconds. Historical: Dec 20, 2 × 10 each, 10 lb. If occupied: Dead bug, 2 × 10 each side, slow. If too heavy: Drop to 5 lb, or stand closer to the machine.
-- E2. Suitcase carry — 2 × 30 s each, 35 lb; progress to 40 s before adding load; Focus: Walk tall, no leaning, slow steps. Historical: Dec 20, 2 × 30 s each, 30 lb. If occupied: If the 35 is taken, carry 30 lb for 40 s each side. If too heavy: 30 lb, then 25 lb if you still lean.
-- Rest: 60 s after each round.
-### Coaching notes
-Optional, only if your back or hamstrings are still sore when you bend: swap single-leg RDLs for step-ups, 2 × 8 each leg with 15 lb each hand, and use 35 lb for goblet squats and 30 lb for carries. Stop for sharp or worsening back pain, or pain, tingling, numbness or weakness going down a leg, and get it checked. Rechecked Dec 25; loads stay the same. If your right wrist is sore after Saturday, tell me before this session. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher.
+- Optional easy Pilates, if the wrist is comfortable.

@@ -1,12 +1,13 @@
-# Schedule · Strength Week 1 (Dec 21, extended to Dec 28)
+# Schedule (Monday–Sunday) · Strength Week 1
 - Mon Dec 21: recovery
 - Tue Dec 22: lower body strength, Bella Vista Barbell — completed, 17 resistance sets plus 3 × 5 squat jumps
 - Wed Dec 23: rest; optional easy Pilates
 - Thu Dec 24: no training; upper body not done (right wrist sore that morning) and moved to Saturday
 - Fri Dec 25: no training
 - Sat Dec 26, morning: upper body strength, Bella Vista Barbell — planned; check holiday hours
-- Sun Dec 27: rest; easy walking only
-- Mon Dec 28: full body muscle and balance, Bella Vista Barbell — tentative, day not confirmed
+- Sun Dec 27: rest; optional easy Pilates if the wrist is comfortable
+- Full body: dropped this week, not moved
+- Week of Mon Dec 28: new week, not planned yet
 All lifting conditional on readiness. Detailed plans in CURRENT_WORKOUT.md. No bands needed.
 
 ## Previous week · Hypertrophy Week 3 (Dec 14–20)
