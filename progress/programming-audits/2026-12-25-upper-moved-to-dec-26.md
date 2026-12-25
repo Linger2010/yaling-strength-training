@@ -1,0 +1,13 @@
+# Audit: Dec 25, 2026 upper body moved to Dec 26
+- Trigger: user did not train Dec 24 or 25, will train the morning of Dec 26, soreness mostly gone, right wrist "basically good now". Dec 24 morning: right wrist sore, cause and severity unknown.
+- Targets: Sat Dec 26 upper body; Mon Dec 28 full body, tentative because the user has not confirmed that day. Location: Bella Vista Barbell. The user did not name the Dec 26 session; upper body is the reading used, since it is the missed one.
+- Sources: base commit 7a16f08. Plan, schedule, status, dashboard, coaching rules and this checklist read in full. Exercise records from Nov 16 on reviewed for upper body movements; wrist entries searched across all notes; handoff section 6 (shoulder and wrist) read. A2/A3 PARTIAL: earlier rows and notes rely on the Dec 21 audit; records are unchanged since Dec 22.
+- A6: six days since the last upper body session (Dec 20). Sleep, energy and current wrist score unknown.
+- Loads retained: assisted pull-up 55 lb assistance, bench 25 lb each, row 25 lb each, press 15 lb each, face pull 15, lateral raise 5, curl 15, pushdown 15. Reason: recovery is longer than planned, all handles are palms-in, and last results support them (bench 25 lb x 6 at about 1 left; pull-up 60 lb assistance for 8s; row 20 lb for 12s). No load was raised.
+- B6 wrist: a wrist check was added to the warm-up. Bench, pull-ups, rows, ball throws, shoulder press and curls each have an optional lighter or skip choice. Highest wrist demand is bench at 25 lb, so its two warm-up sets act as the test. Stop conditions and signs that need a check are in the coaching notes.
+- B7: the wrist check takes about 1 minute, inside the setup allowance; still 55-60 minutes.
+- Full body Dec 28: exercises and loads retained. It comes 2 days after upper body and 6 days after lower body. Its chest, row and pulldown work is lighter than Saturday. Recheck after Saturday.
+- B2: planned direct sets are unchanged, but the full body session now falls in the calendar week of Dec 28. Count both weeks together when planning next week.
+- C2: no completed records added. Dec 24 is logged as moved in the schedule, status and dashboard, not as a skipped session, because its workout is still planned.
+- C3: history, exercise records and timeline N/A, no new results. Weekly volume regenerated.
+- Verdict: provisional until the wrist check on the day.
