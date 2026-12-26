@@ -215,6 +215,17 @@
       ],
       "category": "resistance"
     },
+    "Single-leg RDL (toe-supported)": {
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [
+        "core",
+        "grip"
+      ],
+      "category": "resistance"
+    },
     "Suitcase RDL": {
       "direct": [
         "hamstrings",

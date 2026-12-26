@@ -653,12 +653,19 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
+| 2026-12-13 | Single-leg RDL | 2 × 10 each | One 20 lb DB | One 20 lb DB ; back leg in the air |
+
+## single-leg rdl (toe-supported)
+
+Back toe on the floor for support, confirmed by the user Dec 26, 2026. Do not compare loads with the version above.
+
+| Date | Original exercise | Sets/reps | Recorded load | Actual report |
+|---|---|---|---|---|
 | 2026-09-28 | Single-leg RDL | 3 × 8 EA | 20lb dumbbells | As planned |
 | 2026-10-02 | Single-leg RDL | 3 × 8EA | 15-20lb Dumbbell | As planned |
 | 2026-10-30 | Single-leg RDL | 3 × 8EA | 25lb Dumbbell | As planned |
 | 2026-11-16 | Single-leg RDL | 3 × 10 EA | 25lb Dumbbell | As planned |
 | 2026-12-05 | Single-leg RDL | 3 × 10 EA | 20lb dumbbell | As planned: 20lb, ~2–3 left |
-| 2026-12-13 | Single-leg RDL | 2 × 10 each | One 20 lb DB | One 20 lb DB |
 
 ## skull crusher
 

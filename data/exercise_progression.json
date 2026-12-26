@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "2d793b48db8dcec670ead09017bca488e4baa54c",
+  "source_blob_sha": "c9a9d3888e07d59a24007ee5da85d37e04d0f577",
   "record_count": 225,
-  "group_count": 108,
+  "group_count": 109,
   "aliases": {
     "Deadbug": "Dead bug",
     "DB bench press": "Flat DB bench press",
@@ -3819,73 +3819,13 @@
     "Single-leg RDL": {
       "history": [
         {
-          "index": 61,
-          "date": "2026-09-28",
-          "exercise": "Single-leg RDL",
-          "sets_reps": "3 × 8 EA",
-          "load": "20lb dumbbells",
-          "actual": "As planned, 20lb dumbbells",
-          "notes": "",
-          "status": "completed",
-          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
-          "rest": ""
-        },
-        {
-          "index": 75,
-          "date": "2026-10-02",
-          "exercise": "Single-leg RDL",
-          "sets_reps": "3 × 8EA",
-          "load": "15-20lb Dumbbell",
-          "actual": "As planned, 15-20lb Dumbbell",
-          "notes": "",
-          "status": "completed",
-          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
-          "rest": ""
-        },
-        {
-          "index": 98,
-          "date": "2026-10-30",
-          "exercise": "Single-leg RDL",
-          "sets_reps": "3 × 8EA",
-          "load": "25lb Dumbbell",
-          "actual": "As planned, 25lb Dumbbell",
-          "notes": "",
-          "status": "completed",
-          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
-          "rest": ""
-        },
-        {
-          "index": 107,
-          "date": "2026-11-16",
-          "exercise": "Single-leg RDL",
-          "sets_reps": "3 × 10 EA",
-          "load": "25lb Dumbbell",
-          "actual": "As planned, 25lb Dumbbell",
-          "notes": "",
-          "status": "completed",
-          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
-          "rest": "90 s–2 min"
-        },
-        {
-          "index": 162,
-          "date": "2026-12-05",
-          "exercise": "Single-leg RDL",
-          "sets_reps": "3 × 10 EA",
-          "load": "20lb dumbbell",
-          "actual": "As planned: 20lb, ~2–3 left",
-          "notes": "As planned: 20lb, ~2–3 left | For balance as much as strength: slow and controlled.",
-          "status": "completed",
-          "source": "actual report",
-          "rest": ""
-        },
-        {
           "index": 181,
           "date": "2026-12-13",
           "exercise": "Single-leg RDL",
           "sets_reps": "2 × 10 each",
           "load": "One 20 lb DB",
           "actual": "One 20 lb DB",
-          "notes": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed.",
+          "notes": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed. Back leg in the air (user, Dec 26, 2026)",
           "status": "completed",
           "source": "actual report",
           "rest": ""
@@ -3898,7 +3838,83 @@
         "sets_reps": "2 × 10 each",
         "load": "One 20 lb DB",
         "actual": "One 20 lb DB",
-        "notes": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed.",
+        "notes": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed. Back leg in the air (user, Dec 26, 2026)",
+        "status": "completed",
+        "source": "actual report",
+        "rest": ""
+      }
+    },
+    "Single-leg RDL (toe-supported)": {
+      "history": [
+        {
+          "index": 61,
+          "date": "2026-09-28",
+          "exercise": "Single-leg RDL (toe-supported)",
+          "sets_reps": "3 × 8 EA",
+          "load": "20lb dumbbells",
+          "actual": "As planned, 20lb dumbbells",
+          "notes": "Back toe on the floor for support (user, Dec 26, 2026)",
+          "status": "completed",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
+          "rest": ""
+        },
+        {
+          "index": 75,
+          "date": "2026-10-02",
+          "exercise": "Single-leg RDL (toe-supported)",
+          "sets_reps": "3 × 8EA",
+          "load": "15-20lb Dumbbell",
+          "actual": "As planned, 15-20lb Dumbbell",
+          "notes": "Back toe on the floor for support (user, Dec 26, 2026)",
+          "status": "completed",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
+          "rest": ""
+        },
+        {
+          "index": 98,
+          "date": "2026-10-30",
+          "exercise": "Single-leg RDL (toe-supported)",
+          "sets_reps": "3 × 8EA",
+          "load": "25lb Dumbbell",
+          "actual": "As planned, 25lb Dumbbell",
+          "notes": "Back toe on the floor for support (user, Dec 26, 2026)",
+          "status": "completed",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
+          "rest": ""
+        },
+        {
+          "index": 107,
+          "date": "2026-11-16",
+          "exercise": "Single-leg RDL (toe-supported)",
+          "sets_reps": "3 × 10 EA",
+          "load": "25lb Dumbbell",
+          "actual": "As planned, 25lb Dumbbell",
+          "notes": "Back toe on the floor for support (user, Dec 26, 2026)",
+          "status": "completed",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
+          "rest": "90 s–2 min"
+        },
+        {
+          "index": 162,
+          "date": "2026-12-05",
+          "exercise": "Single-leg RDL (toe-supported)",
+          "sets_reps": "3 × 10 EA",
+          "load": "20lb dumbbell",
+          "actual": "As planned: 20lb, ~2–3 left",
+          "notes": "As planned: 20lb, ~2–3 left | For balance as much as strength: slow and controlled. Back toe on the floor for support (user, Dec 26, 2026)",
+          "status": "completed",
+          "source": "actual report",
+          "rest": ""
+        }
+      ],
+      "latest_completed": {
+        "index": 162,
+        "date": "2026-12-05",
+        "exercise": "Single-leg RDL (toe-supported)",
+        "sets_reps": "3 × 10 EA",
+        "load": "20lb dumbbell",
+        "actual": "As planned: 20lb, ~2–3 left",
+        "notes": "As planned: 20lb, ~2–3 left | For balance as much as strength: slow and controlled. Back toe on the floor for support (user, Dec 26, 2026)",
         "status": "completed",
         "source": "actual report",
         "rest": ""

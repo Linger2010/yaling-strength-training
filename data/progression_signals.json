@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "2d793b48db8dcec670ead09017bca488e4baa54c",
-  "progression_blob_sha": "3736a1e7ba42c528d761f4a56182b26bcccbac10",
+  "source_blob_sha": "c9a9d3888e07d59a24007ee5da85d37e04d0f577",
+  "progression_blob_sha": "20634102698c04fb2bc3d03a8951ea96cbcfa507",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -4576,12 +4576,40 @@
     },
     "Single-leg RDL": {
       "historical_count": 0,
-      "actual_count": 6,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-12-13",
+          "index": 181,
+          "exercise": "Single-leg RDL",
+          "actual": "One 20 lb DB",
+          "sets_reps": "2 × 10 each",
+          "load": 20,
+          "unit": "single_db",
+          "reps": [
+            10,
+            10
+          ],
+          "rir": null,
+          "feedback": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed. Back leg in the air (user, Dec 26, 2026)"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "technique_or_equipment_review",
+        "limited_confirmed_history",
+        "rir_unknown"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "Single-leg RDL (toe-supported)": {
+      "historical_count": 0,
+      "actual_count": 5,
       "actual": [
         {
           "date": "2026-09-28",
           "index": 61,
-          "exercise": "Single-leg RDL",
+          "exercise": "Single-leg RDL (toe-supported)",
           "actual": "As planned, 20lb dumbbells",
           "sets_reps": "3 × 8 EA",
           "load": 20,
@@ -4592,12 +4620,12 @@
             8
           ],
           "rir": null,
-          "feedback": ""
+          "feedback": "Back toe on the floor for support (user, Dec 26, 2026)"
         },
         {
           "date": "2026-10-02",
           "index": 75,
-          "exercise": "Single-leg RDL",
+          "exercise": "Single-leg RDL (toe-supported)",
           "actual": "As planned, 15-20lb Dumbbell",
           "sets_reps": "3 × 8EA",
           "load": null,
@@ -4608,12 +4636,12 @@
             8
           ],
           "rir": null,
-          "feedback": ""
+          "feedback": "Back toe on the floor for support (user, Dec 26, 2026)"
         },
         {
           "date": "2026-10-30",
           "index": 98,
-          "exercise": "Single-leg RDL",
+          "exercise": "Single-leg RDL (toe-supported)",
           "actual": "As planned, 25lb Dumbbell",
           "sets_reps": "3 × 8EA",
           "load": 25,
@@ -4624,12 +4652,12 @@
             8
           ],
           "rir": null,
-          "feedback": ""
+          "feedback": "Back toe on the floor for support (user, Dec 26, 2026)"
         },
         {
           "date": "2026-11-16",
           "index": 107,
-          "exercise": "Single-leg RDL",
+          "exercise": "Single-leg RDL (toe-supported)",
           "actual": "As planned, 25lb Dumbbell",
           "sets_reps": "3 × 10 EA",
           "load": 25,
@@ -4640,12 +4668,12 @@
             10
           ],
           "rir": null,
-          "feedback": ""
+          "feedback": "Back toe on the floor for support (user, Dec 26, 2026)"
         },
         {
           "date": "2026-12-05",
           "index": 162,
-          "exercise": "Single-leg RDL",
+          "exercise": "Single-leg RDL (toe-supported)",
           "actual": "As planned: 20lb, ~2–3 left",
           "sets_reps": "3 × 10 EA",
           "load": null,
@@ -4660,21 +4688,6 @@
             3
           ],
           "feedback": "As planned: 20lb, ~2–3 left"
-        },
-        {
-          "date": "2026-12-13",
-          "index": 181,
-          "exercise": "Single-leg RDL",
-          "actual": "One 20 lb DB",
-          "sets_reps": "2 × 10 each",
-          "load": 20,
-          "unit": "single_db",
-          "reps": [
-            10,
-            10
-          ],
-          "rir": null,
-          "feedback": "First unsupported version; balance and fatigue; left harder. Start left, maintain weight, fingertip support if needed."
         }
       ],
       "comparisons": [
@@ -4689,9 +4702,8 @@
         }
       ],
       "flags": [
-        "technique_or_equipment_review",
         "performance_improvement_review",
-        "rir_unknown"
+        "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
