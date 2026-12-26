@@ -8,7 +8,7 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 - Look up the latest sets, reps, load and effort in data/exercise_progression.json. They are not copied here, so they cannot go out of date.
 - **Bella Vista Barbell:** the user says nearly everything here can be done there. It has no bands, so banded exercises need a cable or machine version, or a reminder to bring bands.
 - **Hotel gym (San Jose):** dumbbells to 45 lb, flat bench, medicine balls, mats. No cables, bands, box or incline bench. "Hotel room" means it needs the couch in the room.
-- **Home:** dumbbells to 30 lb, 40 and 50 lb kettlebells, bands and a box. A bench is not confirmed.
+- **Home:** dumbbells to 30 lb, 40 and 50 lb kettlebells, bands, a box and a flat wooden bench. The bench is fine for seated work and light lying dumbbell work, but it is not stable enough to step on, jump on, push hard against or use for hip thrusts.
 - Hotel and home fit is judged from the equipment on record, so confirm it before a session there.
 - When a new exercise is done, add it here in the same update. Exercises not on the menu are allowed when there is a reason.
 
@@ -33,7 +33,7 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 
 | Exercise | Hotel gym | Home | Notes |
 |---|---|---|---|
-| Bulgarian split squat | Yes | If a bench is available |  |
+| Bulgarian split squat | Yes | Back foot on the couch, not the bench |  |
 | Bulgarian split squat (rear foot on couch) | Hotel room | Yes |  |
 | DB box step up | No | Yes | Home box is 8, 12 or 16 inches; hotel gym has no box |
 | Box step up and balance | No | Yes |  |
@@ -63,7 +63,7 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 | Exercise | Hotel gym | Home | Notes |
 |---|---|---|---|
 | Hip thrust machine | No | No |  |
-| DB hip thrust | Yes | If a bench is available |  |
+| DB hip thrust | Yes | No, use the glute bridge |  |
 | Single-leg hip thrust (upper back on couch) | Hotel room | Yes |  |
 | Dumbbell glute bridge | Yes | Yes |  |
 | Banded glute kickback | Bring bands | Yes |  |
@@ -98,7 +98,7 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 |---|---|---|---|
 | Assisted neutral-grip pull-up | No | No |  |
 | Single arm lat pulldown | No | No |  |
-| DB pullover | Yes | If a bench is available |  |
+| DB pullover | Yes | Light only |  |
 
 ### Rows
 
@@ -106,7 +106,7 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 |---|---|---|---|
 | Chest-supported DB row | No | No | Needs an incline bench |
 | Supported Dual Row | No | No | Needs an incline bench |
-| Single-arm DB row | Yes | Yes |  |
+| Single-arm DB row | Yes | Yes, do not brace on the bench |  |
 | Bent-over row (DB) | Yes | Yes | Watch lower back fatigue |
 | Wide bent-over row | Yes | Yes | Watch lower back fatigue |
 | Reverse grip bent row | Yes | Yes | Watch lower back and wrist |
@@ -136,21 +136,21 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 
 | Exercise | Hotel gym | Home | Notes |
 |---|---|---|---|
-| Flat DB bench press | Yes | If a bench is available | Hotel bench is often taken, so give a floor press backup |
+| Flat DB bench press | Yes | Light only, floor press for heavier | Hotel bench is often taken, so give a floor press backup |
 | Incline DB press | No | No | Hotel has no incline bench |
 | Barbell incline press | No | No |  |
 | Close-grip DB press | Yes | Yes | Can be done on the floor |
 | Dumbbell Floor Press | Yes | Yes | Easiest on the shoulder |
-| Reverse grip DB chest press | Yes | If a bench is available | Watch the wrist |
+| Reverse grip DB chest press | Yes | Light only | Watch the wrist |
 | Incline DB fly | No | No |  |
-| Incline push-up on Smith or rack bar | Desk or bench edge | Sturdy edge | Grip a bar or edge, never round dumbbells |
+| Incline push-up on Smith or rack bar | Desk or bench edge | Sturdy edge, not the bench | Grip a bar or edge, never round dumbbells |
 | Medicine ball chest pass | No | No | Hotel has no clear wall |
 
 ### Shoulders
 
 | Exercise | Hotel gym | Home | Notes |
 |---|---|---|---|
-| Seated DB shoulder press | Yes | If a bench is available | Palms facing in |
+| Seated DB shoulder press | Yes | Yes, no back support | Palms facing in |
 | Standing shoulder press | Yes | Yes |  |
 | Arnold press | Yes | Yes | Pain-free range only |
 | DB Z press | Yes | Yes |  |
