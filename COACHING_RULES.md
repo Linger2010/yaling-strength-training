@@ -66,3 +66,6 @@ The recorded sessions from July to November 2026 are mostly the virtual sessions
 
 ## Single-leg RDL versions
 From the user, Dec 26, 2026: Sep 28 to Dec 5 used the toe-supported version (back toe on the floor), up to one 25 lb dumbbell. Dec 13 was the first with the back leg in the air, at 20 lb. Records keep them as two exercises, "Single-leg RDL (toe-supported)" and "Single-leg RDL". Never set the load of one from the other.
+
+## Exercise menu
+Requested by the user Dec 26, 2026: read EXERCISE_MENU.md every time a session is designed. It groups every exercise the user has done and shows what fits Bella Vista Barbell, the hotel gym and home. The coach decides when to keep an exercise and when to add variation, and notes the reason in the audit. Respect its paused, avoid and caution notes. Add new exercises to it when they are first done.

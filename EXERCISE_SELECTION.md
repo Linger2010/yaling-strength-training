@@ -1,6 +1,6 @@
 # Exercise selection and prescription rationale
 
-Required for every programming decision, including retained exercises, substitutions and phase transitions. Apply after full source review under PROGRAMMING_CHECKLIST.md. This is a decision framework, not a fixed exercise menu or automatic scoring system.
+Choose candidates from EXERCISE_MENU.md first. Required for every programming decision, including retained exercises, substitutions and phase transitions. Apply after full source review under PROGRAMMING_CHECKLIST.md. This is a decision framework, not a fixed exercise menu or automatic scoring system.
 
 ## 1. Design top down
 1. Identify long-term goals, primary hypertrophy emphasis, current phase and reason for any transition.
