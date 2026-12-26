@@ -1,11 +1,10 @@
 {
-  "source_blob_sha": "3d21fd02775ce7e35e31a02b3d50cb809f7a0890",
+  "source_blob_sha": "2d793b48db8dcec670ead09017bca488e4baa54c",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "76aeff868aa18306b79798c39673242d66157999",
+  "plan_blob_sha": "c8809e3965eaf5d8134b0db599c7b49993b3e300",
   "weeks": {
     "2026-07-06": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "chest": {
           "direct": 4,
           "indirect": 0,
@@ -98,9 +97,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 42,
           "carry": 3
         }
@@ -110,14 +110,13 @@
           "date": "2026-07-07",
           "exercise": "Ab crunch machine",
           "sets_reps": "2-3 × 12",
-          "kind": "historical_prescription",
+          "kind": "actual",
           "reason": "set count not explicit"
         }
       ]
     },
     "2026-07-20": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "chest": {
           "direct": 7,
           "indirect": 0,
@@ -175,17 +174,17 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 23
         }
       },
       "unresolved": []
     },
     "2026-08-10": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "chest": {
           "direct": 4,
           "indirect": 0,
@@ -243,9 +242,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 20,
           "core": 3
         }
@@ -253,8 +253,7 @@
       "unresolved": []
     },
     "2026-08-17": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "glutes": {
           "direct": 10,
           "indirect": 0,
@@ -305,9 +304,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 19,
           "core": 3
         }
@@ -315,8 +315,7 @@
       "unresolved": []
     },
     "2026-08-24": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "quads": {
           "direct": 10,
           "indirect": 0,
@@ -424,9 +423,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 63,
           "core": 6,
           "cardio_minutes": 10
@@ -435,8 +435,7 @@
       "unresolved": []
     },
     "2026-09-28": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "glutes": {
           "direct": 22,
           "indirect": 3,
@@ -537,9 +536,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 46,
           "core": 12,
           "stability": 6,
@@ -550,8 +550,7 @@
       "unresolved": []
     },
     "2026-10-26": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "quads": {
           "direct": 14,
           "indirect": 0,
@@ -671,9 +670,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 60,
           "core": 6
         }
@@ -681,8 +681,7 @@
       "unresolved": []
     },
     "2026-11-16": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "quads": {
           "direct": 14,
           "indirect": 0,
@@ -802,9 +801,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 68,
           "core": 4
         }
@@ -812,8 +812,7 @@
       "unresolved": []
     },
     "2026-11-23": {
-      "actual": {},
-      "historical_prescription": {
+      "actual": {
         "quads": {
           "direct": 10,
           "indirect": 0,
@@ -920,9 +919,10 @@
           ]
         }
       },
+      "historical_prescription": {},
       "planned": {},
       "categories": {
-        "historical_prescription": {
+        "actual": {
           "resistance": 44
         }
       },
