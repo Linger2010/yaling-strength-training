@@ -12,45 +12,45 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Ab crunch machine | 2-3 × 12 | 40-50lbs |  |
-| 2026-08-18 | Ab crunch machine | 3 × 14 | 40-50lb |  |
+| 2026-07-07 | Ab crunch machine | 2-3 × 12 | 40-50lbs | As planned |
+| 2026-08-18 | Ab crunch machine | 3 × 14 | 40-50lb | As planned |
 
 ## alternating bicep curl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-13 | Alternating Bicep Curl | 3 × 10 EA side | 15lb Dumbbells |  |
+| 2026-08-13 | Alternating Bicep Curl | 3 × 10 EA side | 15lb Dumbbells | As planned |
 
 ## arnold press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Arnold press | 4 × 8 | 15lb Dumbbells |  |
-| 2026-10-28 | Arnold press | 3 × 10 | 15lb Dumbbells |  |
+| 2026-07-07 | Arnold press | 4 × 8 | 15lb Dumbbells | As planned |
+| 2026-10-28 | Arnold press | 3 × 10 | 15lb Dumbbells | As planned |
 
 ## assisted neutral-grip pull-up
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Assisted neutral-grip pull-up | 4 × 6-8 | 50-60lb of resistance |  |
-| 2026-11-26 | Assisted neutral-grip pull-up | 4 × 6 | 55lb |  |
+| 2026-07-07 | Assisted neutral-grip pull-up | 4 × 6-8 | 50-60lb of resistance | As planned |
+| 2026-11-26 | Assisted neutral-grip pull-up | 4 × 6 | 55lb | As planned |
 | 2026-12-03 | Assisted neutral-grip pull-up | 3 × 8 | 60lb assistance | 60lb assistance, all 8 reps every set |
 | 2026-12-13 | Assisted neutral-grip pull-up | 8/8/7 | 60 lb assistance | 60 lb assistance |
 | 2026-12-15 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance |
 | 2026-12-20 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance; right shoulder cracking, no pain; neutral grip confirmed Dec 22 |
-| 2026-12-26 | Assisted neutral-grip pull-up | 3 × 6 | 55 lb assistance | 55 lb assistance; Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user |
+| 2026-12-26 | Assisted neutral-grip pull-up | 3 × 6 | 55 lb assistance | 55 lb assistance; Top of the planned range; matches 55 lb assistance on Nov 26, one set fewer; maybe 1 RIR on last set, confirmed by the user |
 
 ## banded glute kickback
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | Banded glute kickback | 3 × 15EA | green band |  |
+| 2026-08-28 | Banded glute kickback | 3 × 15EA | green band | As planned |
 
 ## banded lateral walk
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Banded lateral walk | 3 × 12 EA way | green band |  |
+| 2026-08-24 | Banded lateral walk | 3 × 12 EA way | green band | As planned |
 | 2026-12-07 | Banded lateral walk | 2 × 12 EA way | 11-loop band: one foot in loop 5, the other in loop 7 | Loops 5 and 7, 2 x 12 EA way, not hard |
 
 ## banded rdl
@@ -63,49 +63,49 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Barbell back squat | 4 × 5 | Bar → +7.5lb each side (bar assumed 35lb) |  |
+| 2026-11-24 | Barbell back squat | 4 × 5 | Bar → +7.5lb each side (bar assumed 35lb) | As planned |
 | 2026-12-22 | Barbell back squat | 5/5/6 | 60/65/70 lb total | 60/65/70 lb total; Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set |
 
 ## barbell incline press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Barbell incline press | 4 × 8 | 10lb plate EA side |  |
+| 2026-07-07 | Barbell incline press | 4 × 8 | 10lb plate EA side | As planned |
 
 ## barbell rdl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Barbell RDL | 4 × 6 | 35lb bar + 10→20lb each side |  |
+| 2026-11-24 | Barbell RDL | 4 × 6 | 35lb bar + 10→20lb each side | As planned |
 
 ## bear plank shoulder taps
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-30 | Bear plank shoulder taps | 2 × 20 | Bodyweight |  |
+| 2026-10-30 | Bear plank shoulder taps | 2 × 20 | Bodyweight | As planned |
 
 ## bent-over row db
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-13 | Bent-over row (DB) | 4 × 10 | 15-20lb Dumbbells |  |
-| 2026-08-26 | Bent-over row (DB) | 4 × 10 | 15-20lb dumbbells |  |
-| 2026-09-30 | Bent-over row (DB) | 3 × 10 | 20-25lb Dumbells |  |
+| 2026-08-13 | Bent-over row (DB) | 4 × 10 | 15-20lb Dumbbells | As planned |
+| 2026-08-26 | Bent-over row (DB) | 4 × 10 | 15-20lb dumbbells | As planned |
+| 2026-09-30 | Bent-over row (DB) | 3 × 10 | 20-25lb Dumbells | As planned |
 
 ## box step up and balance
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Box step up and balance | 3 × 6EA leg | 10lb DB each hand |  |
+| 2026-11-24 | Box step up and balance | 3 × 6EA leg | 10lb DB each hand | As planned |
 
 ## bulgarian split squat
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-18 | Bulgarian split squat | 3 × 10 EA leg | One 15lb dumbbell |  |
-| 2026-09-28 | Bulgarian split squat | 3 × 8 each | 15lb dumbbells |  |
-| 2026-10-30 | Bulgarian split squat | 3 × 8EA | 15lb Dumbbells |  |
-| 2026-11-20 | Bulgarian split squat | 3 × 8EA | 15lb Dumbbells |  |
+| 2026-08-18 | Bulgarian split squat | 3 × 10 EA leg | One 15lb dumbbell | As planned |
+| 2026-09-28 | Bulgarian split squat | 3 × 8 each | 15lb dumbbells | As planned |
+| 2026-10-30 | Bulgarian split squat | 3 × 8EA | 15lb Dumbbells | As planned |
+| 2026-11-20 | Bulgarian split squat | 3 × 8EA | 15lb Dumbbells | As planned |
 
 ## bulgarian split squat rear foot on couch
 
@@ -117,7 +117,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Cable abductions | 2 × 12 EA | 10lb |  |
+| 2026-11-24 | Cable abductions | 2 × 12 EA | 10lb | As planned |
 
 ## cable face pull
 
@@ -131,8 +131,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | Chest-supported DB row | 4 × 12 | 15-20lb dumbbells |  |
-| 2026-10-28 | Chest-supported DB row | 3 × 12 | 15lb Dumbbells |  |
+| 2026-07-23 | Chest-supported DB row | 4 × 12 | 15-20lb dumbbells | As planned |
+| 2026-10-28 | Chest-supported DB row | 3 × 12 | 15lb Dumbbells | As planned |
 | 2026-12-03 | Chest-supported DB row | 3 × 12 | 15–20lb dumbbells | 15 / 20 / 20lb |
 | 2026-12-13 | Chest-supported DB row | 3 × 12 | 20 lb each | 20 lb each |
 | 2026-12-15 | Chest-supported DB row | 3 × 12 | 20 lb each | 20 lb each |
@@ -142,29 +142,29 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-30 | Close-grip DB press | 2 × 12 | 15lb Dumbbells |  |
-| 2026-10-02 | Close-grip DB press | 3 × 10 | 15lb Dumbbells |  |
-| 2026-10-30 | Close-grip DB press | 3 × 10 | 20lb Dumbbells |  |
-| 2026-11-20 | Close-grip DB press | 3 × 10 | 20lb Dumbbells |  |
+| 2026-09-30 | Close-grip DB press | 2 × 12 | 15lb Dumbbells | As planned |
+| 2026-10-02 | Close-grip DB press | 3 × 10 | 15lb Dumbbells | As planned |
+| 2026-10-30 | Close-grip DB press | 3 × 10 | 20lb Dumbbells | As planned |
+| 2026-11-20 | Close-grip DB press | 3 × 10 | 20lb Dumbbells | As planned |
 
 ## cross-body hammer curl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-18 | Cross-body hammer curl | 3 × 10EA | 10-12lb Dumbbells |  |
-| 2026-11-26 | Cross-body hammer curl | 3 × 16 alt | 10-15lb Dumbbell |  |
+| 2026-11-18 | Cross-body hammer curl | 3 × 10EA | 10-12lb Dumbbells | As planned |
+| 2026-11-26 | Cross-body hammer curl | 3 × 16 alt | 10-15lb Dumbbell | As planned |
 
 ## db bicep curl to press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | Dumbbell Bicep Curl to press | 3 × 10 | 15lb dumbbells |  |
+| 2026-08-28 | Dumbbell Bicep Curl to press | 3 × 10 | 15lb dumbbells | As planned |
 
 ## db box step up
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells |  |
+| 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells | As planned |
 | 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left |
 | 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; 8-inch default height per execution clarification |
 | 2026-12-22 | DB box step up | 2 × 8 each | 20 lb each | 20 lb each; 3 RIR; adjustable rack platform at setting 2, height not measured |
@@ -173,141 +173,141 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-20 | Dumbbell Deadbug | 2 × 20 | 2.5-5lb Dumbbells |  |
+| 2026-11-20 | Dumbbell Deadbug | 2 × 20 | 2.5-5lb Dumbbells | As planned |
 
 ## db floor press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-26 | Dumbbell Floor Press | 4 × 10 | 20lb dumbbells |  |
+| 2026-08-26 | Dumbbell Floor Press | 4 × 10 | 20lb dumbbells | As planned |
 
 ## db front raise
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | Dumbbell Front Raise | 3 × 12 | 5lb dumbells |  |
+| 2026-08-28 | Dumbbell Front Raise | 3 × 12 | 5lb dumbells | As planned |
 
 ## db hamstring curl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Dumbbell hamstring curl | 3 × 12 | 20lb dumbbell |  |
-| 2026-09-28 | Dumbbell hamstring curl | 3 × 10 | 25lb dumbbell |  |
-| 2026-10-26 | Dumbbell hamstring curl | 3 × 12 | 15-20lb Dumbbell |  |
-| 2026-11-16 | Dumbbell hamstring curl | 3 × 12 | 20lb Dumbbell |  |
+| 2026-08-24 | Dumbbell hamstring curl | 3 × 12 | 20lb dumbbell | As planned |
+| 2026-09-28 | Dumbbell hamstring curl | 3 × 10 | 25lb dumbbell | As planned |
+| 2026-10-26 | Dumbbell hamstring curl | 3 × 12 | 15-20lb Dumbbell | As planned |
+| 2026-11-16 | Dumbbell hamstring curl | 3 × 12 | 20lb Dumbbell | As planned |
 
 ## db hip thrust
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-28 | DB hip thrust | 4 × 10 reps | 40-50lb dumbbell |  |
-| 2026-10-26 | DB hip thrust | 3 × 12 | 35lb Dummbell |  |
-| 2026-11-16 | DB hip thrust | 4 × 10 | 40lb Dumbbell |  |
+| 2026-09-28 | DB hip thrust | 4 × 10 reps | 40-50lb dumbbell | As planned |
+| 2026-10-26 | DB hip thrust | 3 × 12 | 35lb Dummbell | As planned |
+| 2026-11-16 | DB hip thrust | 4 × 10 | 40lb Dumbbell | As planned |
 
 ## db lateral lunge
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | DB lateral lunge | 3 × 8EA | 10-15lb dumbbells |  |
+| 2026-07-10 | DB lateral lunge | 3 × 8EA | 10-15lb dumbbells | As planned |
 
 ## db pullover
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | DB pullover | 4 × 10 | 10lb dumbbell |  |
-| 2026-10-28 | DB pullover | 2 × 12 | 15lb Dumbbells |  |
-| 2026-11-18 | DB pullover | 3 × 10 | 15-20lb Dumbbell |  |
+| 2026-08-28 | DB pullover | 4 × 10 | 10lb dumbbell | As planned |
+| 2026-10-28 | DB pullover | 2 × 12 | 15lb Dumbbells | As planned |
+| 2026-11-18 | DB pullover | 3 × 10 | 15-20lb Dumbbell | As planned |
 
 ## db reverse lunge
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Dumbbell reverse lunge | 3 × 8EA | 15lb EA hand |  |
-| 2026-10-26 | Dumbbell reverse lunge | 3 × 12 each | 15lb Dumbbells |  |
-| 2026-11-16 | Dumbbell reverse lunge | 3 × 8 EA | 25lb Dumbbells |  |
+| 2026-08-24 | Dumbbell reverse lunge | 3 × 8EA | 15lb EA hand | As planned |
+| 2026-10-26 | Dumbbell reverse lunge | 3 × 12 each | 15lb Dumbbells | As planned |
+| 2026-11-16 | Dumbbell reverse lunge | 3 × 8 EA | 25lb Dumbbells | As planned |
 | 2026-12-01 | Dumbbell reverse lunge | 3 × 10 EA | 15–20lb dumbbells | 15lb dumbbells, all sets, ~1–2 left |
 
 ## db russian twist
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-28 | DB Russian Twist | 3 × 16 | 20lb dumbbell |  |
+| 2026-09-28 | DB Russian Twist | 3 × 16 | 20lb dumbbell | As planned |
 
 ## db situp to press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-02 | DB situp to press | 3 × 12 | 10-15lb dumbbells |  |
+| 2026-10-02 | DB situp to press | 3 × 12 | 10-15lb dumbbells | As planned |
 
 ## db sumo squat
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Dumbbell sumo squat | 3 × 12 | 30lb dumbbell |  |
-| 2026-09-28 | Dumbbell sumo squat | 3 × 10 | 45lb dumbbell |  |
-| 2026-10-26 | Dumbbell sumo squat | 2 × 14 | 25lb Dumbbell |  |
-| 2026-11-16 | Dumbbell sumo squat | 4 × 8 | 40lb Dumbbell |  |
+| 2026-08-24 | Dumbbell sumo squat | 3 × 12 | 30lb dumbbell | As planned |
+| 2026-09-28 | Dumbbell sumo squat | 3 × 10 | 45lb dumbbell | As planned |
+| 2026-10-26 | Dumbbell sumo squat | 2 × 14 | 25lb Dumbbell | As planned |
+| 2026-11-16 | Dumbbell sumo squat | 4 × 8 | 40lb Dumbbell | As planned |
 
 ## db tate press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-18 | Dumbbell Tate Press | 2 × 12 | 5-10lb Dumbbells |  |
+| 2026-11-18 | Dumbbell Tate Press | 2 × 12 | 5-10lb Dumbbells | As planned |
 
 ## db upright row
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-30 | DB Upright row | 3 × 12 | 10lb Dumbbells |  |
+| 2026-10-30 | DB Upright row | 3 × 12 | 10lb Dumbbells | As planned |
 
 ## db y raises standing
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-02 | DB Y raises standing | 3 × 10 | 5-8lb Dumbbells |  |
+| 2026-10-02 | DB Y raises standing | 3 × 10 | 5-8lb Dumbbells | As planned |
 
 ## db z press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-18 | DB Z press | 3 × 10 | 15lb Dumbbells |  |
+| 2026-11-18 | DB Z press | 3 × 10 | 15lb Dumbbells | As planned |
 
 ## dead bug
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Deadbug | 3 × 20 | 5lb DBs |  |
+| 2026-08-24 | Deadbug | 3 × 20 | 5lb DBs | As planned |
 | 2026-12-07 | Dead bug | 2 × 10 EA | Bodyweight | 1 set of 20 EA |
 
 ## deadbug pullover
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-13 | Deadbug pullover | 3 × 12 | 5-10lb Dumbbell |  |
-| 2026-09-30 | Deadbug pullover | 3 × 10 | 15-20lb dumbbells |  |
+| 2026-08-13 | Deadbug pullover | 3 × 12 | 5-10lb Dumbbell | As planned |
+| 2026-09-30 | Deadbug pullover | 3 × 10 | 15-20lb dumbbells | As planned |
 
 ## dual db sumo deadlift
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | Dual Dumbbell Sumo Deadlift | 3 × 8 | 20lb dumbbells |  |
+| 2026-07-10 | Dual Dumbbell Sumo Deadlift | 3 × 8 | 20lb dumbbells | As planned |
 
 ## dumbbell glute bridge
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | Dumbbell glute bridge | 4 × 15 | 30lb+ dumbbell |  |
+| 2026-08-28 | Dumbbell glute bridge | 4 × 15 | 30lb+ dumbbell | As planned |
 | 2026-12-17 | Dumbbell glute bridge | 3 × 15 | 30 lb | 30 lb; Easy; 40 lb KB awkward to hold |
 
 ## dumbbell rdl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | Dumbbell RDL | 4 × 8 | 25lb Dumbbells |  |
-| 2026-08-18 | Dumbbell RDL | 3 × 12 | 20-25lb dumbbells |  |
-| 2026-08-24 | Dumbbell RDL | 4 × 12 | 25lb dumbbells |  |
-| 2026-09-28 | Dumbbell RDL | 3 × 10 | 25-30lb dumbbells |  |
-| 2026-10-26 | Dumbbell RDL | 3 × 12 | 20lb Dumbbells |  |
+| 2026-07-10 | Dumbbell RDL | 4 × 8 | 25lb Dumbbells | As planned |
+| 2026-08-18 | Dumbbell RDL | 3 × 12 | 20-25lb dumbbells | As planned |
+| 2026-08-24 | Dumbbell RDL | 4 × 12 | 25lb dumbbells | As planned |
+| 2026-09-28 | Dumbbell RDL | 3 × 10 | 25-30lb dumbbells | As planned |
+| 2026-10-26 | Dumbbell RDL | 3 × 12 | 20lb Dumbbells | As planned |
 | 2026-12-01 | Dumbbell RDL | 3 × 12 | 25lb dumbbells | As planned, 25lb |
 | 2026-12-17 | Dumbbell RDL | 3 × 12 | 25 lb each | 1–2 RIR |
 | 2026-12-22 | Dumbbell RDL | 3 × 8 | 30 lb each | 30 lb each; 1–2 RIR; load per hand taken from the plan |
@@ -316,7 +316,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-20 | Elevated Goblet Squat | 4 × 8 | 40lb Dumbbell |  |
+| 2026-11-20 | Elevated Goblet Squat | 4 × 8 | 40lb Dumbbell | As planned |
 
 ## farmer carry
 
@@ -328,9 +328,9 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | DB bench press | 4 × 10 | 15-20lb dumbbells |  |
-| 2026-08-13 | DB bench press | 4 × 8 | 20lb Dumbbells |  |
-| 2026-09-30 | DB bench press | 4 × 8 | 20lb Dumbbells |  |
+| 2026-07-23 | DB bench press | 4 × 10 | 15-20lb dumbbells | As planned |
+| 2026-08-13 | DB bench press | 4 × 8 | 20lb Dumbbells | As planned |
+| 2026-09-30 | DB bench press | 4 × 8 | 20lb Dumbbells | As planned |
 | 2026-12-13 | Flat DB bench press | 3 × 10 | 20 lb each | 20 lb each |
 | 2026-12-20 | Flat DB bench press | 12/12/6 | 20/20/25 lb each | 20/20/25 lb each; third set estimated ~1 RIR |
 | 2026-12-26 | Flat DB bench press | 3 × 6 | 25 lb each | 25 lb each; Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user |
@@ -345,8 +345,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Goblet squat | 4 × 12 | 30lb dumbbell |  |
-| 2026-10-26 | Goblet squat | 3 × 15 | 25lb Dumbbell |  |
+| 2026-08-24 | Goblet squat | 4 × 12 | 30lb dumbbell | As planned |
+| 2026-10-26 | Goblet squat | 3 × 15 | 25lb Dumbbell | As planned |
 | 2026-12-05 | Goblet squat | 3 × 12 | 30lb dumbbell | As planned: 30lb, ~2–3 left |
 | 2026-12-13 | Goblet squat | 3 × 10 | 35 lb | 35 lb |
 | 2026-12-20 | Goblet squat | 3 × 12 | 35 lb | 35 lb; one extra set over plan |
@@ -355,8 +355,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-26 | Hammer curl | 3 × 10 | 15lb dumbbells |  |
-| 2026-10-28 | Hammer curl | 2 × 12 | 10lb Dumbbells |  |
+| 2026-08-26 | Hammer curl | 3 × 10 | 15lb dumbbells | As planned |
+| 2026-10-28 | Hammer curl | 2 × 12 | 10lb Dumbbells | As planned |
 | 2026-12-03 | Hammer curl | 2 × 12 | 12–15lb dumbbells | 15lb all sets |
 | 2026-12-15 | Hammer curl | 12/10 | 15 lb each | 15 lb each |
 | 2026-12-26 | Hammer curl | 12/10 | 15 lb each | 15 lb each; Done before Block D; same result as Dec 15; RIR not reported |
@@ -365,8 +365,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-30 | Hammer curl to press | 3 × 8 | 15lb Dumbbells |  |
-| 2026-11-20 | Hammer curl to press | 3 × 10 | 15lb Dumbbells (10lb if you hit failure) |  |
+| 2026-09-30 | Hammer curl to press | 3 × 8 | 15lb Dumbbells | As planned |
+| 2026-11-20 | Hammer curl to press | 3 × 10 | 15lb Dumbbells (10lb if you hit failure) | As planned |
 
 ## hamstring bridge heels on couch
 
@@ -378,13 +378,13 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Hamstring rollouts | 3 × 10 reps | Exercise ball |  |
+| 2026-11-24 | Hamstring rollouts | 3 × 10 reps | Exercise ball | As planned |
 
 ## heavy db suitcase hold
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | Heavy DB suitcase hold | 3 × .40 EA | 25lb dumbbell |  |
+| 2026-07-10 | Heavy DB suitcase hold | 3 × .40 EA | 25lb dumbbell | As planned |
 
 ## hip abduction machine
 
@@ -397,20 +397,20 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-18 | Hip abductions | 3 × 12 | 95lb + |  |
+| 2026-08-18 | Hip abductions | 3 × 12 | 95lb + | As planned |
 
 ## hip adductions
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-18 | Hip adductions | 3 × 12 | 70lb + |  |
+| 2026-08-18 | Hip adductions | 3 × 12 | 70lb + | As planned |
 
 ## hip thrust machine
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
 | 2026-07-10 | Hip thrust machine | 4 × 8 | 45lb plate + 10lb plate EA | 55 lb each side (45 + 10), corrected by the user Dec 22; reps as prescribed |
-| 2026-08-18 | Hip thrust machine | 4 × 10-12 | 35lb+ EACH side |  |
+| 2026-08-18 | Hip thrust machine | 4 × 10-12 | 35lb+ EACH side | As planned |
 | 2026-12-01 | Hip thrust machine | 3 × 12 | 35lb plate EA side | 35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left |
 | 2026-12-22 | Hip thrust machine | 3 × 8 | 40/45/47.5 lb plates each side | 40/45/47.5 lb plates each side; Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only; 95/105/110 lb with the 15 lb bar |
 
@@ -418,22 +418,22 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-28 | In & out knee tucks | 3 × 16 | Bodyweight |  |
-| 2026-10-30 | In & out knee tucks | 2 × 12 | Bodyweight |  |
+| 2026-09-28 | In & out knee tucks | 3 × 16 | Bodyweight | As planned |
+| 2026-10-30 | In & out knee tucks | 2 × 12 | Bodyweight | As planned |
 
 ## incline db fly
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | Incline DB fly | 3 × 12 | 5lb dumbbells |  |
-| 2026-11-26 | Incline DB fly | 2 × 12 | 5lb Dumbbell |  |
+| 2026-07-23 | Incline DB fly | 3 × 12 | 5lb dumbbells | As planned |
+| 2026-11-26 | Incline DB fly | 2 × 12 | 5lb Dumbbell | As planned |
 
 ## incline db press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-28 | Incline DB press | 3 × 10 | 20lb Dumbbells |  |
-| 2026-11-26 | Incline DB press | 4 × 8 | 20lb Dumbbells |  |
+| 2026-10-28 | Incline DB press | 3 × 10 | 20lb Dumbbells | As planned |
+| 2026-11-26 | Incline DB press | 4 × 8 | 20lb Dumbbells | As planned |
 | 2026-12-03 | Incline DB press | 3 × 10 | 20lb dumbbells | 20lb, all 10 reps every set, ~1–2 left |
 | 2026-12-15 | Incline DB press | 3 × 10 | 20 lb each | 20 lb each |
 
@@ -441,8 +441,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | Incline powerwalk | 1 × 10:00 | Bodyweight |  |
-| 2026-10-02 | Incline powerwalk | 1 × 10:00 | Bodyweight |  |
+| 2026-08-28 | Incline powerwalk | 1 × 10:00 | Bodyweight | As planned |
+| 2026-10-02 | Incline powerwalk | 1 × 10:00 | Bodyweight | As planned |
 
 ## incline push-up on smith or rack bar
 
@@ -460,11 +460,11 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | Lateral raise | 3 × 12 | 5-10lb dumbbells |  |
-| 2026-08-13 | Lateral raise | 3 × 12 | 5-10lb Dumbbells |  |
-| 2026-08-26 | Lateral raise | 3 × 10 | 5-10lb dumbbells |  |
-| 2026-10-28 | Lateral raise | 3 × 12 | 5-10lb Dumbbells |  |
-| 2026-11-18 | Lateral raise | 3 × 10 | 5-8lb Dumbbells |  |
+| 2026-07-23 | Lateral raise | 3 × 12 | 5-10lb dumbbells | As planned |
+| 2026-08-13 | Lateral raise | 3 × 12 | 5-10lb Dumbbells | As planned |
+| 2026-08-26 | Lateral raise | 3 × 10 | 5-10lb dumbbells | As planned |
+| 2026-10-28 | Lateral raise | 3 × 12 | 5-10lb Dumbbells | As planned |
+| 2026-11-18 | Lateral raise | 3 × 10 | 5-8lb Dumbbells | As planned |
 | 2026-12-03 | Lateral raise | 3 × 12 | 8lb dumbbells | 5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder) |
 | 2026-12-26 | Lateral raise | 2 × 15 | 5 lb each | 5 lb each; As planned; RIR not reported |
 
@@ -479,21 +479,21 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-18 | Leg extension | 3 × 12 | 40lb |  |
+| 2026-08-18 | Leg extension | 3 × 12 | 40lb | As planned |
 | 2026-12-20 | Leg extension | 3 × 15 | 20/25/25 lb | 20/25/25 lb; one extra set over plan |
 
 ## leg press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Leg Press | 3 × 8 | 20lb EA side |  |
+| 2026-11-24 | Leg Press | 3 × 8 | 20lb EA side | As planned |
 
 ## leg raise to reverse crunch
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-26 | Leg raise to reverse crunch | 2 × 12 | Bodyweight |  |
-| 2026-11-16 | Leg raise to reverse crunch | 2 × 12 | Bodyweight |  |
+| 2026-10-26 | Leg raise to reverse crunch | 2 × 12 | Bodyweight | As planned |
+| 2026-11-16 | Leg raise to reverse crunch | 2 × 12 | Bodyweight | As planned |
 
 ## low box jump
 
@@ -506,7 +506,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-24 | Low plank | 3 × .45 sec | Bodyweight |  |
+| 2026-08-24 | Low plank | 3 × .45 sec | Bodyweight | As planned |
 
 ## med ball slam
 
@@ -534,7 +534,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-30 | Plank DB pull through | 3 × 14 | 15-20lb |  |
+| 2026-09-30 | Plank DB pull through | 3 × 14 | 15-20lb | As planned |
 
 ## prone t raises
 
@@ -546,35 +546,35 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-20 | Renegade Row | 4 × 16 | 10-15lb Dumbbells |  |
+| 2026-11-20 | Renegade Row | 4 × 16 | 10-15lb Dumbbells | As planned |
 
 ## reverse fly
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | Reverse fly | 3 × 12 | 5lb dumbbells |  |
-| 2026-08-26 | Reverse fly | 3 × 12 | 5lb dumbbells |  |
-| 2026-10-28 | Reverse fly | 3 × 10 | 5-10lb Dumbbells |  |
-| 2026-11-18 | Reverse fly | 2 × 12 | 5-10lb Dumbbells |  |
+| 2026-07-23 | Reverse fly | 3 × 12 | 5lb dumbbells | As planned |
+| 2026-08-26 | Reverse fly | 3 × 12 | 5lb dumbbells | As planned |
+| 2026-10-28 | Reverse fly | 3 × 10 | 5-10lb Dumbbells | As planned |
+| 2026-11-18 | Reverse fly | 2 × 12 | 5-10lb Dumbbells | As planned |
 | 2026-12-26 | Reverse fly | 2 × 12 | 5 lb each | 5 lb each; Bent-over; planned backup because the cable face pull machine was taken; RIR not reported |
 
 ## reverse grip bent row
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-18 | Reverse grip bent row | 4 × 10 | 25lbs |  |
+| 2026-11-18 | Reverse grip bent row | 4 × 10 | 25lbs | As planned |
 
 ## reverse grip db chest press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-18 | Reverse grip DB chest press | 4 × 8 | 20lb Dumbbells |  |
+| 2026-11-18 | Reverse grip DB chest press | 4 × 8 | 20lb Dumbbells | As planned |
 
 ## rope cable tricep pushdown
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-26 | Rope cable tricep pushdown | 3 × 10 | 10-15lb |  |
+| 2026-11-26 | Rope cable tricep pushdown | 3 × 10 | 10-15lb | As planned |
 | 2026-12-03 | Rope cable tricep pushdown | 2 × 12 | 10–15lb | 10 / 15lb (2 sets) |
 | 2026-12-15 | Rope cable tricep pushdown | 2 × 12 | 15 lb | 15 lb |
 | 2026-12-26 | Rope cable tricep pushdown | 2 × 8 | 20 lb | 20 lb; Done before Block D; planned 15 lb, but the machine only had 10 or 20 lb; RIR not reported |
@@ -583,23 +583,23 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Seated Calf Raise | 3 × 12 reps | 15-20lb EA side |  |
+| 2026-11-24 | Seated Calf Raise | 3 × 12 reps | 15-20lb EA side | As planned |
 | 2026-12-22 | Seated Calf Raise | 2 × 12 | 15 lb each side | 15 lb each side; Maybe 2–3 RIR |
 
 ## seated db around the world
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-30 | Seated Dumbbell Around the World | 3 × 8 | 5lb Dumbbells |  |
+| 2026-09-30 | Seated Dumbbell Around the World | 3 × 8 | 5lb Dumbbells | As planned |
 
 ## seated db shoulder press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | Seated shoulder press | 3 × 8 | 15-20lb dumbbells |  |
-| 2026-08-13 | Seated shoulder press | 3 × 8 | 15-20lb Dumbbells |  |
-| 2026-09-30 | Seated shoulder press | 3 × 8 | 20lb Dumbbells |  |
-| 2026-11-26 | Seated shoulder press | 3 × 8 | 20lb Dumbbells |  |
+| 2026-07-23 | Seated shoulder press | 3 × 8 | 15-20lb dumbbells | As planned |
+| 2026-08-13 | Seated shoulder press | 3 × 8 | 15-20lb Dumbbells | As planned |
+| 2026-09-30 | Seated shoulder press | 3 × 8 | 20lb Dumbbells | As planned |
+| 2026-11-26 | Seated shoulder press | 3 × 8 | 20lb Dumbbells | As planned |
 | 2026-12-03 | Seated shoulder press | 3 × 10 | 15lb dumbbells | 15lb, all 10 reps every set |
 | 2026-12-13 | Seated DB shoulder press | 10/10 | 15/20 lb each | 15/20 lb each |
 | 2026-12-15 | Seated DB shoulder press | 3 × 10 | 15 lb each | 15 lb each |
@@ -609,32 +609,32 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Seated Overhead Dumbbell Tricep Extension | 3 × 10 | 15-20lb Dumbbell |  |
+| 2026-07-07 | Seated Overhead Dumbbell Tricep Extension | 3 × 10 | 15-20lb Dumbbell | As planned |
 
 ## side plank hip abductions
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-20 | Side plank hip abductions | 2 × 8 EA | Bodyweight |  |
+| 2026-11-20 | Side plank hip abductions | 2 × 8 EA | Bodyweight | As planned |
 
 ## side-lying hip abduction
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-26 | Side-lying hip abduction | 3 × 15 EA | Bodyweight |  |
-| 2026-11-16 | Side-lying hip abduction | 3 × 15 EA | Bodyweight |  |
+| 2026-10-26 | Side-lying hip abduction | 3 × 15 EA | Bodyweight | As planned |
+| 2026-11-16 | Side-lying hip abduction | 3 × 15 EA | Bodyweight | As planned |
 
 ## single arm lat pulldown
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-13 | Single arm lat pulldown | 3 × 10 EA side | 30+ lbs |  |
+| 2026-08-13 | Single arm lat pulldown | 3 × 10 EA side | 30+ lbs | As planned |
 
 ## single leg calf raise
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-16 | Single Leg Calf Raise | 2 × 12 EA | 20lb Dumbbell (Only one hand) |  |
+| 2026-11-16 | Single Leg Calf Raise | 2 × 12 EA | 20lb Dumbbell (Only one hand) | As planned |
 | 2026-12-17 | Single Leg Calf Raise | 3 × 15 each | 20 lb | Left ankle cracking and slight discomfort toward end; right ankle good; prior gym machine symptom-free |
 
 ## single-arm db row
@@ -653,10 +653,10 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-09-28 | Single-leg RDL | 3 × 8 EA | 20lb dumbbells |  |
-| 2026-10-02 | Single-leg RDL | 3 × 8EA | 15-20lb Dumbbell |  |
-| 2026-10-30 | Single-leg RDL | 3 × 8EA | 25lb Dumbbell |  |
-| 2026-11-16 | Single-leg RDL | 3 × 10 EA | 25lb Dumbbell |  |
+| 2026-09-28 | Single-leg RDL | 3 × 8 EA | 20lb dumbbells | As planned |
+| 2026-10-02 | Single-leg RDL | 3 × 8EA | 15-20lb Dumbbell | As planned |
+| 2026-10-30 | Single-leg RDL | 3 × 8EA | 25lb Dumbbell | As planned |
+| 2026-11-16 | Single-leg RDL | 3 × 10 EA | 25lb Dumbbell | As planned |
 | 2026-12-05 | Single-leg RDL | 3 × 10 EA | 20lb dumbbell | As planned: 20lb, ~2–3 left |
 | 2026-12-13 | Single-leg RDL | 2 × 10 each | One 20 lb DB | One 20 lb DB |
 
@@ -664,8 +664,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-23 | Skull crusher | 3 × 12 | 5lb dumbbells |  |
-| 2026-10-28 | Skull crusher | 3 × 12 | 10lb Dumbbells |  |
+| 2026-07-23 | Skull crusher | 3 × 12 | 5lb dumbbells | As planned |
+| 2026-10-28 | Skull crusher | 3 × 12 | 10lb Dumbbells | As planned |
 
 ## smith machine squat
 
@@ -677,13 +677,13 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | Smith reverse lunge | 4 × 8EA | 10lb plate EA side |  |
+| 2026-07-10 | Smith reverse lunge | 4 × 8EA | 10lb plate EA side | As planned |
 
 ## squat hold
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-10 | Squat Hold | 3 × .40 | Bodyweight |  |
+| 2026-07-10 | Squat Hold | 3 × .40 | Bodyweight | As planned |
 
 ## squat jump
 
@@ -696,25 +696,25 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-30 | Squat to calf raise | 3 × 15 | 15lb Dumbbell goblet position |  |
+| 2026-10-30 | Squat to calf raise | 3 × 15 | 15lb Dumbbell goblet position | As planned |
 
 ## standing banded abduction
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-28 | Standing Banded Abduction | 3 × 12EA | green band |  |
+| 2026-08-28 | Standing Banded Abduction | 3 × 12EA | green band | As planned |
 
 ## standing ez bar curl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Standing EZ Bar Curl | 3 × 8 | 20-30lb Bar |  |
+| 2026-07-07 | Standing EZ Bar Curl | 3 × 8 | 20-30lb Bar | As planned |
 
 ## standing shoulder press
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-26 | Standing shoulder press | 3 × 10 | 15-20lb dumbbells |  |
+| 2026-08-26 | Standing shoulder press | 3 × 10 | 15-20lb dumbbells | As planned |
 
 ## suitcase carry
 
@@ -727,26 +727,26 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-02 | Suitcase DB march | 3 × .30sec EA | 25lb dumbbell |  |
+| 2026-10-02 | Suitcase DB march | 3 × .30sec EA | 25lb dumbbell | As planned |
 | 2026-12-13 | Suitcase march | 2 × 30 s each | 35 lb | 35 lb |
 
 ## suitcase rdl
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-20 | Suitcase RDL | 3 × 10 | 25lb Dumbbells |  |
+| 2026-11-20 | Suitcase RDL | 3 × 10 | 25lb Dumbbells | As planned |
 
 ## supported dual row
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-07-07 | Supported Dual Row | 3 × 8-10 | 20lb Dummbells |  |
+| 2026-07-07 | Supported Dual Row | 3 × 8-10 | 20lb Dummbells | As planned |
 
 ## tricep kickback db
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-08-26 | Tricep Kickback DB | 3 × 10 | 10lb dumbbells |  |
+| 2026-08-26 | Tricep Kickback DB | 3 × 10 | 10lb dumbbells | As planned |
 
 ## wall sit
 
@@ -758,5 +758,5 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-30 | Wide bent-over row | 3 × 10 | 10-15lb Dumbbells |  |
-| 2026-11-26 | Wide bent-over row | 3 × 10 | 10-15lb Dumbbell |  |
+| 2026-10-30 | Wide bent-over row | 3 × 10 | 10-15lb Dumbbells | As planned |
+| 2026-11-26 | Wide bent-over row | 3 × 10 | 10-15lb Dumbbell | As planned |

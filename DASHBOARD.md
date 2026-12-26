@@ -1,6 +1,6 @@
 # Training dashboard
 
-As of 2026-12-26. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed per user confirmation.
+As of 2026-12-26. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed, lifted as planned at the prescribed sets, reps and loads (user, Dec 26, 2026).
 
 - Completed sessions: 29
 - Skipped sessions: 1 (2026-12-19, hamstring soreness; not counted as completed)

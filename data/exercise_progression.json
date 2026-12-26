@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "3d21fd02775ce7e35e31a02b3d50cb809f7a0890",
+  "source_blob_sha": "2d793b48db8dcec670ead09017bca488e4baa54c",
   "record_count": 225,
   "group_count": 108,
   "aliases": {
@@ -48,10 +48,10 @@
           "exercise": "Ab crunch machine",
           "sets_reps": "2-3 × 12",
           "load": "40-50lbs",
-          "actual": null,
+          "actual": "As planned, 40-50lbs",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         },
         {
@@ -60,10 +60,10 @@
           "exercise": "Ab crunch machine",
           "sets_reps": "3 × 14",
           "load": "40-50lb",
-          "actual": null,
+          "actual": "As planned, 40-50lb",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         }
       ],
@@ -73,10 +73,10 @@
         "exercise": "Ab crunch machine",
         "sets_reps": "3 × 14",
         "load": "40-50lb",
-        "actual": null,
+        "actual": "As planned, 40-50lb",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "75 s"
       }
     },
@@ -88,10 +88,10 @@
           "exercise": "Alternating Bicep Curl",
           "sets_reps": "3 × 10 EA side",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         }
       ],
@@ -101,10 +101,10 @@
         "exercise": "Alternating Bicep Curl",
         "sets_reps": "3 × 10 EA side",
         "load": "15lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 15lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "60 s"
       }
     },
@@ -116,10 +116,10 @@
           "exercise": "Arnold press",
           "sets_reps": "4 × 8",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -128,10 +128,10 @@
           "exercise": "Arnold press",
           "sets_reps": "3 × 10",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -141,10 +141,10 @@
         "exercise": "Arnold press",
         "sets_reps": "3 × 10",
         "load": "15lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 15lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -156,10 +156,10 @@
           "exercise": "Assisted neutral-grip pull-up",
           "sets_reps": "4 × 6-8",
           "load": "50-60lb of resistance",
-          "actual": null,
+          "actual": "As planned, 50-60lb of resistance",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -168,10 +168,10 @@
           "exercise": "Assisted neutral-grip pull-up",
           "sets_reps": "4 × 6",
           "load": "55lb",
-          "actual": null,
+          "actual": "As planned, 55lb",
           "notes": "-palms face eachother",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         },
         {
@@ -229,7 +229,7 @@
           "sets_reps": "3 × 6",
           "load": "55 lb assistance",
           "actual": "55 lb assistance",
-          "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user",
+          "notes": "Top of the planned range; matches 55 lb assistance on Nov 26, one set fewer; maybe 1 RIR on last set, confirmed by the user",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
@@ -242,7 +242,7 @@
         "sets_reps": "3 × 6",
         "load": "55 lb assistance",
         "actual": "55 lb assistance",
-        "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user",
+        "notes": "Top of the planned range; matches 55 lb assistance on Nov 26, one set fewer; maybe 1 RIR on last set, confirmed by the user",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -256,10 +256,10 @@
           "exercise": "Banded glute kickback",
           "sets_reps": "3 × 15EA",
           "load": "green band",
-          "actual": null,
+          "actual": "As planned, green band",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -269,10 +269,10 @@
         "exercise": "Banded glute kickback",
         "sets_reps": "3 × 15EA",
         "load": "green band",
-        "actual": null,
+        "actual": "As planned, green band",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -284,10 +284,10 @@
           "exercise": "Banded lateral walk",
           "sets_reps": "3 × 12 EA way",
           "load": "green band",
-          "actual": null,
+          "actual": "As planned, green band",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -352,10 +352,10 @@
           "exercise": "Barbell back squat",
           "sets_reps": "4 × 5",
           "load": "Bar → +7.5lb each side (bar assumed 35lb)",
-          "actual": null,
+          "actual": "As planned, Bar → +7.5lb each side (bar assumed 35lb)",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -392,10 +392,10 @@
           "exercise": "Barbell incline press",
           "sets_reps": "4 × 8",
           "load": "10lb plate EA side",
-          "actual": null,
+          "actual": "As planned, 10lb plate EA side",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -405,10 +405,10 @@
         "exercise": "Barbell incline press",
         "sets_reps": "4 × 8",
         "load": "10lb plate EA side",
-        "actual": null,
+        "actual": "As planned, 10lb plate EA side",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -420,10 +420,10 @@
           "exercise": "Barbell RDL",
           "sets_reps": "4 × 6",
           "load": "35lb bar + 10→20lb each side",
-          "actual": null,
+          "actual": "As planned, 35lb bar + 10→20lb each side",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         }
       ],
@@ -433,10 +433,10 @@
         "exercise": "Barbell RDL",
         "sets_reps": "4 × 6",
         "load": "35lb bar + 10→20lb each side",
-        "actual": null,
+        "actual": "As planned, 35lb bar + 10→20lb each side",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "2 min"
       }
     },
@@ -448,10 +448,10 @@
           "exercise": "Bear plank shoulder taps",
           "sets_reps": "2 × 20",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "SLOW",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         }
       ],
@@ -461,10 +461,10 @@
         "exercise": "Bear plank shoulder taps",
         "sets_reps": "2 × 20",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "SLOW",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "75 s"
       }
     },
@@ -476,10 +476,10 @@
           "exercise": "Bent-over row (DB)",
           "sets_reps": "4 × 10",
           "load": "15-20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -488,10 +488,10 @@
           "exercise": "Bent-over row (DB)",
           "sets_reps": "4 × 10",
           "load": "15-20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -500,10 +500,10 @@
           "exercise": "Bent-over row (DB)",
           "sets_reps": "3 × 10",
           "load": "20-25lb Dumbells",
-          "actual": null,
+          "actual": "As planned, 20-25lb Dumbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         }
       ],
@@ -513,10 +513,10 @@
         "exercise": "Bent-over row (DB)",
         "sets_reps": "3 × 10",
         "load": "20-25lb Dumbells",
-        "actual": null,
+        "actual": "As planned, 20-25lb Dumbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "60 s"
       }
     },
@@ -528,10 +528,10 @@
           "exercise": "Box step up and balance",
           "sets_reps": "3 × 6EA leg",
           "load": "10lb DB each hand",
-          "actual": null,
+          "actual": "As planned, 10lb DB each hand",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -541,10 +541,10 @@
         "exercise": "Box step up and balance",
         "sets_reps": "3 × 6EA leg",
         "load": "10lb DB each hand",
-        "actual": null,
+        "actual": "As planned, 10lb DB each hand",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -556,10 +556,10 @@
           "exercise": "Bulgarian split squat",
           "sets_reps": "3 × 10 EA leg",
           "load": "One 15lb dumbbell",
-          "actual": null,
+          "actual": "As planned, One 15lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -568,10 +568,10 @@
           "exercise": "Bulgarian split squat",
           "sets_reps": "3 × 8 each",
           "load": "15lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -580,10 +580,10 @@
           "exercise": "Bulgarian split squat",
           "sets_reps": "3 × 8EA",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -592,10 +592,10 @@
           "exercise": "Bulgarian split squat",
           "sets_reps": "3 × 8EA",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -605,10 +605,10 @@
         "exercise": "Bulgarian split squat",
         "sets_reps": "3 × 8EA",
         "load": "15lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 15lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -648,10 +648,10 @@
           "exercise": "Cable abductions",
           "sets_reps": "2 × 12 EA",
           "load": "10lb",
-          "actual": null,
+          "actual": "As planned, 10lb",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -661,10 +661,10 @@
         "exercise": "Cable abductions",
         "sets_reps": "2 × 12 EA",
         "load": "10lb",
-        "actual": null,
+        "actual": "As planned, 10lb",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -728,10 +728,10 @@
           "exercise": "Chest-supported DB row",
           "sets_reps": "4 × 12",
           "load": "15-20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -740,10 +740,10 @@
           "exercise": "Chest-supported DB row",
           "sets_reps": "3 × 12",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -816,10 +816,10 @@
           "exercise": "Close-grip DB press",
           "sets_reps": "2 × 12",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         },
         {
@@ -828,10 +828,10 @@
           "exercise": "Close-grip DB press",
           "sets_reps": "3 × 10",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         },
         {
@@ -840,10 +840,10 @@
           "exercise": "Close-grip DB press",
           "sets_reps": "3 × 10",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -852,10 +852,10 @@
           "exercise": "Close-grip DB press",
           "sets_reps": "3 × 10",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         }
       ],
@@ -865,10 +865,10 @@
         "exercise": "Close-grip DB press",
         "sets_reps": "3 × 10",
         "load": "20lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 20lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "2 min"
       }
     },
@@ -880,10 +880,10 @@
           "exercise": "Cross-body hammer curl",
           "sets_reps": "3 × 10EA",
           "load": "10-12lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 10-12lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         },
         {
@@ -892,10 +892,10 @@
           "exercise": "Cross-body hammer curl",
           "sets_reps": "3 × 16 alt",
           "load": "10-15lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 10-15lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -905,10 +905,10 @@
         "exercise": "Cross-body hammer curl",
         "sets_reps": "3 × 16 alt",
         "load": "10-15lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 10-15lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -920,10 +920,10 @@
           "exercise": "DB box step up",
           "sets_reps": "3 × 8EA",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -984,10 +984,10 @@
           "exercise": "DB hip thrust",
           "sets_reps": "4 × 10 reps",
           "load": "40-50lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 40-50lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -996,10 +996,10 @@
           "exercise": "DB hip thrust",
           "sets_reps": "3 × 12",
           "load": "35lb Dummbell",
-          "actual": null,
+          "actual": "As planned, 35lb Dummbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1008,10 +1008,10 @@
           "exercise": "DB hip thrust",
           "sets_reps": "4 × 10",
           "load": "40lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 40lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         }
       ],
@@ -1021,10 +1021,10 @@
         "exercise": "DB hip thrust",
         "sets_reps": "4 × 10",
         "load": "40lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 40lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "2 min"
       }
     },
@@ -1036,10 +1036,10 @@
           "exercise": "DB lateral lunge",
           "sets_reps": "3 × 8EA",
           "load": "10-15lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 10-15lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         }
       ],
@@ -1049,10 +1049,10 @@
         "exercise": "DB lateral lunge",
         "sets_reps": "3 × 8EA",
         "load": "10-15lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 10-15lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s–2 min"
       }
     },
@@ -1064,10 +1064,10 @@
           "exercise": "DB pullover",
           "sets_reps": "4 × 10",
           "load": "10lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 10lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         },
         {
@@ -1076,10 +1076,10 @@
           "exercise": "DB pullover",
           "sets_reps": "2 × 12",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -1088,10 +1088,10 @@
           "exercise": "DB pullover",
           "sets_reps": "3 × 10",
           "load": "15-20lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 15-20lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -1101,10 +1101,10 @@
         "exercise": "DB pullover",
         "sets_reps": "3 × 10",
         "load": "15-20lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 15-20lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -1116,10 +1116,10 @@
           "exercise": "DB Russian Twist",
           "sets_reps": "3 × 16",
           "load": "20lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 20lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1129,10 +1129,10 @@
         "exercise": "DB Russian Twist",
         "sets_reps": "3 × 16",
         "load": "20lb dumbbell",
-        "actual": null,
+        "actual": "As planned, 20lb dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1144,10 +1144,10 @@
           "exercise": "DB situp to press",
           "sets_reps": "3 × 12",
           "load": "10-15lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 10-15lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1157,10 +1157,10 @@
         "exercise": "DB situp to press",
         "sets_reps": "3 × 12",
         "load": "10-15lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 10-15lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1172,10 +1172,10 @@
           "exercise": "DB Upright row",
           "sets_reps": "3 × 12",
           "load": "10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         }
       ],
@@ -1185,10 +1185,10 @@
         "exercise": "DB Upright row",
         "sets_reps": "3 × 12",
         "load": "10lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 10lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "75 s"
       }
     },
@@ -1200,10 +1200,10 @@
           "exercise": "DB Y raises standing",
           "sets_reps": "3 × 10",
           "load": "5-8lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-8lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         }
       ],
@@ -1213,10 +1213,10 @@
         "exercise": "DB Y raises standing",
         "sets_reps": "3 × 10",
         "load": "5-8lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 5-8lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "60 s"
       }
     },
@@ -1228,10 +1228,10 @@
           "exercise": "DB Z press",
           "sets_reps": "3 × 10",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1241,10 +1241,10 @@
         "exercise": "DB Z press",
         "sets_reps": "3 × 10",
         "load": "15lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 15lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1256,10 +1256,10 @@
           "exercise": "Deadbug",
           "sets_reps": "3 × 20",
           "load": "5lb DBs",
-          "actual": null,
+          "actual": "As planned, 5lb DBs",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1296,10 +1296,10 @@
           "exercise": "Deadbug pullover",
           "sets_reps": "3 × 12",
           "load": "5-10lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 5-10lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -1308,10 +1308,10 @@
           "exercise": "Deadbug pullover",
           "sets_reps": "3 × 10",
           "load": "15-20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -1321,10 +1321,10 @@
         "exercise": "Deadbug pullover",
         "sets_reps": "3 × 10",
         "load": "15-20lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 15-20lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -1336,10 +1336,10 @@
           "exercise": "Dual Dumbbell Sumo Deadlift",
           "sets_reps": "3 × 8",
           "load": "20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1349,10 +1349,10 @@
         "exercise": "Dual Dumbbell Sumo Deadlift",
         "sets_reps": "3 × 8",
         "load": "20lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 20lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1364,10 +1364,10 @@
           "exercise": "Dumbbell Bicep Curl to press",
           "sets_reps": "3 × 10",
           "load": "15lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         }
       ],
@@ -1377,10 +1377,10 @@
         "exercise": "Dumbbell Bicep Curl to press",
         "sets_reps": "3 × 10",
         "load": "15lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 15lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "60 s"
       }
     },
@@ -1392,10 +1392,10 @@
           "exercise": "Dumbbell Deadbug",
           "sets_reps": "2 × 20",
           "load": "2.5-5lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 2.5-5lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -1405,10 +1405,10 @@
         "exercise": "Dumbbell Deadbug",
         "sets_reps": "2 × 20",
         "load": "2.5-5lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 2.5-5lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -1420,10 +1420,10 @@
           "exercise": "Dumbbell Floor Press",
           "sets_reps": "4 × 10",
           "load": "20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1433,10 +1433,10 @@
         "exercise": "Dumbbell Floor Press",
         "sets_reps": "4 × 10",
         "load": "20lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 20lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1448,10 +1448,10 @@
           "exercise": "Dumbbell Front Raise",
           "sets_reps": "3 × 12",
           "load": "5lb dumbells",
-          "actual": null,
+          "actual": "As planned, 5lb dumbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         }
       ],
@@ -1461,10 +1461,10 @@
         "exercise": "Dumbbell Front Raise",
         "sets_reps": "3 × 12",
         "load": "5lb dumbells",
-        "actual": null,
+        "actual": "As planned, 5lb dumbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "60 s"
       }
     },
@@ -1476,10 +1476,10 @@
           "exercise": "Dumbbell glute bridge",
           "sets_reps": "4 × 15",
           "load": "30lb+ dumbbell",
-          "actual": null,
+          "actual": "As planned, 30lb+ dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1516,10 +1516,10 @@
           "exercise": "Dumbbell hamstring curl",
           "sets_reps": "3 × 12",
           "load": "20lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 20lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -1528,10 +1528,10 @@
           "exercise": "Dumbbell hamstring curl",
           "sets_reps": "3 × 10",
           "load": "25lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -1540,10 +1540,10 @@
           "exercise": "Dumbbell hamstring curl",
           "sets_reps": "3 × 12",
           "load": "15-20lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 15-20lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1552,10 +1552,10 @@
           "exercise": "Dumbbell hamstring curl",
           "sets_reps": "3 × 12",
           "load": "20lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1565,10 +1565,10 @@
         "exercise": "Dumbbell hamstring curl",
         "sets_reps": "3 × 12",
         "load": "20lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 20lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1580,10 +1580,10 @@
           "exercise": "Dumbbell RDL",
           "sets_reps": "4 × 8",
           "load": "25lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -1592,10 +1592,10 @@
           "exercise": "Dumbbell RDL",
           "sets_reps": "3 × 12",
           "load": "20-25lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 20-25lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1604,10 +1604,10 @@
           "exercise": "Dumbbell RDL",
           "sets_reps": "4 × 12",
           "load": "25lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 25lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -1616,10 +1616,10 @@
           "exercise": "Dumbbell RDL",
           "sets_reps": "3 × 10",
           "load": "25-30lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 25-30lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1628,10 +1628,10 @@
           "exercise": "Dumbbell RDL",
           "sets_reps": "3 × 12",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "(.3 second pause at top of rep!)",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -1692,10 +1692,10 @@
           "exercise": "Dumbbell reverse lunge",
           "sets_reps": "3 × 8EA",
           "load": "15lb EA hand",
-          "actual": null,
+          "actual": "As planned, 15lb EA hand",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1704,10 +1704,10 @@
           "exercise": "Dumbbell reverse lunge",
           "sets_reps": "3 × 12 each",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -1716,10 +1716,10 @@
           "exercise": "Dumbbell reverse lunge",
           "sets_reps": "3 × 8 EA",
           "load": "25lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1756,10 +1756,10 @@
           "exercise": "Dumbbell sumo squat",
           "sets_reps": "3 × 12",
           "load": "30lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 30lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1768,10 +1768,10 @@
           "exercise": "Dumbbell sumo squat",
           "sets_reps": "3 × 10",
           "load": "45lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 45lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         },
         {
@@ -1780,10 +1780,10 @@
           "exercise": "Dumbbell sumo squat",
           "sets_reps": "2 × 14",
           "load": "25lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -1792,10 +1792,10 @@
           "exercise": "Dumbbell sumo squat",
           "sets_reps": "4 × 8",
           "load": "40lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 40lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1805,10 +1805,10 @@
         "exercise": "Dumbbell sumo squat",
         "sets_reps": "4 × 8",
         "load": "40lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 40lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1820,10 +1820,10 @@
           "exercise": "Dumbbell Tate Press",
           "sets_reps": "2 × 12",
           "load": "5-10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1833,10 +1833,10 @@
         "exercise": "Dumbbell Tate Press",
         "sets_reps": "2 × 12",
         "load": "5-10lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 5-10lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1848,10 +1848,10 @@
           "exercise": "Elevated Goblet Squat",
           "sets_reps": "4 × 8",
           "load": "40lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 40lb Dumbbell",
           "notes": "(Elevate heels on two small dumbbells IF no plates available!)",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -1861,10 +1861,10 @@
         "exercise": "Elevated Goblet Squat",
         "sets_reps": "4 × 8",
         "load": "40lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 40lb Dumbbell",
         "notes": "(Elevate heels on two small dumbbells IF no plates available!)",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -1904,10 +1904,10 @@
           "exercise": "DB bench press",
           "sets_reps": "4 × 10",
           "load": "15-20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -1916,10 +1916,10 @@
           "exercise": "DB bench press",
           "sets_reps": "4 × 8",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -1928,10 +1928,10 @@
           "exercise": "DB bench press",
           "sets_reps": "4 × 8",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -2020,10 +2020,10 @@
           "exercise": "Goblet squat",
           "sets_reps": "4 × 12",
           "load": "30lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 30lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2032,10 +2032,10 @@
           "exercise": "Goblet squat",
           "sets_reps": "3 × 15",
           "load": "25lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2096,10 +2096,10 @@
           "exercise": "Hammer curl",
           "sets_reps": "3 × 10",
           "load": "15lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2108,10 +2108,10 @@
           "exercise": "Hammer curl",
           "sets_reps": "2 × 12",
           "load": "10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2172,10 +2172,10 @@
           "exercise": "Hammer curl to press",
           "sets_reps": "3 × 8",
           "load": "15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -2184,10 +2184,10 @@
           "exercise": "Hammer curl to press",
           "sets_reps": "3 × 10",
           "load": "15lb Dumbbells (10lb if you hit failure)",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbells (10lb if you hit failure)",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -2197,10 +2197,10 @@
         "exercise": "Hammer curl to press",
         "sets_reps": "3 × 10",
         "load": "15lb Dumbbells (10lb if you hit failure)",
-        "actual": null,
+        "actual": "As planned, 15lb Dumbbells (10lb if you hit failure)",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -2240,10 +2240,10 @@
           "exercise": "Hamstring rollouts",
           "sets_reps": "3 × 10 reps",
           "load": "Exercise ball",
-          "actual": null,
+          "actual": "As planned, Exercise ball",
           "notes": "Hands beside you for support",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2253,10 +2253,10 @@
         "exercise": "Hamstring rollouts",
         "sets_reps": "3 × 10 reps",
         "load": "Exercise ball",
-        "actual": null,
+        "actual": "As planned, Exercise ball",
         "notes": "Hands beside you for support",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -2268,10 +2268,10 @@
           "exercise": "Heavy DB suitcase hold",
           "sets_reps": "3 × .40 EA",
           "load": "25lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2281,10 +2281,10 @@
         "exercise": "Heavy DB suitcase hold",
         "sets_reps": "3 × .40 EA",
         "load": "25lb dumbbell",
-        "actual": null,
+        "actual": "As planned, 25lb dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -2336,10 +2336,10 @@
           "exercise": "Hip abductions",
           "sets_reps": "3 × 12",
           "load": "95lb +",
-          "actual": null,
+          "actual": "As planned, 95lb +",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         }
       ],
@@ -2349,10 +2349,10 @@
         "exercise": "Hip abductions",
         "sets_reps": "3 × 12",
         "load": "95lb +",
-        "actual": null,
+        "actual": "As planned, 95lb +",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s"
       }
     },
@@ -2364,10 +2364,10 @@
           "exercise": "Hip adductions",
           "sets_reps": "3 × 12",
           "load": "70lb +",
-          "actual": null,
+          "actual": "As planned, 70lb +",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2377,10 +2377,10 @@
         "exercise": "Hip adductions",
         "sets_reps": "3 × 12",
         "load": "70lb +",
-        "actual": null,
+        "actual": "As planned, 70lb +",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -2392,10 +2392,10 @@
           "exercise": "Hip thrust machine",
           "sets_reps": "4 × 8",
           "load": "45lb plate + 10lb plate EA",
-          "actual": null,
+          "actual": "As planned, 45lb plate + 10lb plate EA",
           "notes": "55 lb of plates each side (45 + 10), 125 lb total with the 15 lb bar; corrected by the user Dec 22, 2026, replacing the earlier 45 lb each side",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -2404,10 +2404,10 @@
           "exercise": "Hip thrust machine",
           "sets_reps": "4 × 10-12",
           "load": "35lb+ EACH side",
-          "actual": null,
+          "actual": "As planned, 35lb+ EACH side",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -2456,10 +2456,10 @@
           "exercise": "In & out knee tucks",
           "sets_reps": "3 × 16",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "SLOW PACED / feel the burn",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "30 s"
         },
         {
@@ -2468,10 +2468,10 @@
           "exercise": "In & out knee tucks",
           "sets_reps": "2 × 12",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "SLOW",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2481,10 +2481,10 @@
         "exercise": "In & out knee tucks",
         "sets_reps": "2 × 12",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "SLOW",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -2496,10 +2496,10 @@
           "exercise": "Incline DB fly",
           "sets_reps": "3 × 12",
           "load": "5lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 5lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         },
         {
@@ -2508,10 +2508,10 @@
           "exercise": "Incline DB fly",
           "sets_reps": "2 × 12",
           "load": "5lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 5lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         }
       ],
@@ -2521,10 +2521,10 @@
         "exercise": "Incline DB fly",
         "sets_reps": "2 × 12",
         "load": "5lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 5lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "75 s"
       }
     },
@@ -2536,10 +2536,10 @@
           "exercise": "Incline DB press",
           "sets_reps": "3 × 10",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2548,10 +2548,10 @@
           "exercise": "Incline DB press",
           "sets_reps": "4 × 8",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2600,10 +2600,10 @@
           "exercise": "Incline powerwalk",
           "sets_reps": "1 × 10:00",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "Incline @10+; speed 3.0+",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2612,10 +2612,10 @@
           "exercise": "Incline powerwalk",
           "sets_reps": "1 × 10:00",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "Incline @10% +; Speed @3.0 +",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2625,10 +2625,10 @@
         "exercise": "Incline powerwalk",
         "sets_reps": "1 × 10:00",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "Incline @10% +; Speed @3.0 +",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -2696,10 +2696,10 @@
           "exercise": "Lateral raise",
           "sets_reps": "3 × 12",
           "load": "5-10lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2708,10 +2708,10 @@
           "exercise": "Lateral raise",
           "sets_reps": "3 × 12",
           "load": "5-10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2720,10 +2720,10 @@
           "exercise": "Lateral raise",
           "sets_reps": "3 × 10",
           "load": "5-10lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2732,10 +2732,10 @@
           "exercise": "Lateral raise",
           "sets_reps": "3 × 12",
           "load": "5-10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2744,10 +2744,10 @@
           "exercise": "Lateral raise",
           "sets_reps": "3 × 10",
           "load": "5-8lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-8lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2836,10 +2836,10 @@
           "exercise": "Leg extension",
           "sets_reps": "3 × 12",
           "load": "40lb",
-          "actual": null,
-          "notes": "user confirmed Dec 22, 2026: same machine as Dec 20, 2026; load used in August unconfirmed",
+          "actual": "As planned, 40lb",
+          "notes": "user confirmed Dec 22, 2026: same machine as Dec 20, 2026; 40 lb lifted as planned, confirmed Dec 26, 2026",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -2876,10 +2876,10 @@
           "exercise": "Leg Press",
           "sets_reps": "3 × 8",
           "load": "20lb EA side",
-          "actual": null,
+          "actual": "As planned, 20lb EA side",
           "notes": "(Add 5lb each round if possible)",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2889,10 +2889,10 @@
         "exercise": "Leg Press",
         "sets_reps": "3 × 8",
         "load": "20lb EA side",
-        "actual": null,
+        "actual": "As planned, 20lb EA side",
         "notes": "(Add 5lb each round if possible)",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -2904,10 +2904,10 @@
           "exercise": "Leg raise to reverse crunch",
           "sets_reps": "2 × 12",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -2916,10 +2916,10 @@
           "exercise": "Leg raise to reverse crunch",
           "sets_reps": "2 × 12",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         }
       ],
@@ -2929,10 +2929,10 @@
         "exercise": "Leg raise to reverse crunch",
         "sets_reps": "2 × 12",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "60 s"
       }
     },
@@ -2984,10 +2984,10 @@
           "exercise": "Low plank",
           "sets_reps": "3 × .45 sec",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -2997,10 +2997,10 @@
         "exercise": "Low plank",
         "sets_reps": "3 × .45 sec",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -3144,10 +3144,10 @@
           "exercise": "Plank DB pull through",
           "sets_reps": "3 × 14",
           "load": "15-20lb",
-          "actual": null,
+          "actual": "As planned, 15-20lb",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "45 s"
         }
       ],
@@ -3157,10 +3157,10 @@
         "exercise": "Plank DB pull through",
         "sets_reps": "3 × 14",
         "load": "15-20lb",
-        "actual": null,
+        "actual": "As planned, 15-20lb",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "45 s"
       }
     },
@@ -3200,10 +3200,10 @@
           "exercise": "Renegade Row",
           "sets_reps": "4 × 16",
           "load": "10-15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 10-15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         }
       ],
@@ -3213,10 +3213,10 @@
         "exercise": "Renegade Row",
         "sets_reps": "4 × 16",
         "load": "10-15lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 10-15lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "2 min"
       }
     },
@@ -3228,10 +3228,10 @@
           "exercise": "Reverse fly",
           "sets_reps": "3 × 12",
           "load": "5lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 5lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3240,10 +3240,10 @@
           "exercise": "Reverse fly",
           "sets_reps": "3 × 12",
           "load": "5lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 5lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -3252,10 +3252,10 @@
           "exercise": "Reverse fly",
           "sets_reps": "3 × 10",
           "load": "5-10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -3264,10 +3264,10 @@
           "exercise": "Reverse fly",
           "sets_reps": "2 × 12",
           "load": "5-10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5-10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -3304,10 +3304,10 @@
           "exercise": "Reverse grip bent row",
           "sets_reps": "4 × 10",
           "load": "25lbs",
-          "actual": null,
+          "actual": "As planned, 25lbs",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         }
       ],
@@ -3317,10 +3317,10 @@
         "exercise": "Reverse grip bent row",
         "sets_reps": "4 × 10",
         "load": "25lbs",
-        "actual": null,
+        "actual": "As planned, 25lbs",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s–2 min"
       }
     },
@@ -3332,10 +3332,10 @@
           "exercise": "Reverse grip DB chest press",
           "sets_reps": "4 × 8",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -3345,10 +3345,10 @@
         "exercise": "Reverse grip DB chest press",
         "sets_reps": "4 × 8",
         "load": "20lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 20lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -3360,10 +3360,10 @@
           "exercise": "Rope cable tricep pushdown",
           "sets_reps": "3 × 10",
           "load": "10-15lb",
-          "actual": null,
+          "actual": "As planned, 10-15lb",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         },
         {
@@ -3424,10 +3424,10 @@
           "exercise": "Seated Calf Raise",
           "sets_reps": "3 × 12 reps",
           "load": "15-20lb EA side",
-          "actual": null,
+          "actual": "As planned, 15-20lb EA side",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -3464,10 +3464,10 @@
           "exercise": "Seated shoulder press",
           "sets_reps": "3 × 8",
           "load": "15-20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         },
         {
@@ -3476,10 +3476,10 @@
           "exercise": "Seated shoulder press",
           "sets_reps": "3 × 8",
           "load": "15-20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3488,10 +3488,10 @@
           "exercise": "Seated shoulder press",
           "sets_reps": "3 × 8",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3500,10 +3500,10 @@
           "exercise": "Seated shoulder press",
           "sets_reps": "3 × 8",
           "load": "20lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         },
         {
@@ -3576,10 +3576,10 @@
           "exercise": "Seated Dumbbell Around the World",
           "sets_reps": "3 × 8",
           "load": "5lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 5lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -3589,10 +3589,10 @@
         "exercise": "Seated Dumbbell Around the World",
         "sets_reps": "3 × 8",
         "load": "5lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 5lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -3604,10 +3604,10 @@
           "exercise": "Seated Overhead Dumbbell Tricep Extension",
           "sets_reps": "3 × 10",
           "load": "15-20lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 15-20lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         }
       ],
@@ -3617,10 +3617,10 @@
         "exercise": "Seated Overhead Dumbbell Tricep Extension",
         "sets_reps": "3 × 10",
         "load": "15-20lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 15-20lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "90 s–2 min"
       }
     },
@@ -3632,10 +3632,10 @@
           "exercise": "Side plank hip abductions",
           "sets_reps": "2 × 8 EA",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -3645,10 +3645,10 @@
         "exercise": "Side plank hip abductions",
         "sets_reps": "2 × 8 EA",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -3660,10 +3660,10 @@
           "exercise": "Side-lying hip abduction",
           "sets_reps": "3 × 15 EA",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -3672,10 +3672,10 @@
           "exercise": "Side-lying hip abduction",
           "sets_reps": "3 × 15 EA",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         }
       ],
@@ -3685,10 +3685,10 @@
         "exercise": "Side-lying hip abduction",
         "sets_reps": "3 × 15 EA",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "75 s"
       }
     },
@@ -3700,10 +3700,10 @@
           "exercise": "Single arm lat pulldown",
           "sets_reps": "3 × 10 EA side",
           "load": "30+ lbs",
-          "actual": null,
+          "actual": "As planned, 30+ lbs",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "75 s"
         }
       ],
@@ -3713,10 +3713,10 @@
         "exercise": "Single arm lat pulldown",
         "sets_reps": "3 × 10 EA side",
         "load": "30+ lbs",
-        "actual": null,
+        "actual": "As planned, 30+ lbs",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "75 s"
       }
     },
@@ -3728,10 +3728,10 @@
           "exercise": "Single Leg Calf Raise",
           "sets_reps": "2 × 12 EA",
           "load": "20lb Dumbbell (Only one hand)",
-          "actual": null,
+          "actual": "As planned, 20lb Dumbbell (Only one hand)",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3824,10 +3824,10 @@
           "exercise": "Single-leg RDL",
           "sets_reps": "3 × 8 EA",
           "load": "20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3836,10 +3836,10 @@
           "exercise": "Single-leg RDL",
           "sets_reps": "3 × 8EA",
           "load": "15-20lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 15-20lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3848,10 +3848,10 @@
           "exercise": "Single-leg RDL",
           "sets_reps": "3 × 8EA",
           "load": "25lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -3860,10 +3860,10 @@
           "exercise": "Single-leg RDL",
           "sets_reps": "3 × 10 EA",
           "load": "25lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s–2 min"
         },
         {
@@ -3912,10 +3912,10 @@
           "exercise": "Skull crusher",
           "sets_reps": "3 × 12",
           "load": "5lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 5lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "90 s"
         },
         {
@@ -3924,10 +3924,10 @@
           "exercise": "Skull crusher",
           "sets_reps": "3 × 12",
           "load": "10lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 10lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         }
       ],
@@ -3937,10 +3937,10 @@
         "exercise": "Skull crusher",
         "sets_reps": "3 × 12",
         "load": "10lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 10lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "2 min"
       }
     },
@@ -3980,10 +3980,10 @@
           "exercise": "Smith reverse lunge",
           "sets_reps": "4 × 8EA",
           "load": "10lb plate EA side",
-          "actual": null,
+          "actual": "As planned, 10lb plate EA side",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -3993,10 +3993,10 @@
         "exercise": "Smith reverse lunge",
         "sets_reps": "4 × 8EA",
         "load": "10lb plate EA side",
-        "actual": null,
+        "actual": "As planned, 10lb plate EA side",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4008,10 +4008,10 @@
           "exercise": "Squat Hold",
           "sets_reps": "3 × .40",
           "load": "Bodyweight",
-          "actual": null,
+          "actual": "As planned, Bodyweight",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4021,10 +4021,10 @@
         "exercise": "Squat Hold",
         "sets_reps": "3 × .40",
         "load": "Bodyweight",
-        "actual": null,
+        "actual": "As planned, Bodyweight",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4076,10 +4076,10 @@
           "exercise": "Squat to calf raise",
           "sets_reps": "3 × 15",
           "load": "15lb Dumbbell goblet position",
-          "actual": null,
+          "actual": "As planned, 15lb Dumbbell goblet position",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4089,10 +4089,10 @@
         "exercise": "Squat to calf raise",
         "sets_reps": "3 × 15",
         "load": "15lb Dumbbell goblet position",
-        "actual": null,
+        "actual": "As planned, 15lb Dumbbell goblet position",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4104,10 +4104,10 @@
           "exercise": "Standing Banded Abduction",
           "sets_reps": "3 × 12EA",
           "load": "green band",
-          "actual": null,
+          "actual": "As planned, green band",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4117,10 +4117,10 @@
         "exercise": "Standing Banded Abduction",
         "sets_reps": "3 × 12EA",
         "load": "green band",
-        "actual": null,
+        "actual": "As planned, green band",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4132,10 +4132,10 @@
           "exercise": "Standing EZ Bar Curl",
           "sets_reps": "3 × 8",
           "load": "20-30lb Bar",
-          "actual": null,
+          "actual": "As planned, 20-30lb Bar",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4145,10 +4145,10 @@
         "exercise": "Standing EZ Bar Curl",
         "sets_reps": "3 × 8",
         "load": "20-30lb Bar",
-        "actual": null,
+        "actual": "As planned, 20-30lb Bar",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4160,10 +4160,10 @@
           "exercise": "Standing shoulder press",
           "sets_reps": "3 × 10",
           "load": "15-20lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 15-20lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4173,10 +4173,10 @@
         "exercise": "Standing shoulder press",
         "sets_reps": "3 × 10",
         "load": "15-20lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 15-20lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4245,10 +4245,10 @@
           "exercise": "Suitcase DB march",
           "sets_reps": "3 × .30sec EA",
           "load": "25lb dumbbell",
-          "actual": null,
+          "actual": "As planned, 25lb dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         },
         {
@@ -4285,10 +4285,10 @@
           "exercise": "Suitcase RDL",
           "sets_reps": "3 × 10",
           "load": "25lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 25lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4298,10 +4298,10 @@
         "exercise": "Suitcase RDL",
         "sets_reps": "3 × 10",
         "load": "25lb Dumbbells",
-        "actual": null,
+        "actual": "As planned, 25lb Dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4313,10 +4313,10 @@
           "exercise": "Supported Dual Row",
           "sets_reps": "3 × 8-10",
           "load": "20lb Dummbells",
-          "actual": null,
+          "actual": "As planned, 20lb Dummbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4326,10 +4326,10 @@
         "exercise": "Supported Dual Row",
         "sets_reps": "3 × 8-10",
         "load": "20lb Dummbells",
-        "actual": null,
+        "actual": "As planned, 20lb Dummbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     },
@@ -4341,10 +4341,10 @@
           "exercise": "Tricep Kickback DB",
           "sets_reps": "3 × 10",
           "load": "10lb dumbbells",
-          "actual": null,
+          "actual": "As planned, 10lb dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "2 min"
         }
       ],
@@ -4354,10 +4354,10 @@
         "exercise": "Tricep Kickback DB",
         "sets_reps": "3 × 10",
         "load": "10lb dumbbells",
-        "actual": null,
+        "actual": "As planned, 10lb dumbbells",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": "2 min"
       }
     },
@@ -4397,10 +4397,10 @@
           "exercise": "Wide bent-over row",
           "sets_reps": "3 × 10",
           "load": "10-15lb Dumbbells",
-          "actual": null,
+          "actual": "As planned, 10-15lb Dumbbells",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": "60 s"
         },
         {
@@ -4409,10 +4409,10 @@
           "exercise": "Wide bent-over row",
           "sets_reps": "3 × 10",
           "load": "10-15lb Dumbbell",
-          "actual": null,
+          "actual": "As planned, 10-15lb Dumbbell",
           "notes": "",
           "status": "completed",
-          "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
         }
       ],
@@ -4422,10 +4422,10 @@
         "exercise": "Wide bent-over row",
         "sets_reps": "3 × 10",
         "load": "10-15lb Dumbbell",
-        "actual": null,
+        "actual": "As planned, 10-15lb Dumbbell",
         "notes": "",
         "status": "completed",
-        "source": "Shelby plan; user confirmed performed, exact values within ranges unknown",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
       }
     }
