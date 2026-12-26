@@ -49,3 +49,6 @@ In data/exercise_records.json, rows dated Dec 1–7, 2026 use load (and sets_rep
 
 ## Backup options for every exercise
 Requested by the user Dec 21, 2026 (Central time): every exercise in every planned workout must carry two notes, `If occupied:` (what to do when the equipment is taken) and `If too heavy:` (the lighter load or easier version, with reps). Use equipment confirmed for that location and respect joint limits. Place them after `Historical:`. The app shows both on the exercise card. Keep `Fallback:` only for soreness, pain or symptom changes.
+
+## Equal superset rounds
+From user feedback Dec 26, 2026: the user usually completes every superset round and does not like doing half of one. Give both exercises in a superset the same number of sets. If one needs fewer sets, use straight sets or change the pairing.

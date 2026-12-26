@@ -2610,7 +2610,7 @@
     "load": "55 lb assistance",
     "rest": "120 s after round",
     "actual": "55 lb assistance",
-    "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported",
+    "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user",
     "status": "completed",
     "source": "actual report",
     "original_row": "| B1 | Assisted neutral-grip pull-up | 3 × 6 | 55 lb assistance | 120 s after round | Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported |"
@@ -2622,7 +2622,7 @@
     "load": "25 lb each",
     "rest": "120 s after round",
     "actual": "25 lb each",
-    "notes": "Top of the planned range; first time with 25 lb for all sets; RIR not reported",
+    "notes": "Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user",
     "status": "completed",
     "source": "actual report",
     "original_row": "| B2 | Flat DB bench press | 3 × 6 | 25 lb each | 120 s after round | Top of the planned range; first time with 25 lb for all sets; RIR not reported |"
@@ -2634,7 +2634,7 @@
     "load": "25 lb each",
     "rest": "90 s after round",
     "actual": "25 lb each",
-    "notes": "Top of the planned range; up from 20 lb each; RIR not reported",
+    "notes": "Top of the planned range; up from 20 lb each; 1–2 RIR on last set, confirmed by the user",
     "status": "completed",
     "source": "actual report",
     "original_row": "| C1 | Chest-supported DB row | 3 × 8 | 25 lb each | 90 s after round | Top of the planned range; up from 20 lb each; RIR not reported |"
@@ -2646,7 +2646,7 @@
     "load": "15 lb each",
     "rest": "90 s after round",
     "actual": "15 lb each",
-    "notes": "One extra set over plan; RIR not reported",
+    "notes": "One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user",
     "status": "completed",
     "source": "actual report",
     "original_row": "| C2 | Seated DB shoulder press | 3 × 12 | 15 lb each | 90 s after round | One extra set over plan; RIR not reported |"

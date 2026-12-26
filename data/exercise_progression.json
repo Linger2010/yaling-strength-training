@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "7a758458826532629fd8bd1ebbac1d23313f2493",
+  "source_blob_sha": "3d21fd02775ce7e35e31a02b3d50cb809f7a0890",
   "record_count": 225,
   "group_count": 108,
   "aliases": {
@@ -229,7 +229,7 @@
           "sets_reps": "3 × 6",
           "load": "55 lb assistance",
           "actual": "55 lb assistance",
-          "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported",
+          "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
@@ -242,7 +242,7 @@
         "sets_reps": "3 × 6",
         "load": "55 lb assistance",
         "actual": "55 lb assistance",
-        "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported",
+        "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -789,7 +789,7 @@
           "sets_reps": "3 × 8",
           "load": "25 lb each",
           "actual": "25 lb each",
-          "notes": "Top of the planned range; up from 20 lb each; RIR not reported",
+          "notes": "Top of the planned range; up from 20 lb each; 1–2 RIR on last set, confirmed by the user",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -802,7 +802,7 @@
         "sets_reps": "3 × 8",
         "load": "25 lb each",
         "actual": "25 lb each",
-        "notes": "Top of the planned range; up from 20 lb each; RIR not reported",
+        "notes": "Top of the planned range; up from 20 lb each; 1–2 RIR on last set, confirmed by the user",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"
@@ -1965,7 +1965,7 @@
           "sets_reps": "3 × 6",
           "load": "25 lb each",
           "actual": "25 lb each",
-          "notes": "Top of the planned range; first time with 25 lb for all sets; RIR not reported",
+          "notes": "Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
@@ -1978,7 +1978,7 @@
         "sets_reps": "3 × 6",
         "load": "25 lb each",
         "actual": "25 lb each",
-        "notes": "Top of the planned range; first time with 25 lb for all sets; RIR not reported",
+        "notes": "Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -3549,7 +3549,7 @@
           "sets_reps": "3 × 12",
           "load": "15 lb each",
           "actual": "15 lb each",
-          "notes": "One extra set over plan; RIR not reported",
+          "notes": "One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -3562,7 +3562,7 @@
         "sets_reps": "3 × 12",
         "load": "15 lb each",
         "actual": "15 lb each",
-        "notes": "One extra set over plan; RIR not reported",
+        "notes": "One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"

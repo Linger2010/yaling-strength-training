@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "7a758458826532629fd8bd1ebbac1d23313f2493",
-  "progression_blob_sha": "e1372515912226157c51686f785fc7b52b39dc28",
+  "source_blob_sha": "3d21fd02775ce7e35e31a02b3d50cb809f7a0890",
+  "progression_blob_sha": "79aa3a2592d18434cc6b05fcd34c50f51aa099b4",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -143,8 +143,11 @@
             6,
             6
           ],
-          "rir": null,
-          "feedback": "Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported"
+          "rir": [
+            1,
+            1
+          ],
+          "feedback": "Top of the planned range; first confirmed sets at 55 lb assistance; maybe 1 RIR on last set, confirmed by the user"
         }
       ],
       "comparisons": [
@@ -177,7 +180,7 @@
         }
       ],
       "flags": [
-        "rir_unknown"
+        "effort_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -504,8 +507,11 @@
             8,
             8
           ],
-          "rir": null,
-          "feedback": "Top of the planned range; up from 20 lb each; RIR not reported"
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "Top of the planned range; up from 20 lb each; 1–2 RIR on last set, confirmed by the user"
         }
       ],
       "comparisons": [
@@ -529,7 +535,7 @@
         }
       ],
       "flags": [
-        "rir_unknown"
+        "effort_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -1050,13 +1056,16 @@
             6,
             6
           ],
-          "rir": null,
-          "feedback": "Top of the planned range; first time with 25 lb for all sets; RIR not reported"
+          "rir": [
+            1,
+            1
+          ],
+          "feedback": "Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user"
         }
       ],
       "comparisons": [],
       "flags": [
-        "rir_unknown"
+        "effort_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -2161,8 +2170,11 @@
             12,
             12
           ],
-          "rir": null,
-          "feedback": "One extra set over plan; RIR not reported"
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user"
         }
       ],
       "comparisons": [
@@ -2177,8 +2189,8 @@
         }
       ],
       "flags": [
-        "performance_improvement_review",
-        "rir_unknown"
+        "effort_review",
+        "performance_improvement_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
