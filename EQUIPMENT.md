@@ -11,6 +11,7 @@ Added from the Dec 26, 2026 session: the cable used for rope pushdowns only had 
 The user said on Dec 26, 2026 that the gym should be open 24/7, so no holiday hours reminders are needed.
 
 ## Home (original handoff, Dec 12)
-Dumbbells 5, 8, 10, 15, 20, 25, 30 lb; kettlebells 40 and 50 lb; 3 resistance bands; one loop band; walking pad (flat, max 3.8 mph). Band resistance and bench availability unconfirmed. Distinguish home from hotel room equipment.
+Dumbbells 5, 8, 10, 15, 20, 25, 30 lb; kettlebells 40 and 50 lb; 3 resistance bands; one loop band; walking pad (flat, max 3.8 mph). Band resistance unconfirmed. Distinguish home from hotel room equipment.
 
+- Flat wooden bench, about knee height (added Dec 26, 2026, from the user). It does not incline. Fine to sit or lie on, but not heavy or stable like a gym bench. Use it for seated work and light lying dumbbell work only. Do not step or jump onto it, push hard against it or do hip thrusts on it. Use the floor press for heavier pressing.
 - Wooden plyo box / plyometric jump platform: 16" × 12" × 8" (home gym; added Dec 17, 2026).

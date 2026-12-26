@@ -62,7 +62,7 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 ## Fri Jan 1 · Rest
 - No Pilates the day before full body.
 ## Sat Jan 2 · Full body muscle and balance (55–60 min)
-**Focus:** Single-leg strength, inner thighs, core and carries, plus a second round of chest and back. Target 2 RIR. 14 resistance sets, 3 power sets, 2 core sets, 2 carry sets. Time budget: warm-up 7, A 5, B 15, C 10, D 6, E 7, setup 5 minutes.
+**Focus:** Single-leg strength, inner thighs, core and carries, plus more chest, back and side shoulders. Target 2 RIR. 14 resistance sets, 3 power sets, 2 core sets, 2 carry sets. Time budget: warm-up 7, A 5, B 15, C 10, D 6, E 7, setup 5 minutes.
 ### Warm-up · 7 minutes
 - Easy bike 2–3 min.
 - Leg swings 10 each, bodyweight squats 10, hip hinges 10, wall slides 10, scapular push-ups on a bar 10.
@@ -79,7 +79,7 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - Rest: 90 s after each round.
 ### Block D · Superset — 2 rounds
 - D1. Hip adductions — 2 × 12–15, start at 70 lb and adjust to 2 RIR; Focus: Adduction machine, the one where you squeeze your knees together. One easy set first. Choose a comfortable width, squeeze for 1 second, open slowly for 3 seconds. Historical: Aug 18, 3 × 12, 70 lb or a little more. If occupied: Lateral lunge, 2 × 8 each leg, bodyweight or one 10 lb dumbbell. If too heavy: Drop to 60 lb, or the next lighter setting. It has been four months since you used it. Fallback: Use a smaller range or stop if you feel a pull in the groin.
-- D2. Chest-supported DB row — 2 × 12, 20 lb each; Focus: Lighter than Wednesday, smooth reps, pause 1 second. Historical: Dec 26, 3 × 8, 25 lb each, 1–2 RIR. If occupied: Single-arm row with your free hand on a rack or box, 2 × 12 each arm at 20 lb. If too heavy: 15 lb each for 12–15 reps.
+- D2. Lateral raise — 2 × 15, 5 lb each; no heavier dumbbells, add reps up to 20; Focus: Bring the 5s to the adduction machine. Arms slightly forward, thumbs slightly up, stop at shoulder height, lower for 3 seconds. Historical: Dec 26, 2 × 15, 5 lb each. If occupied: If the 5s are taken, use one 5 lb dumbbell, one arm at a time. If none are free, skip it; never go heavier. If too heavy: Use no weight, 2 × 15, with the same slow lowering. Fallback: Omit it if there is any ache or weakness, or if Wednesday's pressing left the shoulder sore.
 - Rest: 75 s after each round.
 ### Block E · Superset — 2 rounds
 - E1. Pallof press — 2 × 12 each, 10 lb; progress to the next plate when 12 each stays square; Focus: Hips and shoulders square, hold 2 seconds. Historical: Dec 20, 2 × 10 each, 10 lb. If occupied: Dead bug, 2 × 10 each side, slow. If too heavy: Drop to 5 lb, or stand closer to the machine.

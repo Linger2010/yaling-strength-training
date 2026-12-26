@@ -1,7 +1,7 @@
 {
   "source_blob_sha": "c9a9d3888e07d59a24007ee5da85d37e04d0f577",
   "map_blob_sha": "c6b5221bee12bba989bb8735b7df55da78f6b785",
-  "plan_blob_sha": "286f1bff55a75e0fa19534f6527807f7836627f0",
+  "plan_blob_sha": "ab56bd9024066f131a693210e75b2540521e8432",
   "weeks": {
     "2026-07-06": {
       "actual": {
@@ -1472,7 +1472,7 @@
           ]
         },
         "lats": {
-          "direct": 10,
+          "direct": 8,
           "indirect": 0,
           "dates": [
             "2026-12-30",
@@ -1481,15 +1481,15 @@
         },
         "biceps": {
           "direct": 2,
-          "indirect": 10,
+          "indirect": 8,
           "dates": [
             "2026-12-30",
             "2027-01-02"
           ]
         },
         "upper_back": {
-          "direct": 7,
-          "indirect": 7,
+          "direct": 5,
+          "indirect": 9,
           "dates": [
             "2026-12-30",
             "2027-01-02"
@@ -1521,17 +1521,17 @@
         },
         "rear_delts": {
           "direct": 2,
-          "indirect": 5,
-          "dates": [
-            "2026-12-30",
-            "2027-01-02"
-          ]
-        },
-        "side_delts": {
-          "direct": 2,
           "indirect": 3,
           "dates": [
             "2026-12-30"
+          ]
+        },
+        "side_delts": {
+          "direct": 4,
+          "indirect": 3,
+          "dates": [
+            "2026-12-30",
+            "2027-01-02"
           ]
         },
         "adductors": {
