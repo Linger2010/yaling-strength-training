@@ -63,3 +63,6 @@ Agreed direction Dec 26, 2026: the user asked whether sessions were too uniform 
 
 ## Reading the pre-December history
 The recorded sessions from July to November 2026 are mostly the virtual sessions Shelby sent for travel weeks. The regular in-person sessions, twice a week from February 2026 (stated by the user Dec 26, 2026; the original handoff says January), were not recorded. Missing exercises, gaps in dates and low weekly frequency before December do not show that something was not trained.
+
+## Single-leg RDL versions
+From the user, Dec 26, 2026: Sep 28 to Dec 5 used the toe-supported version (back toe on the floor), up to one 25 lb dumbbell. Dec 13 was the first with the back leg in the air, at 20 lb. Records keep them as two exercises, "Single-leg RDL (toe-supported)" and "Single-leg RDL". Never set the load of one from the other.
