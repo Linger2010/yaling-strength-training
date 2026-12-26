@@ -1,7 +1,7 @@
 {
   "source_blob_sha": "3d21fd02775ce7e35e31a02b3d50cb809f7a0890",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "55c9288b76d862a95e695a17d574361cb4b41b27",
+  "plan_blob_sha": "b0de537b93ecb1195dabb4df421e2078b9ac3762",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1418,7 +1418,7 @@
       "historical_prescription": {},
       "planned": {
         "quads": {
-          "direct": 10,
+          "direct": 8,
           "indirect": 0,
           "dates": [
             "2026-12-28",
@@ -1532,6 +1532,13 @@
           "indirect": 3,
           "dates": [
             "2026-12-30"
+          ]
+        },
+        "adductors": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2027-01-02"
           ]
         }
       },

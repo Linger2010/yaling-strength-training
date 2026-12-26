@@ -62,7 +62,7 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 ## Fri Jan 1 · Rest
 - No Pilates the day before full body.
 ## Sat Jan 2 · Full body muscle and balance (55–60 min)
-**Focus:** The core, carries, balance and extra thigh work you missed last week, plus a second round of chest and back. Target 2 RIR. 14 resistance sets, 3 power sets, 2 core sets, 2 carry sets. Time budget: warm-up 7, A 5, B 14, C 10, D 7, E 7, setup 5 minutes.
+**Focus:** Single-leg strength, inner thighs, core and carries, plus a second round of chest and back. Target 2 RIR. 14 resistance sets, 3 power sets, 2 core sets, 2 carry sets. Time budget: warm-up 7, A 5, B 15, C 10, D 6, E 7, setup 5 minutes.
 ### Warm-up · 7 minutes
 - Easy bike 2–3 min.
 - Leg swings 10 each, bodyweight squats 10, hip hinges 10, wall slides 10, scapular push-ups on a bar 10.
@@ -70,7 +70,7 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - Squat jump — 3 × 5, bodyweight; Focus: High jump, soft two-foot landing, full reset. Historical: Dec 22, 3 × 5, bodyweight. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
 - Rest: 60 s after each set.
 ### Block B · Superset — 3 rounds
-- B1. Goblet squat — 3 × 8–10, 40 lb dumbbell; progress to 3 × 12 before adding load; Focus: One lighter set of 8 at 25 lb first. Elbows inside knees, even foot pressure. Historical: Dec 20, 3 × 12, 35 lb. If occupied: If the 40 is taken, use the 35 for 10–12 reps. If both are taken, Smith squat 3 × 8 at 50 lb total. If too heavy: 35 lb for 10–12 reps, then 30 lb if needed. Fallback: Use 35 lb if your legs are still sore.
+- B1. Bulgarian split squat — 3 × 8 each, 15 lb each hand; progress to 10 each with 2 RIR before trying 20 lb each hand; Focus: One easy bodyweight set of 6 each leg first. Back foot laces-down on a bench, front heel down, lean slightly forward from the hips, lower for 3 seconds. Start with the left leg. Historical: Nov 20, 3 × 8 each with 15 lb dumbbells as prescribed by Shelby, actual load not recorded. If occupied: If the benches are taken, split squat with both feet on the floor, 3 × 10 each leg with 15 lb each hand. If too heavy: 10 lb each hand, or bodyweight holding a rack, for 8–10 reps each leg. Fallback: Do 2 rounds if your legs are still sore above 3/10, and stop if the knee or left ankle hurts.
 - B2. Incline DB press — 3 × 8–10, 20 lb each; progress to 3 × 12 before 25 lb; Focus: Bench at 30–45 degrees, palms facing in, wrists straight, smooth lowering. Historical: Dec 15, 3 × 10, 20 lb each. If occupied: Incline push-up on a rack bar at about hip height, 3 × 8–10. If too heavy: 15 lb each for 12–15 reps. Fallback: Stop if the shoulder or wrist hurts.
 - Rest: 120 s after each round.
 ### Block C · Superset — 2 rounds
@@ -78,7 +78,7 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - C2. Lat pulldown — 2 × 10–12, start at 30 lb and adjust to 2 RIR; Focus: One easy set first to find the weight. Palms facing each other if that handle is there, elbows toward ribs, no leaning back. Historical: No matching bilateral record. If occupied: Assisted neutral-grip pull-up, 2 × 6–8 at 60 lb assistance. If too heavy: Move the pin up one plate at a time until you get 10 clean reps.
 - Rest: 90 s after each round.
 ### Block D · Superset — 2 rounds
-- D1. Leg extension — 2 × 12–15, 25 lb; progress to 30 lb when both sets reach 15 with 2 RIR; Focus: Knee lined up with the pivot, pause at the top, slow return. Historical: Dec 20, 3 × 15, 20/25/25 lb. If occupied: Bodyweight split squat, 2 × 10 each leg, holding on for balance. If too heavy: Drop to 20 lb for 15 reps.
+- D1. Hip adductions — 2 × 12–15, start at 60 lb and adjust to 2 RIR; Focus: Adduction machine, the one where you squeeze your knees together. One easy set first. Choose a comfortable width, squeeze for 1 second, open slowly for 3 seconds. Historical: Aug 18, 3 × 12, 70 lb or more as prescribed by Shelby, actual load not recorded. If occupied: Lateral lunge, 2 × 8 each leg, bodyweight or one 10 lb dumbbell. If too heavy: Drop to 50 lb, or the next lighter setting. Fallback: Use a smaller range or stop if you feel a pull in the groin.
 - D2. Chest-supported DB row — 2 × 12, 20 lb each; Focus: Lighter than Wednesday, smooth reps, pause 1 second. Historical: Dec 26, 3 × 8, 25 lb each, 1–2 RIR. If occupied: Single-arm row with your free hand on a rack or box, 2 × 12 each arm at 20 lb. If too heavy: 15 lb each for 12–15 reps.
 - Rest: 75 s after each round.
 ### Block E · Superset — 2 rounds
@@ -86,6 +86,6 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - E2. Suitcase carry — 2 × 30 s each, 35 lb; progress to 40 s before adding load; Focus: Walk tall, no leaning, slow steps. Historical: Dec 20, 2 × 30 s each, 30 lb. If occupied: If the 35 is taken, carry 30 lb for 40 s each side. If too heavy: 30 lb, then 25 lb if you still lean. Fallback: Skip it if gripping bothers the wrist.
 - Rest: 60 s after each round.
 ### Coaching notes
-Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. The loads may change after Monday and Wednesday.
+Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. The loads may change after Monday and Wednesday.
 ## Sun Jan 3 · Rest
 - Optional easy Pilates.

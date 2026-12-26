@@ -5,7 +5,7 @@
 - Wed Dec 30: upper body strength, Bella Vista Barbell — planned
 - Thu Dec 31: rest
 - Fri Jan 1: rest; no Pilates the day before full body
-- Sat Jan 2: full body muscle and balance, Bella Vista Barbell — planned
+- Sat Jan 2: full body muscle and balance with Bulgarian split squats and inner thighs, Bella Vista Barbell — planned
 - Sun Jan 3: rest; optional easy Pilates
 The user asked for 3 days this week and agreed to these days on Dec 26. They can move if the order stays the same with a rest day between sessions.
 All lifting conditional on readiness. Detailed plans in CURRENT_WORKOUT.md. No bands needed.
