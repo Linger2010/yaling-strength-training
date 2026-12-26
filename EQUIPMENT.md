@@ -8,6 +8,8 @@ Added from the Dec 22, 2026 session: 45 lb Texas Power Bar, used for back squat.
 
 Added from the Dec 26, 2026 session: the cable used for rope pushdowns only had 10 or 20 lb that day, no 15 lb. Give both options for cable exercises planned at 15 lb.
 
+The user said on Dec 26, 2026 that the gym should be open 24/7, so no holiday hours reminders are needed.
+
 ## Home (original handoff, Dec 12)
 Dumbbells 5, 8, 10, 15, 20, 25, 30 lb; kettlebells 40 and 50 lb; 3 resistance bands; one loop band; walking pad (flat, max 3.8 mph). Band resistance and bench availability unconfirmed. Distinguish home from hotel room equipment.
 
