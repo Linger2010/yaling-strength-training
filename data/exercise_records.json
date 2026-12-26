@@ -2590,5 +2590,113 @@
     "status": "completed",
     "source": "actual report",
     "original_row": "| E2 | Seated Calf Raise | 2 × 12 | 15 lb each side | Not reported | RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Medicine ball chest pass",
+    "sets_reps": "3 × 6",
+    "load": "8 lb",
+    "rest": "60 s after set",
+    "actual": "8 lb",
+    "notes": "Not mentioned; recorded as planned per the user",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A | Medicine ball chest pass | 3 × 6 | 8 lb | 60 s after set | Not mentioned; recorded as planned per the user |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Assisted neutral-grip pull-up",
+    "sets_reps": "3 × 6",
+    "load": "55 lb assistance",
+    "rest": "120 s after round",
+    "actual": "55 lb assistance",
+    "notes": "Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B1 | Assisted neutral-grip pull-up | 3 × 6 | 55 lb assistance | 120 s after round | Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Flat DB bench press",
+    "sets_reps": "3 × 6",
+    "load": "25 lb each",
+    "rest": "120 s after round",
+    "actual": "25 lb each",
+    "notes": "Top of the planned range; first time with 25 lb for all sets; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B2 | Flat DB bench press | 3 × 6 | 25 lb each | 120 s after round | Top of the planned range; first time with 25 lb for all sets; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Chest-supported DB row",
+    "sets_reps": "3 × 8",
+    "load": "25 lb each",
+    "rest": "90 s after round",
+    "actual": "25 lb each",
+    "notes": "Top of the planned range; up from 20 lb each; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C1 | Chest-supported DB row | 3 × 8 | 25 lb each | 90 s after round | Top of the planned range; up from 20 lb each; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Seated DB shoulder press",
+    "sets_reps": "3 × 12",
+    "load": "15 lb each",
+    "rest": "90 s after round",
+    "actual": "15 lb each",
+    "notes": "One extra set over plan; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C2 | Seated DB shoulder press | 3 × 12 | 15 lb each | 90 s after round | One extra set over plan; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Hammer curl",
+    "sets_reps": "12/10",
+    "load": "15 lb each",
+    "rest": "60 s after round",
+    "actual": "15 lb each",
+    "notes": "Done before Block D; same result as Dec 15; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E1 | Hammer curl | 12/10 | 15 lb each | 60 s after round | Done before Block D; same result as Dec 15; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Rope cable tricep pushdown",
+    "sets_reps": "2 × 8",
+    "load": "20 lb",
+    "rest": "60 s after round",
+    "actual": "20 lb",
+    "notes": "Done before Block D; planned 15 lb, but the machine only had 10 or 20 lb; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E2 | Rope cable tricep pushdown | 2 × 8 | 20 lb | 60 s after round | Done before Block D; planned 15 lb, but the machine only had 10 or 20 lb; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Reverse fly",
+    "sets_reps": "2 × 12",
+    "load": "5 lb each",
+    "rest": "60 s after round",
+    "actual": "5 lb each",
+    "notes": "Bent-over; planned backup because the cable face pull machine was taken; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D1 | Reverse fly | 2 × 12 | 5 lb each | 60 s after round | Bent-over; planned backup because the cable face pull machine was taken; RIR not reported |"
+  },
+  {
+    "date": "2026-12-26",
+    "exercise": "Lateral raise",
+    "sets_reps": "2 × 15",
+    "load": "5 lb each",
+    "rest": "60 s after round",
+    "actual": "5 lb each",
+    "notes": "As planned; RIR not reported",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D2 | Lateral raise | 2 × 15 | 5 lb each | 60 s after round | As planned; RIR not reported |"
   }
 ]

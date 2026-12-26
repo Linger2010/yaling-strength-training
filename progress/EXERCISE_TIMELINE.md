@@ -38,6 +38,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-13 | Assisted neutral-grip pull-up | 8/8/7 | 60 lb assistance | 60 lb assistance |
 | 2026-12-15 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance |
 | 2026-12-20 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance; right shoulder cracking, no pain; neutral grip confirmed Dec 22 |
+| 2026-12-26 | Assisted neutral-grip pull-up | 3 × 6 | 55 lb assistance | 55 lb assistance; Top of the planned range; first confirmed sets at 55 lb assistance; RIR not reported |
 
 ## banded glute kickback
 
@@ -135,6 +136,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-03 | Chest-supported DB row | 3 × 12 | 15–20lb dumbbells | 15 / 20 / 20lb |
 | 2026-12-13 | Chest-supported DB row | 3 × 12 | 20 lb each | 20 lb each |
 | 2026-12-15 | Chest-supported DB row | 3 × 12 | 20 lb each | 20 lb each |
+| 2026-12-26 | Chest-supported DB row | 3 × 8 | 25 lb each | 25 lb each; Top of the planned range; up from 20 lb each; RIR not reported |
 
 ## close-grip db press
 
@@ -331,6 +333,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-09-30 | DB bench press | 4 × 8 | 20lb Dumbbells |  |
 | 2026-12-13 | Flat DB bench press | 3 × 10 | 20 lb each | 20 lb each |
 | 2026-12-20 | Flat DB bench press | 12/12/6 | 20/20/25 lb each | 20/20/25 lb each; third set estimated ~1 RIR |
+| 2026-12-26 | Flat DB bench press | 3 × 6 | 25 lb each | 25 lb each; Top of the planned range; first time with 25 lb for all sets; RIR not reported |
 
 ## flat treadmill walk
 
@@ -356,6 +359,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-28 | Hammer curl | 2 × 12 | 10lb Dumbbells |  |
 | 2026-12-03 | Hammer curl | 2 × 12 | 12–15lb dumbbells | 15lb all sets |
 | 2026-12-15 | Hammer curl | 12/10 | 15 lb each | 15 lb each |
+| 2026-12-26 | Hammer curl | 12/10 | 15 lb each | 15 lb each; Done before Block D; same result as Dec 15; RIR not reported |
 
 ## hammer curl to press
 
@@ -462,6 +466,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-10-28 | Lateral raise | 3 × 12 | 5-10lb Dumbbells |  |
 | 2026-11-18 | Lateral raise | 3 × 10 | 5-8lb Dumbbells |  |
 | 2026-12-03 | Lateral raise | 3 × 12 | 8lb dumbbells | 5lb all sets (no 8lb at gym; 10lb caused deep ache and weakness in right shoulder) |
+| 2026-12-26 | Lateral raise | 2 × 15 | 5 lb each | 5 lb each; As planned; RIR not reported |
 
 ## leg curl machine
 
@@ -516,6 +521,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-03 | Med ball chest pass (to wall) | 3 × 6 | 6–10lb ball (heavier if 6 feels light) | 6 / 8 / 8lb ball |
 | 2026-12-13 | Medicine ball chest pass | 3 × 6 | 8 lb | 8 lb |
 | 2026-12-20 | Medicine ball chest pass | 3 × 6 | 8 lb | 8 lb |
+| 2026-12-26 | Medicine ball chest pass | 3 × 6 | 8 lb | 8 lb; Not mentioned; recorded as planned per the user |
 
 ## pallof press
 
@@ -550,6 +556,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-08-26 | Reverse fly | 3 × 12 | 5lb dumbbells |  |
 | 2026-10-28 | Reverse fly | 3 × 10 | 5-10lb Dumbbells |  |
 | 2026-11-18 | Reverse fly | 2 × 12 | 5-10lb Dumbbells |  |
+| 2026-12-26 | Reverse fly | 2 × 12 | 5 lb each | 5 lb each; Bent-over; planned backup because the cable face pull machine was taken; RIR not reported |
 
 ## reverse grip bent row
 
@@ -570,6 +577,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-11-26 | Rope cable tricep pushdown | 3 × 10 | 10-15lb |  |
 | 2026-12-03 | Rope cable tricep pushdown | 2 × 12 | 10–15lb | 10 / 15lb (2 sets) |
 | 2026-12-15 | Rope cable tricep pushdown | 2 × 12 | 15 lb | 15 lb |
+| 2026-12-26 | Rope cable tricep pushdown | 2 × 8 | 20 lb | 20 lb; Done before Block D; planned 15 lb, but the machine only had 10 or 20 lb; RIR not reported |
 
 ## seated calf raise
 
@@ -595,6 +603,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-03 | Seated shoulder press | 3 × 10 | 15lb dumbbells | 15lb, all 10 reps every set |
 | 2026-12-13 | Seated DB shoulder press | 10/10 | 15/20 lb each | 15/20 lb each |
 | 2026-12-15 | Seated DB shoulder press | 3 × 10 | 15 lb each | 15 lb each |
+| 2026-12-26 | Seated DB shoulder press | 3 × 12 | 15 lb each | 15 lb each; One extra set over plan; RIR not reported |
 
 ## seated overhead db tricep extension
 

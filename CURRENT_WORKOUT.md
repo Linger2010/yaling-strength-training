@@ -1,5 +1,5 @@
 # Strength Week 1 · Dec 21–27
-Two sessions at Bella Vista Barbell: lower Tuesday Dec 22 (done) and upper Saturday Dec 26, the last session of the week. Full body was dropped this week. No bands needed.
+Two sessions at Bella Vista Barbell: lower Tuesday Dec 22 (done) and upper Saturday Dec 26 (done), the last session of the week. Full body was dropped this week. No bands needed.
 **How to train:** Straight sets = finish one exercise, resting after every set. Superset = do exercise 1, then exercise 2, then rest. RIR = reps you could still do with good form. The first lifts are heavier with fewer reps; smaller exercises stay at 8–15 reps to keep building muscle. Stop every set with at least 1 clean rep left. Do not train through pain or unusual weakness.
 **Backups:** Every exercise lists what to do if the equipment is occupied or the weight is too heavy. Try a wait of about 2 minutes or swap the order within a block first. A weight is too heavy if you miss the lowest rep target or lose good form.
 ## Mon Dec 21 · Recovery
@@ -36,7 +36,8 @@ Finish there: no cardio finisher and no required stretching. If you are running 
 - Upper body was not done; it moved to Saturday Dec 26.
 ## Fri Dec 25 · Rest
 - No training.
-## Sat Dec 26 · Upper body strength (55–60 min)
+## Sat Dec 26 · Upper body strength · Completed
+Actual: assisted pull-ups 3 × 6 at 55 lb assistance. Bench 3 × 6 at 25 lb each. Rows 3 × 8 at 25 lb each. Shoulder press 3 × 12 at 15 lb each, one extra set. Hammer curls 12 and 10 reps at 15 lb each. Pushdowns 2 × 8 at 20 lb. Reverse fly 2 × 12 at 5 lb each, because the face pull cable was taken. Lateral raises 2 × 15 at 5 lb each. Chest passes 3 × 6 at 8 lb. Block E was done before Block D. Original prescription below, not actual.
 **Focus:** Heavier pull-ups and pressing with a comfortable shoulder, then back, shoulders and arms. Target 1–2 RIR. 19 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 15, C 10, D 6, E 6, setup 5 minutes. Check holiday hours first.
 ### Warm-up · 8 minutes
 - Easy rower or bike 2 min.

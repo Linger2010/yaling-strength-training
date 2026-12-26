@@ -1,7 +1,7 @@
 {
-  "source_blob_sha": "dc920c8b994974da0b2927dc45d886faf4303f13",
+  "source_blob_sha": "7a758458826532629fd8bd1ebbac1d23313f2493",
   "map_blob_sha": "347cf41c9e3bf966bb4b162b812d1a8e86d83103",
-  "plan_blob_sha": "d87246ff9dc41234bee642f9371402c97f8efcd1",
+  "plan_blob_sha": "01f3b47118c2d04e252442126655fc715b703438",
   "weeks": {
     "2026-07-06": {
       "actual": {},
@@ -1345,10 +1345,7 @@
           "dates": [
             "2026-12-22"
           ]
-        }
-      },
-      "historical_prescription": {},
-      "planned": {
+        },
         "lats": {
           "direct": 6,
           "indirect": 0,
@@ -1378,7 +1375,7 @@
           ]
         },
         "front_delts": {
-          "direct": 2,
+          "direct": 3,
           "indirect": 3,
           "dates": [
             "2026-12-26"
@@ -1386,7 +1383,7 @@
         },
         "triceps": {
           "direct": 2,
-          "indirect": 5,
+          "indirect": 6,
           "dates": [
             "2026-12-26"
           ]
@@ -1400,20 +1397,18 @@
         },
         "side_delts": {
           "direct": 2,
-          "indirect": 2,
+          "indirect": 3,
           "dates": [
             "2026-12-26"
           ]
         }
       },
+      "historical_prescription": {},
+      "planned": {},
       "categories": {
         "actual": {
-          "power": 3,
-          "resistance": 17
-        },
-        "planned": {
-          "power": 3,
-          "resistance": 19
+          "power": 6,
+          "resistance": 37
         }
       },
       "unresolved": []
