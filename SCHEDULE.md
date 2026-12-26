@@ -4,7 +4,7 @@
 - Wed Dec 23: rest; optional easy Pilates
 - Thu Dec 24: no training; upper body not done (right wrist sore that morning) and moved to Saturday
 - Fri Dec 25: no training
-- Sat Dec 26, morning: upper body strength, Bella Vista Barbell — planned; check holiday hours
+- Sat Dec 26: upper body strength, Bella Vista Barbell — completed, 20 resistance sets plus 3 × 6 chest passes
 - Sun Dec 27: rest; optional easy Pilates if the wrist is comfortable
 - Full body: dropped this week, not moved
 - Week of Mon Dec 28: new week, not planned yet
