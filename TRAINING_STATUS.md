@@ -7,8 +7,8 @@
 - Next: lower Mon Dec 28, upper Wed Dec 30, full body Sat Jan 2, all at Bella Vista Barbell. The user asked for 3 days and agreed to these.
 - Lower: squat 70 lb total for all sets; hip thrust 47.5 lb each side, 50 if at least 2 are left; RDL 30 lb each and leg curl 40 lb held; step-ups 20 lb each hand for 10 instead of 8; hip abduction 110 lb; calf raises toward 15.
 - Upper: same loads as Dec 26, adding reps, because pull-ups and bench ended with about 1 left.
-- Full body: Bulgarian split squats replace goblet squats and hip adductions replace leg extensions, for variety and inner thighs. It also brings back core, carries and single-leg balance missed in week 1.
-- Sumo squats: the user reports a sore lower back the day after every time, cause unknown. Do not program them for now.
+- Full body: Bulgarian split squats (10 lb each hand first, then 15 if at least 2 reps were left) replace goblet squats, and hip adductions replace leg extensions. This is the coach's choice, for hard single-leg work, variety and inner thighs. The user mentioned split squats only as an example of past variety. It also brings back core, carries and single-leg balance missed in week 1.
+- Sumo squats: the user reports a sore lower back the day after every time, a dull, tired muscle feeling, cause unknown. Do not program them for now.
 - Background: in-person sessions with Shelby at Bella Vista Barbell twice a week from February 2026, Tuesday lower and Thursday upper. Those sessions were not recorded. Records start in July, when a new job meant travelling one week a month and Shelby sent virtual sessions for those weeks.
 - Preference: the user completes every superset round, so both exercises in a superset get the same number of sets.
 - Hip thrust reference: heaviest on record is 55 lb each side for 8 on Jul 10 (125 lb with the bar), so Dec 22 is the best since then, not an all-time best. Work back toward 55 in small steps.
