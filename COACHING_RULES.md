@@ -54,12 +54,12 @@ Requested by the user Dec 21, 2026 (Central time): every exercise in every plann
 From user feedback Dec 26, 2026: the user usually completes every superset round and does not like doing half of one. Give both exercises in a superset the same number of sets. If one needs fewer sets, use straight sets or change the pairing.
 
 ## Planned variety
-Agreed direction Dec 26, 2026: the user asked whether sessions were too uniform and left the choice of exercises to the coach.
+Agreed direction Dec 26, 2026: the user asked whether sessions were too uniform and left the choice of exercises to the coach. Exercises the user mentions as examples are not requests. The coach is responsible for judging whether sessions are well-rounded.
 - Keep the main lifts steady through a block so progress can be measured.
 - Put planned variety on Saturday full body: Bulgarian split squats, lateral lunges, the hip adduction machine and similar.
 - Change some smaller exercises every 3 to 4 weeks, and review the main lifts at the same time.
 - Cover inner thighs and side-to-side leg work regularly.
-- Do not program sumo squats for now. The user reports a sore lower back the day after every time; the cause is unknown. Treat sumo deadlifts with the same caution. Use lateral lunges or the adduction machine instead.
+- Do not program sumo squats for now. The user reports a sore lower back the day after every time, a dull, tired muscle feeling; the cause is unknown. Treat sumo deadlifts with the same caution. Use lateral lunges or the adduction machine instead.
 
 ## Reading the pre-December history
 The recorded sessions from July to November 2026 are mostly the virtual sessions Shelby sent for travel weeks. The regular in-person sessions, twice a week from February 2026 (stated by the user Dec 26, 2026; the original handoff says January), were not recorded. Missing exercises, gaps in dates and low weekly frequency before December do not show that something was not trained.
