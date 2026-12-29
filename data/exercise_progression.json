@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "c9a9d3888e07d59a24007ee5da85d37e04d0f577",
+  "source_blob_sha": "1604d77a2556e36ac2220485175e0ef27568c6a4",
   "record_count": 225,
-  "group_count": 109,
+  "group_count": 110,
   "aliases": {
     "Deadbug": "Dead bug",
     "DB bench press": "Flat DB bench press",
@@ -529,7 +529,7 @@
           "sets_reps": "3 × 6EA leg",
           "load": "10lb DB each hand",
           "actual": "As planned, 10lb DB each hand",
-          "notes": "",
+          "notes": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)",
           "status": "completed",
           "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
           "rest": ""
@@ -542,7 +542,7 @@
         "sets_reps": "3 × 6EA leg",
         "load": "10lb DB each hand",
         "actual": "As planned, 10lb DB each hand",
-        "notes": "",
+        "notes": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)",
         "status": "completed",
         "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
         "rest": ""
@@ -915,25 +915,13 @@
     "DB box step up": {
       "history": [
         {
-          "index": 73,
-          "date": "2026-10-02",
-          "exercise": "DB box step up",
-          "sets_reps": "3 × 8EA",
-          "load": "15lb Dumbbells",
-          "actual": "As planned, 15lb Dumbbells",
-          "notes": "",
-          "status": "completed",
-          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
-          "rest": ""
-        },
-        {
           "index": 164,
           "date": "2026-12-05",
           "exercise": "DB box step up",
           "sets_reps": "3 × 10 EA",
           "load": "15lb dumbbells",
           "actual": "As planned: 15lb, ~2–3 left",
-          "notes": "As planned: 15lb, ~2–3 left | ",
+          "notes": "As planned: 15lb, ~2–3 left | Height not recorded",
           "status": "completed",
           "source": "actual report",
           "rest": ""
@@ -974,6 +962,34 @@
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"
+      }
+    },
+    "DB box step up (knee height)": {
+      "history": [
+        {
+          "index": 73,
+          "date": "2026-10-02",
+          "exercise": "DB box step up (knee height)",
+          "sets_reps": "3 × 8EA",
+          "load": "15lb Dumbbells",
+          "actual": "As planned, 15lb Dumbbells",
+          "notes": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)",
+          "status": "completed",
+          "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
+          "rest": ""
+        }
+      ],
+      "latest_completed": {
+        "index": 73,
+        "date": "2026-10-02",
+        "exercise": "DB box step up (knee height)",
+        "sets_reps": "3 × 8EA",
+        "load": "15lb Dumbbells",
+        "actual": "As planned, 15lb Dumbbells",
+        "notes": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)",
+        "status": "completed",
+        "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
+        "rest": ""
       }
     },
     "DB hip thrust": {
