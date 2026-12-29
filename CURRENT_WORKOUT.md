@@ -1,9 +1,11 @@
 # Strength Week 2 · Dec 28–Jan 3
-Three one-hour sessions at Bella Vista Barbell: lower Monday, upper Wednesday, full body Saturday. No bands needed.
+Three one-hour sessions at Bella Vista Barbell: lower Tuesday, upper Thursday, full body Saturday. No bands needed.
 **Days are easy to move:** Keep the order and leave at least one rest day between sessions.
 **How to train:** Superset = do exercise 1, then exercise 2, then rest. Every superset now has the same number of sets for both exercises. RIR = reps you could still do with good form. The first lifts are heavier with fewer reps; smaller exercises stay at 8–15 or more to keep building muscle. Stop every set with at least 1 clean rep left. Do not train through pain or unusual weakness.
 **Backups:** Every exercise lists what to do if the equipment is occupied or the weight is too heavy. Try a wait of about 2 minutes or swap the order within a block first. A weight is too heavy if you miss the lowest rep target or lose good form.
-## Mon Dec 28 · Lower body strength (55–60 min)
+## Mon Dec 28 · Rest
+- Lower body moved to Tuesday Dec 29.
+## Tue Dec 29 · Lower body strength (55–60 min)
 **Focus:** Use last week's top weights or a small step up. Target 2 RIR on squat, hip thrust and RDL; 1–2 RIR on the rest. 17 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 13, C 13, D 8, E 6, setup 4 minutes.
 ### Warm-up · 8 minutes
 - Easy bike 2–3 min.
@@ -27,10 +29,10 @@ Three one-hour sessions at Bella Vista Barbell: lower Monday, upper Wednesday, f
 - E2. Seated Calf Raise — 2 × 15, 15 lb each side; progress to the next small plate when both sets reach 15 with 2 RIR; Focus: Full stretch, pause 1 second at the top. Historical: Dec 22, 2 × 12, 15 lb each side, maybe 2–3 RIR. If occupied: Two-foot bodyweight calf raise on a step, 2 × 15, holding on for balance. If too heavy: Drop to 10 lb each side. Fallback: Stop if the left ankle is uncomfortable.
 - Rest: 60 s after each round.
 ### Coaching notes
-No cardio finisher and no required stretching. If you are running late, skip Block E first. Some soreness on Tuesday is normal. Stop for sharp or worsening back pain, or pain, tingling, numbness or weakness going down a leg, and get it checked.
-## Tue Dec 29 · Rest
+No cardio finisher and no required stretching. If you are running late, skip Block E first. Some soreness on Wednesday is normal. Stop for sharp or worsening back pain, or pain, tingling, numbness or weakness going down a leg, and get it checked.
+## Wed Dec 30 · Rest
 - Optional easy Pilates or gentle mobility.
-## Wed Dec 30 · Upper body strength (55–60 min)
+## Thu Dec 31 · Upper body strength (55–60 min)
 **Focus:** Keep last week's weights and add reps, except shoulder press, which goes back to 20 lb for fewer reps. Target 1–2 RIR. 20 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 15, C 12, D 6, E 6, setup 5 minutes.
 ### Warm-up · 8 minutes
 - Easy rower or bike 2 min.
@@ -57,10 +59,8 @@ No cardio finisher and no required stretching. If you are running late, skip Blo
 - Rest: 60 s after each round.
 ### Coaching notes
 Painless cracking is acceptable; stop the exercise for pain, deep ache or weakness. If a cable is taken, do Block E before Block D, like last time. If you are running late, skip Block E first. Tell me the reps for each set and roughly how many were left.
-## Thu Dec 31 · Rest
-- Easy walking only if you want it.
 ## Fri Jan 1 · Rest
-- No Pilates the day before full body.
+- Easy walking only if you want it. No Pilates the day before full body.
 ## Sat Jan 2 · Full body muscle and balance (55–60 min)
 **Focus:** Single-leg strength, inner thighs, core and carries, plus more chest, back and side shoulders. Target 2 RIR. 14 resistance sets, 3 power sets, 2 core sets, 2 carry sets. Time budget: warm-up 7, A 5, B 15, C 10, D 6, E 7, setup 5 minutes.
 ### Warm-up · 7 minutes
@@ -79,13 +79,13 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - Rest: 90 s after each round.
 ### Block D · Superset — 2 rounds
 - D1. Hip adductions — 2 × 12–15, start at 70 lb and adjust to 2 RIR; Focus: Adduction machine, the one where you squeeze your knees together. One easy set first. Choose a comfortable width, squeeze for 1 second, open slowly for 3 seconds. Historical: Aug 18, 3 × 12, 70 lb or a little more. If occupied: Lateral lunge, 2 × 8 each leg, bodyweight or one 10 lb dumbbell. If too heavy: Drop to 60 lb, or the next lighter setting. It has been four months since you used it. Fallback: Use a smaller range or stop if you feel a pull in the groin.
-- D2. Lateral raise — 2 × 15, 5 lb each; no heavier dumbbells, add reps up to 20; Focus: Bring the 5s to the adduction machine. Arms slightly forward, thumbs slightly up, stop at shoulder height, lower for 3 seconds. Historical: Dec 26, 2 × 15, 5 lb each. If occupied: If the 5s are taken, use one 5 lb dumbbell, one arm at a time. If none are free, skip it; never go heavier. If too heavy: Use no weight, 2 × 15, with the same slow lowering. Fallback: Omit it if there is any ache or weakness, or if Wednesday's pressing left the shoulder sore.
+- D2. Lateral raise — 2 × 15, 5 lb each; no heavier dumbbells, add reps up to 20; Focus: Bring the 5s to the adduction machine. Arms slightly forward, thumbs slightly up, stop at shoulder height, lower for 3 seconds. Historical: Dec 26, 2 × 15, 5 lb each. If occupied: If the 5s are taken, use one 5 lb dumbbell, one arm at a time. If none are free, skip it; never go heavier. If too heavy: Use no weight, 2 × 15, with the same slow lowering. Fallback: Omit it if there is any ache or weakness, or if Thursday's pressing left the shoulder sore.
 - Rest: 75 s after each round.
 ### Block E · Superset — 2 rounds
 - E1. Pallof press — 2 × 12 each, 10 lb; progress to the next plate when 12 each stays square; Focus: Hips and shoulders square, hold 2 seconds. Historical: Dec 20, 2 × 10 each, 10 lb. If occupied: Dead bug, 2 × 10 each side, slow. If too heavy: Drop to 5 lb, or stand closer to the machine.
 - E2. Suitcase carry — 2 × 30 s each, 35 lb; progress to 40 s before adding load; Focus: Walk tall, no leaning, slow steps. Historical: Dec 20, 2 × 30 s each, 30 lb. If occupied: If the 35 is taken, carry 30 lb for 40 s each side. If too heavy: 30 lb, then 25 lb if you still lean. Fallback: Skip it if gripping bothers the wrist.
 - Rest: 60 s after each round.
 ### Coaching notes
-Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. The loads may change after Monday and Wednesday.
+Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. The loads may change after Tuesday and Thursday.
 ## Sun Jan 3 · Rest
 - Optional easy Pilates.
