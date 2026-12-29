@@ -877,12 +877,12 @@
   },
   {
     "date": "2026-10-02",
-    "exercise": "DB box step up",
+    "exercise": "DB box step up (knee height)",
     "sets_reps": "3 × 8EA",
     "load": "15lb Dumbbells",
     "rest": "",
     "actual": "As planned, 15lb Dumbbells",
-    "notes": "",
+    "notes": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)",
     "status": "completed",
     "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
     "original_row": "| A1 | DB box step up | 3 × 8EA | 15lb Dumbbells |  |  |"
@@ -1590,7 +1590,7 @@
     "load": "10lb DB each hand",
     "rest": "",
     "actual": "As planned, 10lb DB each hand",
-    "notes": "",
+    "notes": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)",
     "status": "completed",
     "source": "Shelby plan; lifted as planned, confirmed by the user Dec 26, 2026",
     "original_row": "| C1 | Box step up and balance | 3 × 6EA leg | 10lb DB each hand |  |  |"
@@ -1974,7 +1974,7 @@
     "load": "15lb dumbbells",
     "rest": "",
     "actual": "As planned: 15lb, ~2–3 left",
-    "notes": "As planned: 15lb, ~2–3 left | ",
+    "notes": "As planned: 15lb, ~2–3 left | Height not recorded",
     "status": "completed",
     "source": "actual report",
     "original_row": "| D1 | DB box step up | 3 × 10 EA | 15lb dumbbells |  | As planned: 15lb, ~2–3 left |  |"

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "c9a9d3888e07d59a24007ee5da85d37e04d0f577",
-  "progression_blob_sha": "20634102698c04fb2bc3d03a8951ea96cbcfa507",
+  "source_blob_sha": "1604d77a2556e36ac2220485175e0ef27568c6a4",
+  "progression_blob_sha": "26ebf72340cd156c4b3c8c4e15000581074bb864",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -615,7 +615,7 @@
           "unit": null,
           "reps": null,
           "rir": null,
-          "feedback": ""
+          "feedback": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)"
         }
       ],
       "comparisons": [],
@@ -1109,24 +1109,8 @@
     },
     "DB box step up": {
       "historical_count": 0,
-      "actual_count": 4,
+      "actual_count": 3,
       "actual": [
-        {
-          "date": "2026-10-02",
-          "index": 73,
-          "exercise": "DB box step up",
-          "actual": "As planned, 15lb Dumbbells",
-          "sets_reps": "3 × 8EA",
-          "load": 15,
-          "unit": "each",
-          "reps": [
-            8,
-            8,
-            8
-          ],
-          "rir": null,
-          "feedback": ""
-        },
         {
           "date": "2026-12-05",
           "index": 164,
@@ -1194,6 +1178,34 @@
       ],
       "flags": [
         "reserve_review"
+      ],
+      "decision": "coach_review_required; no automatic load change"
+    },
+    "DB box step up (knee height)": {
+      "historical_count": 0,
+      "actual_count": 1,
+      "actual": [
+        {
+          "date": "2026-10-02",
+          "index": 73,
+          "exercise": "DB box step up (knee height)",
+          "actual": "As planned, 15lb Dumbbells",
+          "sets_reps": "3 × 8EA",
+          "load": 15,
+          "unit": "each",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": null,
+          "feedback": "Knee height, on a hard wooden box or a bench; which one that day is not recorded (user, Dec 28, 2026)"
+        }
+      ],
+      "comparisons": [],
+      "flags": [
+        "limited_confirmed_history",
+        "rir_unknown"
       ],
       "decision": "coach_review_required; no automatic load change"
     },

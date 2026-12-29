@@ -161,6 +161,16 @@
       ],
       "category": "resistance"
     },
+    "DB box step up (knee height)": {
+      "direct": [
+        "quads",
+        "glutes"
+      ],
+      "indirect": [
+        "core"
+      ],
+      "category": "resistance"
+    },
     "Box step up and balance": {
       "direct": [
         "quads",

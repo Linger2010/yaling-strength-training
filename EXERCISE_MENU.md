@@ -1,6 +1,6 @@
 # Exercise menu
 
-Every exercise the user has done on record, 106 strength, power and core exercises plus walking, checked against data/exercise_records.json on Dec 26, 2026. Read this whenever a session is designed, together with EQUIPMENT.md and EXERCISE_SELECTION.md.
+Every exercise the user has done on record, 107 strength, power and core exercises plus walking, checked against data/exercise_records.json on Dec 26, 2026. Read this whenever a session is designed, together with EQUIPMENT.md and EXERCISE_SELECTION.md.
 
 ## How to use it
 - Choose from this menu first. The coach decides when to keep an exercise and when to vary it (user, Dec 26, 2026). It is a menu, not a checklist: do not add exercises just because they are listed.
@@ -35,8 +35,9 @@ Every exercise the user has done on record, 106 strength, power and core exercis
 |---|---|---|---|
 | Bulgarian split squat | Yes | Back foot on the couch, not the bench |  |
 | Bulgarian split squat (rear foot on couch) | Hotel room | Yes |  |
-| DB box step up | No | Yes | Home box is 8, 12 or 16 inches; hotel gym has no box |
-| Box step up and balance | No | Yes |  |
+| DB box step up | No | Yes | Lower heights; home box is 8, 12 or 16 inches |
+| DB box step up (knee height) | Only on a stable flat bench | No | Hard wooden box, or a stable gym bench for more balance work. Never the home bench |
+| Box step up and balance | Only on a stable flat bench | Lower box only | Done at knee height with Shelby |
 | Dumbbell reverse lunge | Yes | Yes |  |
 | Smith reverse lunge | No | No |  |
 | 1½-rep reverse lunge | Yes | Yes |  |

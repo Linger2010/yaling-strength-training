@@ -96,7 +96,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-11-24 | Box step up and balance | 3 × 6EA leg | 10lb DB each hand | As planned |
+| 2026-11-24 | Box step up and balance | 3 × 6EA leg | 10lb DB each hand | As planned; knee height, box or bench |
 
 ## bulgarian split squat
 
@@ -164,10 +164,17 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 
 | Date | Original exercise | Sets/reps | Recorded load | Actual report |
 |---|---|---|---|---|
-| 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells | As planned |
-| 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left |
+| 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left; height not recorded |
 | 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; 8-inch default height per execution clarification |
 | 2026-12-22 | DB box step up | 2 × 8 each | 20 lb each | 20 lb each; 3 RIR; adjustable rack platform at setting 2, height not measured |
+
+## db box step up (knee height)
+
+Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not compare loads with lower step-ups.
+
+| Date | Original exercise | Sets/reps | Recorded load | Actual report |
+|---|---|---|---|---|
+| 2026-10-02 | DB box step up | 3 × 8EA | 15lb Dumbbells | As planned |
 
 ## db deadbug
 
