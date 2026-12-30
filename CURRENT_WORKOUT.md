@@ -5,7 +5,8 @@ Three one-hour sessions at Bella Vista Barbell: lower Tuesday, upper Thursday, f
 **Backups:** Every exercise lists what to do if the equipment is occupied or the weight is too heavy. Try a wait of about 2 minutes or swap the order within a block first. A weight is too heavy if you miss the lowest rep target or lose good form.
 ## Mon Dec 28 · Rest
 - Lower body moved to Tuesday Dec 29.
-## Tue Dec 29 · Lower body strength (55–60 min)
+## Tue Dec 29 · Lower body strength · Completed
+Actual: barbell squat 3 × 6 at 70, 70 and 75 lb total. Hip thrust 3 × 8 at 50, 50 and 52.5 lb each side. RDL 3 × 8 at 30 lb each. Step-ups 2 × 8 each leg at 15 lb each hand, on the rack platform at setting 2, about mid-shin. Leg curl 2 × 12 at 40 lb, no reps left. Hip abduction 2 × 15 at 110 lb. Calf raises 2 × 15 at 15 lb each side. Squat jumps 3 × 5. Original prescription below, not actual.
 **Focus:** Use last week's top weights or a small step up. Target 2 RIR on squat, hip thrust and RDL; 1–2 RIR on the rest. 17 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 13, C 13, D 8, E 6, setup 4 minutes.
 ### Warm-up · 8 minutes
 - Easy bike 2–3 min.
@@ -67,7 +68,7 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - Easy bike 2–3 min.
 - Leg swings 10 each, bodyweight squats 10, hip hinges 10, wall slides 10, scapular push-ups on a bar 10.
 ### Block A · Power / straight sets — 3 sets
-- Squat jump — 3 × 5, bodyweight; Focus: High jump, soft two-foot landing, full reset. Historical: Dec 22, 3 × 5, bodyweight. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
+- Squat jump — 3 × 5, bodyweight; Focus: High jump, soft two-foot landing, full reset. Historical: Dec 29, 3 × 5, bodyweight. If occupied: Any clear floor space works, so no machine is needed. If too heavy: Jump lower, or do 3 × 5 fast bodyweight squats, rising onto your toes. Fallback: Skip it if the ankle is uncomfortable or legs are sore above 3/10.
 - Rest: 60 s after each set.
 ### Block B · Superset — 3 rounds
 - B1. Bulgarian split squat — 3 × 8 each, 15 lb each hand; progress to 10 each with 2 RIR before trying 20 lb each hand; Focus: One easy bodyweight set of 6 each leg first. Back foot laces-down on a bench, front heel down, lean slightly forward from the hips, lower for 3 seconds. Start with the left leg. Historical: Nov 20, 3 × 8 each, 15 lb dumbbells. If occupied: If the benches are taken, split squat with both feet on the floor, 3 × 10 each leg with 15 lb each hand. If too heavy: 10 lb each hand for 8–10 reps each leg, or bodyweight holding a rack. Fallback: Do 2 rounds if your legs are still sore above 3/10, and stop if the knee or left ankle hurts.
@@ -86,6 +87,6 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - E2. Suitcase carry — 2 × 30 s each, 35 lb; progress to 40 s before adding load; Focus: Walk tall, no leaning, slow steps. Historical: Dec 20, 2 × 30 s each, 30 lb. If occupied: If the 35 is taken, carry 30 lb for 40 s each side. If too heavy: 30 lb, then 25 lb if you still lean. Fallback: Skip it if gripping bothers the wrist.
 - Rest: 60 s after each round.
 ### Coaching notes
-Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. The loads may change after Tuesday and Thursday.
+Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. Rechecked after Tuesday and kept the same. The loads may still change after Thursday.
 ## Sun Jan 3 · Rest
 - Optional easy Pilates.
