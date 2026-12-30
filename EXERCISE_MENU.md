@@ -36,7 +36,7 @@ Every exercise the user has done on record, 107 strength, power and core exercis
 | Bulgarian split squat | Yes | Back foot on the couch, not the bench |  |
 | Bulgarian split squat (rear foot on couch) | Hotel room | Yes |  |
 | DB box step up | No | Yes | Lower heights; home box is 8, 12 or 16 inches |
-| DB box step up (knee height) | Only on a stable flat bench | No | Hard wooden box, or a stable gym bench for more balance work. Never the home bench |
+| DB box step up (knee height) | Only on a stable flat bench | No | Hard wooden box, or a stable gym bench for more balance work. Never the home bench. Felt too hard late in the Dec 29 session; retry earlier in a session |
 | Box step up and balance | Only on a stable flat bench | Lower box only | Done at knee height with Shelby |
 | Dumbbell reverse lunge | Yes | Yes |  |
 | Smith reverse lunge | No | No |  |
