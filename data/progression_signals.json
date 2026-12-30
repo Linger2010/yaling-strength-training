@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "da358bd066edc62227d2f878c757cda75774b805",
-  "progression_blob_sha": "ded10f3a86bd401e1b5d07c4f5d05278bb07ab7b",
+  "source_blob_sha": "3c94f2f125ad7db3ba3511a4ab9a151e43067b37",
+  "progression_blob_sha": "e04c29bd86f8ad569a624effbed4372482a2db7f",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -455,13 +455,16 @@
             6,
             6
           ],
-          "rir": null,
-          "feedback": "Last set 5 lb above plan; best on record; RIR not reported"
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "Last set 5 lb above plan; best on record; 2–3 RIR on last set; right knee ached a bit during set 2 at 70 lb, gone a few hours later"
         }
       ],
       "comparisons": [],
       "flags": [
-        "rir_unknown",
+        "symptom_review",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -1192,7 +1195,7 @@
             8
           ],
           "rir": null,
-          "feedback": "Rack platform at setting 2, about mid-shin height, instead of the planned knee height; reason and RIR not reported"
+          "feedback": "Rack platform at setting 2, about mid-shin height, instead of the planned knee height, which felt too hard (height itself or fatigue, unclear); RIR not reported"
         }
       ],
       "comparisons": [
@@ -2062,8 +2065,11 @@
             8,
             8
           ],
-          "rir": null,
-          "feedback": "Same as Dec 22; RIR not reported"
+          "rir": [
+            2,
+            2
+          ],
+          "feedback": "Same as Dec 22; maybe 2 RIR on last set"
         }
       ],
       "comparisons": [
@@ -2087,7 +2093,7 @@
         }
       ],
       "flags": [
-        "rir_unknown"
+        "routine_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -3065,13 +3071,15 @@
             8,
             8
           ],
-          "rir": null,
-          "feedback": "115/115/120 lb with the 15 lb base; last set above plan; RIR not reported"
+          "rir": [
+            2,
+            3
+          ],
+          "feedback": "115/115/120 lb with the 15 lb base; last set above plan; 2–3 RIR on last set"
         }
       ],
       "comparisons": [],
       "flags": [
-        "rir_unknown",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
