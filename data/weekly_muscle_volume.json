@@ -1,7 +1,7 @@
 {
-  "source_blob_sha": "1604d77a2556e36ac2220485175e0ef27568c6a4",
+  "source_blob_sha": "da358bd066edc62227d2f878c757cda75774b805",
   "map_blob_sha": "aaafe3e1f8215f014d93c4768e94e7f1f7d048ba",
-  "plan_blob_sha": "8bf4865dbefd1c9c091cae734f3b28ef67f97bb9",
+  "plan_blob_sha": "09b0568af6eeecb2712ee9002a69f0e6371e1c9e",
   "weeks": {
     "2026-07-06": {
       "actual": {
@@ -1414,47 +1414,40 @@
       "unresolved": []
     },
     "2026-12-28": {
-      "actual": {},
-      "historical_prescription": {},
-      "planned": {
+      "actual": {
         "quads": {
-          "direct": 8,
+          "direct": 5,
           "indirect": 0,
           "dates": [
-            "2026-12-29",
-            "2027-01-02"
+            "2026-12-29"
           ]
         },
         "glutes": {
-          "direct": 16,
+          "direct": 11,
           "indirect": 2,
           "dates": [
-            "2026-12-29",
-            "2027-01-02"
+            "2026-12-29"
           ]
         },
         "core": {
           "direct": 0,
-          "indirect": 13,
+          "indirect": 8,
           "dates": [
-            "2026-12-29",
-            "2027-01-02"
+            "2026-12-29"
           ]
         },
         "hamstrings": {
-          "direct": 7,
+          "direct": 5,
           "indirect": 3,
           "dates": [
-            "2026-12-29",
-            "2027-01-02"
+            "2026-12-29"
           ]
         },
         "grip": {
           "direct": 0,
-          "indirect": 5,
+          "indirect": 3,
           "dates": [
-            "2026-12-29",
-            "2027-01-02"
+            "2026-12-29"
           ]
         },
         "hip_abductors": {
@@ -1470,7 +1463,10 @@
           "dates": [
             "2026-12-29"
           ]
-        },
+        }
+      },
+      "historical_prescription": {},
+      "planned": {
         "lats": {
           "direct": 8,
           "indirect": 0,
@@ -1534,6 +1530,41 @@
             "2027-01-02"
           ]
         },
+        "quads": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        "glutes": {
+          "direct": 5,
+          "indirect": 0,
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        "core": {
+          "direct": 0,
+          "indirect": 5,
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        "hamstrings": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2027-01-02"
+          ]
+        },
+        "grip": {
+          "direct": 0,
+          "indirect": 2,
+          "dates": [
+            "2027-01-02"
+          ]
+        },
         "adductors": {
           "direct": 2,
           "indirect": 0,
@@ -1543,9 +1574,13 @@
         }
       },
       "categories": {
+        "actual": {
+          "power": 3,
+          "resistance": 17
+        },
         "planned": {
-          "power": 9,
-          "resistance": 51,
+          "power": 6,
+          "resistance": 34,
           "core": 2,
           "carry": 2
         }
