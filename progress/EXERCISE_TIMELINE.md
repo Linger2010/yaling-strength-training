@@ -65,6 +65,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-11-24 | Barbell back squat | 4 × 5 | Bar → +7.5lb each side (bar assumed 35lb) | As planned |
 | 2026-12-22 | Barbell back squat | 5/5/6 | 60/65/70 lb total | 60/65/70 lb total; Replaced the planned Smith machine squat; 45 lb Texas Power Bar, totals include the bar; warm-ups 45 lb for 6 reps and 50 lb (reps not reported), both very easy; 2–3 RIR on last set |
+| 2026-12-29 | Barbell back squat | 3 × 6 | 70/70/75 lb total | 70/70/75 lb total; Last set 5 lb above plan; best on record; RIR not reported |
 
 ## barbell incline press
 
@@ -166,7 +167,8 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 |---|---|---|---|---|
 | 2026-12-05 | DB box step up | 3 × 10 EA | 15lb dumbbells | As planned: 15lb, ~2–3 left; height not recorded |
 | 2026-12-17 | DB box step up | 3 × 10 each | 15 lb each | Corrected original 5 lb typo; 8-inch default height per execution clarification |
-| 2026-12-22 | DB box step up | 2 × 8 each | 20 lb each | 20 lb each; 3 RIR; adjustable rack platform at setting 2, height not measured |
+| 2026-12-22 | DB box step up | 2 × 8 each | 20 lb each | 20 lb each; 3 RIR; adjustable rack platform at setting 2, about mid-shin height |
+| 2026-12-29 | DB box step up | 2 × 8 each | 15 lb each | 15 lb each; Rack platform at setting 2, about mid-shin height, instead of the planned knee height; reason and RIR not reported |
 
 ## db box step up (knee height)
 
@@ -318,6 +320,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 | 2026-12-01 | Dumbbell RDL | 3 × 12 | 25lb dumbbells | As planned, 25lb |
 | 2026-12-17 | Dumbbell RDL | 3 × 12 | 25 lb each | 1–2 RIR |
 | 2026-12-22 | Dumbbell RDL | 3 × 8 | 30 lb each | 30 lb each; 1–2 RIR; load per hand taken from the plan |
+| 2026-12-29 | Dumbbell RDL | 3 × 8 | 30 lb each | 30 lb each; Same as Dec 22; RIR not reported |
 
 ## elevated goblet squat
 
@@ -399,6 +402,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 |---|---|---|---|---|
 | 2026-12-01 | Hip abduction machine | 2 × 15 | 95lb+ | 105lb, both sets |
 | 2026-12-22 | Hip abduction machine | 2 × 15 | 105/110 lb | 105/110 lb; Maybe 2–3 RIR |
+| 2026-12-29 | Hip abduction machine | 2 × 15 | 110 lb | 110 lb; RIR not reported |
 
 ## hip abductions
 
@@ -420,6 +424,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 | 2026-08-18 | Hip thrust machine | 4 × 10-12 | 35lb+ EACH side | As planned |
 | 2026-12-01 | Hip thrust machine | 3 × 12 | 35lb plate EA side | 35lb EA side + 15lb bar (85lb total), 3 x 12, ~1–2 left |
 | 2026-12-22 | Hip thrust machine | 3 × 8 | 40/45/47.5 lb plates each side | 40/45/47.5 lb plates each side; Third set corrected by the user from 45 to 47.5 lb each side; 2–3 RIR on last set; plates only; 95/105/110 lb with the 15 lb bar |
+| 2026-12-29 | Hip thrust machine | 3 × 8 | 50/50/52.5 lb plates each side | 50/50/52.5 lb plates each side; 115/115/120 lb with the 15 lb base; last set above plan; RIR not reported |
 
 ## in & out knee tucks
 
@@ -481,6 +486,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 |---|---|---|---|---|
 | 2026-12-01 | Leg curl machine | 3 × 12 | Start ~30–40lb | 30 / 30 / 35lb, ~1–2 left |
 | 2026-12-22 | Leg curl machine | 2 × 12 | 40 lb | 40 lb; Maybe 1 RIR; planned 30 lb |
+| 2026-12-29 | Leg curl machine | 2 × 12 | 40 lb | 40 lb; Pretty hard; 0 RIR |
 
 ## leg extension
 
@@ -592,6 +598,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 |---|---|---|---|---|
 | 2026-11-24 | Seated Calf Raise | 3 × 12 reps | 15-20lb EA side | As planned |
 | 2026-12-22 | Seated Calf Raise | 2 × 12 | 15 lb each side | 15 lb each side; Maybe 2–3 RIR |
+| 2026-12-29 | Seated Calf Raise | 2 × 15 | 15 lb each side | 15 lb each side; Up from 12 reps; RIR not reported |
 
 ## seated db around the world
 
@@ -705,6 +712,7 @@ Back toe on the floor for support, confirmed by the user Dec 26, 2026. Do not co
 |---|---|---|---|---|
 | 2026-12-07 | Squat jump | 3 × 5 | Bodyweight | As planned, 3 x 5 |
 | 2026-12-22 | Squat jump | 3 × 5 | Bodyweight | Bodyweight, as planned |
+| 2026-12-29 | Squat jump | 3 × 5 | Bodyweight | Bodyweight; Not mentioned; recorded as planned per the user |
 
 ## squat to calf raise
 

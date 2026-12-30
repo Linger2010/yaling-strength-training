@@ -1,18 +1,19 @@
-# Training status — 2026-12-28
-## Current summary (written Dec 28, 2026, evening, Central time)
+# Training status — 2026-12-29
+## Current summary (written Dec 29, 2026, evening, Central time)
 - Readiness Dec 28 evening: soreness 0/10 in lower back, hamstrings and legs. No joints bothered. Sleeping well. A tiny bit tired during the day, which the user puts down to sitting at work. Only stretching since Saturday.
 - Readiness Dec 26 after training: right wrist and shoulder felt pretty good; occasional right shoulder cracking, no pain at all. Lower back and hamstring soreness from Dec 22 was mostly gone on Dec 25.
-- Phase: strength week 1 (Dec 21–27) complete with 2 sessions, lower and upper; full body was dropped at the user's request. Strength week 2 (Dec 28–Jan 3) is planned.
-- Last completed: Dec 26 upper body at Bella Vista Barbell, 1 hour, 20 resistance sets plus 3 × 6 chest passes. Maybe 1 rep left on pull-ups and bench, 1–2 left on rows and shoulder press.
-- Before that: Dec 22 lower body, 17 resistance sets plus 3 × 5 squat jumps. No pain; feeling great and left ankle good afterwards.
-- Next: lower Tue Dec 29, upper Thu Dec 31, full body Sat Jan 2, all at Bella Vista Barbell. Moved from Mon and Wed on Dec 28 with the user's agreement; exercises, sets and loads unchanged.
-- Lower: squat 70 lb total for all sets; hip thrust 50 lb each side for 6–8; RDL 30 lb each and leg curl 40 lb held; step-ups at knee height, 2 × 8 each leg at 15 lb each hand, instead of the lower rack platform; hip abduction 110 lb; calf raises toward 15.
+- Phase: strength week 2 (Dec 28–Jan 3) under way, 1 of 3 sessions done. Week 1 had 2 sessions, lower and upper.
+- Last completed: Dec 29 lower body at Bella Vista Barbell, 17 resistance sets plus 3 × 5 squat jumps. Squat 70/70/75 lb total for 6; hip thrust 50/50/52.5 lb each side for 8. Leg curls at 40 lb for 12 had no reps left. Duration, joint feedback and other RIR not reported.
+- Before that: Dec 26 upper body, 1 hour, 20 resistance sets plus 3 × 6 chest passes. Maybe 1 rep left on pull-ups and bench, 1–2 left on rows and shoulder press.
+- Dec 22 lower body: 17 resistance sets plus 3 × 5 squat jumps. No pain.
+- Next: upper Thu Dec 31, full body Sat Jan 2, both at Bella Vista Barbell. Rechecked after Dec 29; exercises, sets and loads unchanged.
+- Next lower session starting points, provisional until effort is reported: squat 75 lb total for 5–6; hip thrust 52.5 lb each side for 8, toward 55; RDL 30 lb each, toward 10 reps; leg curl 40 lb for 10–12, stopping with 1–2 left, or 35 lb; hip abduction one plate above 110 lb; calf raises one small step above 15 lb each side for 12; step-ups knee height with 10–15 lb each hand, or rack setting 2 with 20 lb or more.
 - Upper: same loads as Dec 26, adding reps, because pull-ups and bench ended with about 1 left. Shoulder press goes to 20 lb each for 6–8, since 20 lb for 3 × 8 was lifted on Sep 30 and Nov 26.
 - Full body: Bulgarian split squats at 15 lb each hand, as lifted on Nov 20, replace goblet squats, and hip adductions, starting at 70 lb, replace leg extensions. Lat pulldown starts at 50 lb. Lateral raises, 2 × 15 at 5 lb, replace the light row, because back had far more sets planned than side shoulders. This is the coach's choice, for hard single-leg work, variety and inner thighs. The user mentioned split squats only as an example of past variety. It also brings back core, carries and single-leg balance missed in week 1.
 - Sumo squats: the user reports a sore lower back the day after every time, a dull, tired muscle feeling, cause unknown. Do not program them for now.
 - Background: in-person sessions with Shelby at Bella Vista Barbell twice a week from February 2026, Tuesday lower and Thursday upper. Those sessions were not recorded. The recorded Shelby sessions, July to November, were all lifted as planned (user, Dec 26, 2026). Records start in July, when a new job meant travelling one week a month and Shelby sent virtual sessions for those weeks.
 - Preference: the user completes every superset round, so both exercises in a superset get the same number of sets.
-- Hip thrust reference: heaviest on record is 55 lb each side for 8 on Jul 10 (125 lb with the bar), so Dec 22 is the best since then, not an all-time best. Work back toward 55 in small steps.
+- Hip thrust reference: heaviest on record is 55 lb each side, 4 × 8 on Jul 10 (125 lb with the bar). Dec 29 reached 52.5 lb each side for 8. Work back toward 55 in small steps.
 - Watch: right wrist and painless right shoulder cracking; lower back and hamstrings when bending; left ankle.
 - Standing preferences: 60-minute sessions, cardio kept to a short warm-up; goals are muscle and bone density.
 
