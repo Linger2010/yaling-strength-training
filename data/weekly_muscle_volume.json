@@ -1,7 +1,7 @@
 {
   "source_blob_sha": "3c94f2f125ad7db3ba3511a4ab9a151e43067b37",
   "map_blob_sha": "aaafe3e1f8215f014d93c4768e94e7f1f7d048ba",
-  "plan_blob_sha": "c255cc044d7359fb09ed2fcbd369e41154a6a3ac",
+  "plan_blob_sha": "9314d8edadee7d6b9a8115f4d942dd2de807b7c6",
   "weeks": {
     "2026-07-06": {
       "actual": {
@@ -1471,105 +1471,105 @@
           "direct": 8,
           "indirect": 0,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "biceps": {
           "direct": 2,
           "indirect": 8,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "upper_back": {
           "direct": 5,
           "indirect": 9,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "chest": {
           "direct": 6,
           "indirect": 0,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "front_delts": {
           "direct": 3,
           "indirect": 6,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "triceps": {
           "direct": 2,
           "indirect": 9,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "rear_delts": {
           "direct": 2,
           "indirect": 3,
           "dates": [
-            "2026-12-31"
+            "2027-01-01"
           ]
         },
         "side_delts": {
           "direct": 4,
           "indirect": 3,
           "dates": [
-            "2026-12-31",
-            "2027-01-02"
+            "2027-01-01",
+            "2027-01-03"
           ]
         },
         "quads": {
           "direct": 3,
           "indirect": 0,
           "dates": [
-            "2027-01-02"
+            "2027-01-03"
           ]
         },
         "glutes": {
           "direct": 5,
           "indirect": 0,
           "dates": [
-            "2027-01-02"
+            "2027-01-03"
           ]
         },
         "core": {
           "direct": 0,
           "indirect": 5,
           "dates": [
-            "2027-01-02"
+            "2027-01-03"
           ]
         },
         "hamstrings": {
           "direct": 2,
           "indirect": 0,
           "dates": [
-            "2027-01-02"
+            "2027-01-03"
           ]
         },
         "grip": {
           "direct": 0,
           "indirect": 2,
           "dates": [
-            "2027-01-02"
+            "2027-01-03"
           ]
         },
         "adductors": {
           "direct": 2,
           "indirect": 0,
           "dates": [
-            "2027-01-02"
+            "2027-01-03"
           ]
         }
       },

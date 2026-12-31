@@ -1,5 +1,5 @@
-# Training status — 2026-12-29
-## Current summary (written Dec 29, 2026, evening, Central time)
+# Training status — 2026-12-31
+## Current summary (written Dec 31, 2026, early morning, Central time)
 - Readiness Dec 29 after training: lower back, ankle and other joints fine. Right knee ached a bit during the second set of squats at 70 lb, and nothing was felt a few hours later.
 - Readiness Dec 28 evening: soreness 0/10 in lower back, hamstrings and legs. No joints bothered. Sleeping well. A tiny bit tired during the day, which the user puts down to sitting at work. Only stretching since Saturday.
 - Readiness Dec 26 after training: right wrist and shoulder felt pretty good; occasional right shoulder cracking, no pain at all. Lower back and hamstring soreness from Dec 22 was mostly gone on Dec 25.
@@ -7,7 +7,7 @@
 - Last completed: Dec 29 lower body at Bella Vista Barbell, 17 resistance sets plus 3 × 5 squat jumps. Squat 70/70/75 lb total for 6; hip thrust 50/50/52.5 lb each side for 8. Leg curls at 40 lb for 12 had no reps left. About an hour. 2–3 reps left on squats and hip thrusts, maybe 2 on RDLs. Knee-height step-ups felt too hard, so the mid-shin platform was used.
 - Before that: Dec 26 upper body, 1 hour, 20 resistance sets plus 3 × 6 chest passes. Maybe 1 rep left on pull-ups and bench, 1–2 left on rows and shoulder press.
 - Dec 22 lower body: 17 resistance sets plus 3 × 5 squat jumps. No pain.
-- Next: upper Thu Dec 31, unchanged; full body Sat Jan 2, with lighter split squats because of the knee. Both at Bella Vista Barbell.
+- Next: upper Fri Jan 1, then full body Sun Jan 3 with lighter split squats because of the knee. Both at Bella Vista Barbell. Moved from Thu and Sat on Dec 31 with the user's agreement, because of a late night; exercises, sets and loads unchanged. The next lower body day is around Tue Jan 5.
 - Next lower session starting points: squat 70 lb total for 5–6, going to 75 lb only if the right knee is comfortable; hip thrust 52.5 lb each side for 8, toward 55; RDL 30 lb each, toward 10 reps; leg curl 40 lb for 10–12, stopping with 1–2 left, or 35 lb; hip abduction one plate above 110 lb; calf raises one small step above 15 lb each side for 12; step-ups at mid-shin height with 20 lb each hand if the knee is comfortable. Retry knee height another time, earlier in a session, to separate height from fatigue.
 - Upper: same loads as Dec 26, adding reps, because pull-ups and bench ended with about 1 left. Shoulder press goes to 20 lb each for 6–8, since 20 lb for 3 × 8 was lifted on Sep 30 and Nov 26.
 - Full body: Bulgarian split squats, starting at 10 lb each hand and going to 15 lb (lifted on Nov 20) only if the knee is comfortable, replace goblet squats, and hip adductions, starting at 70 lb, replace leg extensions. Lat pulldown starts at 50 lb. Lateral raises, 2 × 15 at 5 lb, replace the light row, because back had far more sets planned than side shoulders. This is the coach's choice, for hard single-leg work, variety and inner thighs. The user mentioned split squats only as an example of past variety. It also brings back core, carries and single-leg balance missed in week 1.
