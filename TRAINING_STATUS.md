@@ -1,5 +1,6 @@
 # Training status — 2026-12-31
 ## Current summary (written Dec 31, 2026, early morning, Central time)
+- Readiness Dec 31, about 2 am: right knee, wrist and shoulder all feeling good. Up late, so no Thursday morning session. The knee has not been loaded since Tuesday, so it stays on the watch list and the lighter starting loads stay.
 - Readiness Dec 29 after training: lower back, ankle and other joints fine. Right knee ached a bit during the second set of squats at 70 lb, and nothing was felt a few hours later.
 - Readiness Dec 28 evening: soreness 0/10 in lower back, hamstrings and legs. No joints bothered. Sleeping well. A tiny bit tired during the day, which the user puts down to sitting at work. Only stretching since Saturday.
 - Readiness Dec 26 after training: right wrist and shoulder felt pretty good; occasional right shoulder cracking, no pain at all. Lower back and hamstring soreness from Dec 22 was mostly gone on Dec 25.
