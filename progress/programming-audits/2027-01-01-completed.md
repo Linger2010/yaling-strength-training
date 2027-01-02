@@ -6,4 +6,5 @@
 - Unknown: whether 0 RIR was every set, right shoulder and wrist feedback, duration. Already asked.
 - C1, Sun Jan 3 full body: retained for now. About two days after hard pressing, so incline press (20 lb) and lateral raises are rechecked once shoulder and wrist feedback arrives. Split squats still start at 10 lb each hand.
 - C1, next lower body around Tue Jan 5: unaffected.
-- Verdict: actuals recorded; Sunday provisional until feedback.
+- Update the same evening: 0 RIR was on the last set, shoulder and wrist feel fine, around 1 hour. Sunday is retained unchanged, with incline press and lateral raises stopping at about 2 RIR.
+- Verdict: actuals recorded; Sunday confirmed, subject to readiness on the day.

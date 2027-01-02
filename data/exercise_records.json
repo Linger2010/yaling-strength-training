@@ -2814,7 +2814,7 @@
     "load": "55 lb assistance",
     "rest": "120 s after round",
     "actual": "55 lb assistance",
-    "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+    "notes": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
     "status": "completed",
     "source": "actual report",
     "original_row": "| B1 | Assisted neutral-grip pull-up | 3 × 8 | 55 lb assistance | 120 s after round | Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed |"
@@ -2826,7 +2826,7 @@
     "load": "25 lb each",
     "rest": "120 s after round",
     "actual": "25 lb each",
-    "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+    "notes": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
     "status": "completed",
     "source": "actual report",
     "original_row": "| B2 | Flat DB bench press | 3 × 8 | 25 lb each | 120 s after round | Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed |"
@@ -2850,7 +2850,7 @@
     "load": "20 lb each",
     "rest": "90 s after round",
     "actual": "20 lb each",
-    "notes": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+    "notes": "Up from 15 lb each on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
     "status": "completed",
     "source": "actual report",
     "original_row": "| C2 | Seated DB shoulder press | 3 × 8 | 20 lb each | 90 s after round | Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed |"

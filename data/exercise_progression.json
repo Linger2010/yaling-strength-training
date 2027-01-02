@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "278999e236483d9d39532e11cfc8947f213f6a86",
+  "source_blob_sha": "1507db9e1817556be6a0b30f8a875fd1cbbfff53",
   "record_count": 242,
   "group_count": 110,
   "aliases": {
@@ -241,7 +241,7 @@
           "sets_reps": "3 × 8",
           "load": "55 lb assistance",
           "actual": "55 lb assistance",
-          "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+          "notes": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
@@ -254,7 +254,7 @@
         "sets_reps": "3 × 8",
         "load": "55 lb assistance",
         "actual": "55 lb assistance",
-        "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+        "notes": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -2065,7 +2065,7 @@
           "sets_reps": "3 × 8",
           "load": "25 lb each",
           "actual": "25 lb each",
-          "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+          "notes": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
@@ -2078,7 +2078,7 @@
         "sets_reps": "3 × 8",
         "load": "25 lb each",
         "actual": "25 lb each",
-        "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+        "notes": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -3757,7 +3757,7 @@
           "sets_reps": "3 × 8",
           "load": "20 lb each",
           "actual": "20 lb each",
-          "notes": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+          "notes": "Up from 15 lb each on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
@@ -3770,7 +3770,7 @@
         "sets_reps": "3 × 8",
         "load": "20 lb each",
         "actual": "20 lb each",
-        "notes": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+        "notes": "Up from 15 lb each on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"

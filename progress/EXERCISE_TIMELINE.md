@@ -39,7 +39,7 @@ All completed sessions, including Shelby. Ranges preserved; actual reports take 
 | 2026-12-15 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance |
 | 2026-12-20 | Assisted neutral-grip pull-up | 3 × 8 | 60 lb assistance | 60 lb assistance; right shoulder cracking, no pain; neutral grip confirmed Dec 22 |
 | 2026-12-26 | Assisted neutral-grip pull-up | 3 × 6 | 55 lb assistance | 55 lb assistance; Top of the planned range; matches 55 lb assistance on Nov 26, one set fewer; maybe 1 RIR on last set, confirmed by the user |
-| 2027-01-01 | Assisted neutral-grip pull-up | 3 × 8 | 55 lb assistance | 55 lb assistance; Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed |
+| 2027-01-01 | Assisted neutral-grip pull-up | 3 × 8 | 55 lb assistance | 55 lb assistance; Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given |
 
 ## banded glute kickback
 
@@ -347,7 +347,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 | 2026-12-13 | Flat DB bench press | 3 × 10 | 20 lb each | 20 lb each |
 | 2026-12-20 | Flat DB bench press | 12/12/6 | 20/20/25 lb each | 20/20/25 lb each; third set estimated ~1 RIR |
 | 2026-12-26 | Flat DB bench press | 3 × 6 | 25 lb each | 25 lb each; Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user |
-| 2027-01-01 | Flat DB bench press | 3 × 8 | 25 lb each | 25 lb each; Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed |
+| 2027-01-01 | Flat DB bench press | 3 × 8 | 25 lb each | 25 lb each; Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given |
 
 ## flat treadmill walk
 
@@ -626,7 +626,7 @@ Done with Shelby on a hard wooden box or a bench (user, Dec 28, 2026). Do not co
 | 2026-12-13 | Seated DB shoulder press | 10/10 | 15/20 lb each | 15/20 lb each |
 | 2026-12-15 | Seated DB shoulder press | 3 × 10 | 15 lb each | 15 lb each |
 | 2026-12-26 | Seated DB shoulder press | 3 × 12 | 15 lb each | 15 lb each; One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user |
-| 2027-01-01 | Seated DB shoulder press | 3 × 8 | 20 lb each | 20 lb each; Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed |
+| 2027-01-01 | Seated DB shoulder press | 3 × 8 | 20 lb each | 20 lb each; Up from 15 lb each on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given |
 
 ## seated overhead db tricep extension
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "278999e236483d9d39532e11cfc8947f213f6a86",
-  "progression_blob_sha": "209f92ea5b48a418af1b0216e6c83b15517f5fdd",
+  "source_blob_sha": "1507db9e1817556be6a0b30f8a875fd1cbbfff53",
+  "progression_blob_sha": "d2ae403141ed5a09519da17f024c52f591f1c6ad",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -286,7 +286,7 @@
             0,
             0
           ],
-          "feedback": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed"
+          "feedback": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given"
         }
       ],
       "comparisons": [
@@ -2583,7 +2583,7 @@
             0,
             0
           ],
-          "feedback": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed"
+          "feedback": "Up from 6 reps on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given"
         }
       ],
       "comparisons": [
@@ -4685,7 +4685,7 @@
             0,
             0
           ],
-          "feedback": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed"
+          "feedback": "Up from 15 lb each on Dec 26; 0 RIR on last set; earlier sets had more left, amount not given"
         }
       ],
       "comparisons": [
