@@ -1,15 +1,15 @@
 # Training dashboard
 
-As of 2026-12-29. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed, lifted as planned at the prescribed sets, reps and loads (user, Dec 26, 2026).
+As of 2027-01-01. Counts reflect available records, not unrecorded workouts. All Shelby sessions count as completed, lifted as planned at the prescribed sets, reps and loads (user, Dec 26, 2026).
 
-- Completed sessions: 30
+- Completed sessions: 31
 - Skipped sessions: 1 (2026-12-19, hamstring soreness; not counted as completed)
 - Dropped before it was due, not completed: the full body session of the week of Dec 21
-- Exercise entries: 233 (including 1 skipped)
+- Exercise entries: 242 (including 1 skipped)
 - Exercise groups: 110 (109 with completed work, shown in the timeline; 1 skipped only)
-- Latest: 2026-12-29 lower body strength at Bella Vista Barbell; 17 resistance sets plus 3 × 5 squat jumps; barbell back squat 70/70/75 lb total for 6, hip thrust 50/50/52.5 lb each side for 8; leg curls with no reps left; about an hour; 2–3 RIR on squats and hip thrusts; right knee ached a bit in the second squat set, gone a few hours later.
-- Previous: 2026-12-26 upper body strength at Bella Vista Barbell, moved from Dec 24; 20 resistance sets plus 3 × 6 chest passes; assisted pull-ups 3 × 6 at 55 lb assistance, bench 3 × 6 and rows 3 × 8 at 25 lb each; 1 hour; about 1 rep left on pull-ups and bench; wrist and shoulder felt pretty good, painless right shoulder cracking.
-- Earlier: 2026-12-22 lower body strength at Bella Vista Barbell; 17 resistance sets plus 3 × 5 squat jumps; barbell back squat 60/65/70 lb total, hip thrust up to 47.5 lb each side; no pain, feeling great and left ankle good afterwards; duration not reported.
+- Latest: 2027-01-01 upper body strength at Bella Vista Barbell; 20 resistance sets plus 3 × 6 chest passes; assisted pull-ups 3 × 8 at 55 lb assistance, bench 3 × 8 at 25 lb each and shoulder press 3 × 8 at 20 lb each, all with no reps left; rows 3 × 10 at 25 lb each, 1–2 RIR; joint feedback and duration not reported yet.
+- Previous: 2026-12-29 lower body strength at Bella Vista Barbell; 17 resistance sets plus 3 × 5 squat jumps; barbell back squat 70/70/75 lb total for 6, hip thrust 50/50/52.5 lb each side for 8; leg curls with no reps left; about an hour; 2–3 RIR on squats and hip thrusts; right knee ached a bit in the second squat set, gone a few hours later.
+- Earlier: 2026-12-26 upper body strength at Bella Vista Barbell, moved from Dec 24; 20 resistance sets plus 3 × 6 chest passes; assisted pull-ups 3 × 6 at 55 lb assistance, bench 3 × 6 and rows 3 × 8 at 25 lb each; 1 hour; about 1 rep left on pull-ups and bench; wrist and shoulder felt pretty good, painless right shoulder cracking.
 
 ## Monthly frequency
 
@@ -21,6 +21,7 @@ As of 2026-12-29. Counts reflect available records, not unrecorded workouts. All
 | 2026-10 | 4 |
 | 2026-11 | 5 |
 | 2026-12 | 11 |
+| 2027-01 | 1 |
 
 ## Recorded weekly frequency (Monday start)
 
@@ -39,7 +40,7 @@ As of 2026-12-29. Counts reflect available records, not unrecorded workouts. All
 | 2026-12-07 | 2 |
 | 2026-12-14 | 3 |
 | 2026-12-21 | 2 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
 
 Weeks without records are unknown, not necessarily zero training.
 

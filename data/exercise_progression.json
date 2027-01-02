@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "data/exercise_records.json",
-  "source_blob_sha": "3c94f2f125ad7db3ba3511a4ab9a151e43067b37",
-  "record_count": 233,
+  "source_blob_sha": "278999e236483d9d39532e11cfc8947f213f6a86",
+  "record_count": 242,
   "group_count": 110,
   "aliases": {
     "Deadbug": "Dead bug",
@@ -233,16 +233,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
+        },
+        {
+          "index": 234,
+          "date": "2027-01-01",
+          "exercise": "Assisted neutral-grip pull-up",
+          "sets_reps": "3 × 8",
+          "load": "55 lb assistance",
+          "actual": "55 lb assistance",
+          "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s after round"
         }
       ],
       "latest_completed": {
-        "index": 217,
-        "date": "2026-12-26",
+        "index": 234,
+        "date": "2027-01-01",
         "exercise": "Assisted neutral-grip pull-up",
-        "sets_reps": "3 × 6",
+        "sets_reps": "3 × 8",
         "load": "55 lb assistance",
         "actual": "55 lb assistance",
-        "notes": "Top of the planned range; matches 55 lb assistance on Nov 26, one set fewer; maybe 1 RIR on last set, confirmed by the user",
+        "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -717,19 +729,31 @@
           "status": "completed",
           "source": "actual report",
           "rest": "75 s after set"
+        },
+        {
+          "index": 238,
+          "date": "2027-01-01",
+          "exercise": "Cable face pull",
+          "sets_reps": "2 × 15",
+          "load": "15 lb",
+          "actual": "15 lb",
+          "notes": "As planned; 3 RIR",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
-        "index": 207,
-        "date": "2026-12-20",
+        "index": 238,
+        "date": "2027-01-01",
         "exercise": "Cable face pull",
-        "sets_reps": "3 × 15",
+        "sets_reps": "2 × 15",
         "load": "15 lb",
         "actual": "15 lb",
-        "notes": "Load as planned",
+        "notes": "As planned; 3 RIR",
         "status": "completed",
         "source": "actual report",
-        "rest": "75 s after set"
+        "rest": "60 s after round"
       }
     },
     "Chest-supported DB row": {
@@ -805,16 +829,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
+        },
+        {
+          "index": 236,
+          "date": "2027-01-01",
+          "exercise": "Chest-supported DB row",
+          "sets_reps": "3 × 10",
+          "load": "25 lb each",
+          "actual": "25 lb each",
+          "notes": "Up from 8 reps on Dec 26; 1–2 RIR",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "90 s after round"
         }
       ],
       "latest_completed": {
-        "index": 219,
-        "date": "2026-12-26",
+        "index": 236,
+        "date": "2027-01-01",
         "exercise": "Chest-supported DB row",
-        "sets_reps": "3 × 8",
+        "sets_reps": "3 × 10",
         "load": "25 lb each",
         "actual": "25 lb each",
-        "notes": "Top of the planned range; up from 20 lb each; 1–2 RIR on last set, confirmed by the user",
+        "notes": "Up from 8 reps on Dec 26; 1–2 RIR",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"
@@ -2021,16 +2057,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "120 s after round"
+        },
+        {
+          "index": 235,
+          "date": "2027-01-01",
+          "exercise": "Flat DB bench press",
+          "sets_reps": "3 × 8",
+          "load": "25 lb each",
+          "actual": "25 lb each",
+          "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "120 s after round"
         }
       ],
       "latest_completed": {
-        "index": 218,
-        "date": "2026-12-26",
+        "index": 235,
+        "date": "2027-01-01",
         "exercise": "Flat DB bench press",
-        "sets_reps": "3 × 6",
+        "sets_reps": "3 × 8",
         "load": "25 lb each",
         "actual": "25 lb each",
-        "notes": "Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user",
+        "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
         "status": "completed",
         "source": "actual report",
         "rest": "120 s after round"
@@ -2201,16 +2249,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s after round"
+        },
+        {
+          "index": 240,
+          "date": "2027-01-01",
+          "exercise": "Hammer curl",
+          "sets_reps": "12/10",
+          "load": "15 lb each",
+          "actual": "15 lb each",
+          "notes": "Same result as Dec 26; 0–1 RIR",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
-        "index": 221,
-        "date": "2026-12-26",
+        "index": 240,
+        "date": "2027-01-01",
         "exercise": "Hammer curl",
         "sets_reps": "12/10",
         "load": "15 lb each",
         "actual": "15 lb each",
-        "notes": "Done before Block D; same result as Dec 15; RIR not reported",
+        "notes": "Same result as Dec 26; 0–1 RIR",
         "status": "completed",
         "source": "actual report",
         "rest": "60 s after round"
@@ -2849,16 +2909,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s after round"
+        },
+        {
+          "index": 239,
+          "date": "2027-01-01",
+          "exercise": "Lateral raise",
+          "sets_reps": "2 × 20",
+          "load": "5 lb each",
+          "actual": "5 lb each",
+          "notes": "Up from 15 reps on Dec 26; 3 RIR",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
-        "index": 224,
-        "date": "2026-12-26",
+        "index": 239,
+        "date": "2027-01-01",
         "exercise": "Lateral raise",
-        "sets_reps": "2 × 15",
+        "sets_reps": "2 × 20",
         "load": "5 lb each",
         "actual": "5 lb each",
-        "notes": "As planned; RIR not reported",
+        "notes": "Up from 15 reps on Dec 26; 3 RIR",
         "status": "completed",
         "source": "actual report",
         "rest": "60 s after round"
@@ -3169,16 +3241,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s after set"
+        },
+        {
+          "index": 233,
+          "date": "2027-01-01",
+          "exercise": "Medicine ball chest pass",
+          "sets_reps": "3 × 6",
+          "load": "8 lb",
+          "actual": "8 lb",
+          "notes": "As planned per the user",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after set"
         }
       ],
       "latest_completed": {
-        "index": 216,
-        "date": "2026-12-26",
+        "index": 233,
+        "date": "2027-01-01",
         "exercise": "Medicine ball chest pass",
         "sets_reps": "3 × 6",
         "load": "8 lb",
         "actual": "8 lb",
-        "notes": "Not mentioned; recorded as planned per the user",
+        "notes": "As planned per the user",
         "status": "completed",
         "source": "actual report",
         "rest": "60 s after set"
@@ -3489,16 +3573,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "60 s after round"
+        },
+        {
+          "index": 241,
+          "date": "2027-01-01",
+          "exercise": "Rope cable tricep pushdown",
+          "sets_reps": "2 × 12",
+          "load": "20 lb",
+          "actual": "20 lb",
+          "notes": "Up from 8 reps on Dec 26; 0–1 RIR",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "60 s after round"
         }
       ],
       "latest_completed": {
-        "index": 222,
-        "date": "2026-12-26",
+        "index": 241,
+        "date": "2027-01-01",
         "exercise": "Rope cable tricep pushdown",
-        "sets_reps": "2 × 8",
+        "sets_reps": "2 × 12",
         "load": "20 lb",
         "actual": "20 lb",
-        "notes": "Done before Block D; planned 15 lb, but the machine only had 10 or 20 lb; RIR not reported",
+        "notes": "Up from 8 reps on Dec 26; 0–1 RIR",
         "status": "completed",
         "source": "actual report",
         "rest": "60 s after round"
@@ -3653,16 +3749,28 @@
           "status": "completed",
           "source": "actual report",
           "rest": "90 s after round"
+        },
+        {
+          "index": 237,
+          "date": "2027-01-01",
+          "exercise": "Seated DB shoulder press",
+          "sets_reps": "3 × 8",
+          "load": "20 lb each",
+          "actual": "20 lb each",
+          "notes": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+          "status": "completed",
+          "source": "actual report",
+          "rest": "90 s after round"
         }
       ],
       "latest_completed": {
-        "index": 220,
-        "date": "2026-12-26",
+        "index": 237,
+        "date": "2027-01-01",
         "exercise": "Seated DB shoulder press",
-        "sets_reps": "3 × 12",
-        "load": "15 lb each",
-        "actual": "15 lb each",
-        "notes": "One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user",
+        "sets_reps": "3 × 8",
+        "load": "20 lb each",
+        "actual": "20 lb each",
+        "notes": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed",
         "status": "completed",
         "source": "actual report",
         "rest": "90 s after round"
