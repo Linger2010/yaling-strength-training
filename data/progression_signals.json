@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_blob_sha": "3c94f2f125ad7db3ba3511a4ab9a151e43067b37",
-  "progression_blob_sha": "e04c29bd86f8ad569a624effbed4372482a2db7f",
+  "source_blob_sha": "278999e236483d9d39532e11cfc8947f213f6a86",
+  "progression_blob_sha": "209f92ea5b48a418af1b0216e6c83b15517f5fdd",
   "groups": {
     "1½-rep reverse lunge": {
       "historical_count": 0,
@@ -155,7 +155,7 @@
     },
     "Assisted neutral-grip pull-up": {
       "historical_count": 0,
-      "actual_count": 7,
+      "actual_count": 8,
       "actual": [
         {
           "date": "2026-07-07",
@@ -268,6 +268,25 @@
             1
           ],
           "feedback": "Top of the planned range; matches 55 lb assistance on Nov 26, one set fewer; maybe 1 RIR on last set, confirmed by the user"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 234,
+          "exercise": "Assisted neutral-grip pull-up",
+          "actual": "55 lb assistance",
+          "sets_reps": "3 × 8",
+          "load": 55,
+          "unit": "assistance",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": [
+            0,
+            0
+          ],
+          "feedback": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed"
         }
       ],
       "comparisons": [
@@ -297,10 +316,20 @@
           "sets_change": 0,
           "signal": "changed_dose",
           "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": 6,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "effort_review"
+        "effort_review",
+        "performance_improvement_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -795,7 +824,7 @@
     },
     "Cable face pull": {
       "historical_count": 0,
-      "actual_count": 3,
+      "actual_count": 4,
       "actual": [
         {
           "date": "2026-12-03",
@@ -843,18 +872,46 @@
           ],
           "rir": null,
           "feedback": "Load as planned"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 238,
+          "exercise": "Cable face pull",
+          "actual": "15 lb",
+          "sets_reps": "2 × 15",
+          "load": 15,
+          "unit": "unspecified",
+          "reps": [
+            15,
+            15
+          ],
+          "rir": [
+            3,
+            3
+          ],
+          "feedback": "As planned; 3 RIR"
         }
       ],
-      "comparisons": [],
+      "comparisons": [
+        {
+          "from": "2026-12-20",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": -15,
+          "sets_change": -1,
+          "signal": "changed_dose",
+          "comparability": "load unit not recorded; candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
       "flags": [
-        "rir_unknown",
+        "reserve_review",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
     "Chest-supported DB row": {
       "historical_count": 0,
-      "actual_count": 6,
+      "actual_count": 7,
       "actual": [
         {
           "date": "2026-07-23",
@@ -955,6 +1012,25 @@
             2
           ],
           "feedback": "Top of the planned range; up from 20 lb each; 1–2 RIR on last set, confirmed by the user"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 236,
+          "exercise": "Chest-supported DB row",
+          "actual": "25 lb each",
+          "sets_reps": "3 × 10",
+          "load": 25,
+          "unit": "each",
+          "reps": [
+            10,
+            10,
+            10
+          ],
+          "rir": [
+            1,
+            2
+          ],
+          "feedback": "Up from 8 reps on Dec 26; 1–2 RIR"
         }
       ],
       "comparisons": [
@@ -975,10 +1051,20 @@
           "sets_change": 0,
           "signal": "changed_dose",
           "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": 6,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "effort_review"
+        "effort_review",
+        "performance_improvement_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -2373,7 +2459,7 @@
     },
     "Flat DB bench press": {
       "historical_count": 0,
-      "actual_count": 6,
+      "actual_count": 7,
       "actual": [
         {
           "date": "2026-07-23",
@@ -2479,6 +2565,25 @@
             1
           ],
           "feedback": "Top of the planned range; first time with 25 lb for all sets; maybe 1 RIR on last set, confirmed by the user"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 235,
+          "exercise": "Flat DB bench press",
+          "actual": "25 lb each",
+          "sets_reps": "3 × 8",
+          "load": 25,
+          "unit": "each",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": [
+            0,
+            0
+          ],
+          "feedback": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed"
         }
       ],
       "comparisons": [
@@ -2490,10 +2595,20 @@
           "sets_change": 0,
           "signal": "same_output",
           "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": 6,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "effort_review"
+        "effort_review",
+        "performance_improvement_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -2640,7 +2755,7 @@
     },
     "Hammer curl": {
       "historical_count": 0,
-      "actual_count": 5,
+      "actual_count": 6,
       "actual": [
         {
           "date": "2026-08-26",
@@ -2717,6 +2832,24 @@
           ],
           "rir": null,
           "feedback": "Done before Block D; same result as Dec 15; RIR not reported"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 240,
+          "exercise": "Hammer curl",
+          "actual": "15 lb each",
+          "sets_reps": "12/10",
+          "load": 15,
+          "unit": "each",
+          "reps": [
+            12,
+            10
+          ],
+          "rir": [
+            0,
+            1
+          ],
+          "feedback": "Same result as Dec 26; 0–1 RIR"
         }
       ],
       "comparisons": [
@@ -2737,10 +2870,20 @@
           "sets_change": 0,
           "signal": "same_output",
           "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": 0,
+          "sets_change": 0,
+          "signal": "same_output",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "rir_unknown"
+        "effort_review",
+        "possible_plateau_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -3368,7 +3511,7 @@
     },
     "Lateral raise": {
       "historical_count": 0,
-      "actual_count": 7,
+      "actual_count": 8,
       "actual": [
         {
           "date": "2026-07-23",
@@ -3480,11 +3623,40 @@
           ],
           "rir": null,
           "feedback": "As planned; RIR not reported"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 239,
+          "exercise": "Lateral raise",
+          "actual": "5 lb each",
+          "sets_reps": "2 × 20",
+          "load": 5,
+          "unit": "each",
+          "reps": [
+            20,
+            20
+          ],
+          "rir": [
+            3,
+            3
+          ],
+          "feedback": "Up from 15 reps on Dec 26; 3 RIR"
         }
       ],
-      "comparisons": [],
+      "comparisons": [
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": 10,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        }
+      ],
       "flags": [
-        "rir_unknown"
+        "reserve_review",
+        "performance_improvement_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },
@@ -3784,7 +3956,7 @@
     },
     "Medicine ball chest pass": {
       "historical_count": 0,
-      "actual_count": 4,
+      "actual_count": 5,
       "actual": [
         {
           "date": "2026-12-03",
@@ -3849,6 +4021,22 @@
           ],
           "rir": null,
           "feedback": "Not mentioned; recorded as planned per the user"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 233,
+          "exercise": "Medicine ball chest pass",
+          "actual": "8 lb",
+          "sets_reps": "3 × 6",
+          "load": 8,
+          "unit": "unspecified",
+          "reps": [
+            6,
+            6,
+            6
+          ],
+          "rir": null,
+          "feedback": "As planned per the user"
         }
       ],
       "comparisons": [
@@ -3864,6 +4052,15 @@
         {
           "from": "2026-12-20",
           "to": "2026-12-26",
+          "load_change": 0,
+          "total_rep_change": 0,
+          "sets_change": 0,
+          "signal": "same_output",
+          "comparability": "load unit not recorded; candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
           "load_change": 0,
           "total_rep_change": 0,
           "sets_change": 0,
@@ -4168,7 +4365,7 @@
     },
     "Rope cable tricep pushdown": {
       "historical_count": 0,
-      "actual_count": 4,
+      "actual_count": 5,
       "actual": [
         {
           "date": "2026-11-26",
@@ -4230,6 +4427,24 @@
           ],
           "rir": null,
           "feedback": "Done before Block D; planned 15 lb, but the machine only had 10 or 20 lb; RIR not reported"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 241,
+          "exercise": "Rope cable tricep pushdown",
+          "actual": "20 lb",
+          "sets_reps": "2 × 12",
+          "load": 20,
+          "unit": "unspecified",
+          "reps": [
+            12,
+            12
+          ],
+          "rir": [
+            0,
+            1
+          ],
+          "feedback": "Up from 8 reps on Dec 26; 0–1 RIR"
         }
       ],
       "comparisons": [
@@ -4241,10 +4456,20 @@
           "sets_change": 0,
           "signal": "changed_dose",
           "comparability": "load unit not recorded; candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 0,
+          "total_rep_change": 8,
+          "sets_change": 0,
+          "signal": "more_reps",
+          "comparability": "load unit not recorded; candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "rir_unknown",
+        "effort_review",
+        "performance_improvement_review",
         "manual_comparison_required"
       ],
       "decision": "coach_review_required; no automatic load change"
@@ -4308,7 +4533,7 @@
     },
     "Seated DB shoulder press": {
       "historical_count": 0,
-      "actual_count": 8,
+      "actual_count": 9,
       "actual": [
         {
           "date": "2026-07-23",
@@ -4442,6 +4667,25 @@
             2
           ],
           "feedback": "One extra set over plan; extra set was intentional; 1–2 RIR on last set, confirmed by the user"
+        },
+        {
+          "date": "2027-01-01",
+          "index": 237,
+          "exercise": "Seated DB shoulder press",
+          "actual": "20 lb each",
+          "sets_reps": "3 × 8",
+          "load": 20,
+          "unit": "each",
+          "reps": [
+            8,
+            8,
+            8
+          ],
+          "rir": [
+            0,
+            0
+          ],
+          "feedback": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed"
         }
       ],
       "comparisons": [
@@ -4462,11 +4706,19 @@
           "sets_change": 0,
           "signal": "more_reps",
           "comparability": "candidate only; verify equipment, technique, rest and readiness"
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-01",
+          "load_change": 5,
+          "total_rep_change": -12,
+          "sets_change": 0,
+          "signal": "changed_dose",
+          "comparability": "candidate only; verify equipment, technique, rest and readiness"
         }
       ],
       "flags": [
-        "effort_review",
-        "performance_improvement_review"
+        "effort_review"
       ],
       "decision": "coach_review_required; no automatic load change"
     },

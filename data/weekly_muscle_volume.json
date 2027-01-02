@@ -1,7 +1,7 @@
 {
-  "source_blob_sha": "3c94f2f125ad7db3ba3511a4ab9a151e43067b37",
+  "source_blob_sha": "278999e236483d9d39532e11cfc8947f213f6a86",
   "map_blob_sha": "aaafe3e1f8215f014d93c4768e94e7f1f7d048ba",
-  "plan_blob_sha": "9314d8edadee7d6b9a8115f4d942dd2de807b7c6",
+  "plan_blob_sha": "43c79017a21e43f9c0dadca57e96b525008fde67",
   "weeks": {
     "2026-07-06": {
       "actual": {
@@ -1463,56 +1463,47 @@
           "dates": [
             "2026-12-29"
           ]
-        }
-      },
-      "historical_prescription": {},
-      "planned": {
+        },
         "lats": {
-          "direct": 8,
+          "direct": 6,
           "indirect": 0,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
         },
         "biceps": {
           "direct": 2,
-          "indirect": 8,
+          "indirect": 6,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
         },
         "upper_back": {
           "direct": 5,
-          "indirect": 9,
+          "indirect": 5,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
         },
         "chest": {
-          "direct": 6,
+          "direct": 3,
           "indirect": 0,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
         },
         "front_delts": {
           "direct": 3,
-          "indirect": 6,
+          "indirect": 3,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
         },
         "triceps": {
           "direct": 2,
-          "indirect": 9,
+          "indirect": 6,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
         },
         "rear_delts": {
@@ -1523,13 +1514,15 @@
           ]
         },
         "side_delts": {
-          "direct": 4,
+          "direct": 2,
           "indirect": 3,
           "dates": [
-            "2027-01-01",
-            "2027-01-03"
+            "2027-01-01"
           ]
-        },
+        }
+      },
+      "historical_prescription": {},
+      "planned": {
         "quads": {
           "direct": 3,
           "indirect": 0,
@@ -1551,6 +1544,27 @@
             "2027-01-03"
           ]
         },
+        "chest": {
+          "direct": 3,
+          "indirect": 0,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        "front_delts": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        "triceps": {
+          "direct": 0,
+          "indirect": 3,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
         "hamstrings": {
           "direct": 2,
           "indirect": 0,
@@ -1565,7 +1579,35 @@
             "2027-01-03"
           ]
         },
+        "lats": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        "biceps": {
+          "direct": 0,
+          "indirect": 2,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        "upper_back": {
+          "direct": 0,
+          "indirect": 4,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
         "adductors": {
+          "direct": 2,
+          "indirect": 0,
+          "dates": [
+            "2027-01-03"
+          ]
+        },
+        "side_delts": {
           "direct": 2,
           "indirect": 0,
           "dates": [
@@ -1575,12 +1617,12 @@
       },
       "categories": {
         "actual": {
-          "power": 3,
-          "resistance": 17
+          "power": 6,
+          "resistance": 37
         },
         "planned": {
-          "power": 6,
-          "resistance": 34,
+          "power": 3,
+          "resistance": 14,
           "core": 2,
           "carry": 2
         }

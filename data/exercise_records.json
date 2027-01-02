@@ -2794,5 +2794,113 @@
     "status": "completed",
     "source": "actual report",
     "original_row": "| E2 | Seated Calf Raise | 2 × 15 | 15 lb each side | 60 s after round | Up from 12 reps; RIR not reported |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Medicine ball chest pass",
+    "sets_reps": "3 × 6",
+    "load": "8 lb",
+    "rest": "60 s after set",
+    "actual": "8 lb",
+    "notes": "As planned per the user",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| A | Medicine ball chest pass | 3 × 6 | 8 lb | 60 s after set | As planned per the user |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Assisted neutral-grip pull-up",
+    "sets_reps": "3 × 8",
+    "load": "55 lb assistance",
+    "rest": "120 s after round",
+    "actual": "55 lb assistance",
+    "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B1 | Assisted neutral-grip pull-up | 3 × 8 | 55 lb assistance | 120 s after round | Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Flat DB bench press",
+    "sets_reps": "3 × 8",
+    "load": "25 lb each",
+    "rest": "120 s after round",
+    "actual": "25 lb each",
+    "notes": "Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| B2 | Flat DB bench press | 3 × 8 | 25 lb each | 120 s after round | Up from 6 reps on Dec 26; 0 RIR, every set or last set only not yet confirmed |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Chest-supported DB row",
+    "sets_reps": "3 × 10",
+    "load": "25 lb each",
+    "rest": "90 s after round",
+    "actual": "25 lb each",
+    "notes": "Up from 8 reps on Dec 26; 1–2 RIR",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C1 | Chest-supported DB row | 3 × 10 | 25 lb each | 90 s after round | Up from 8 reps on Dec 26; 1–2 RIR |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Seated DB shoulder press",
+    "sets_reps": "3 × 8",
+    "load": "20 lb each",
+    "rest": "90 s after round",
+    "actual": "20 lb each",
+    "notes": "Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| C2 | Seated DB shoulder press | 3 × 8 | 20 lb each | 90 s after round | Up from 15 lb each on Dec 26; 0 RIR, every set or last set only not yet confirmed |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Cable face pull",
+    "sets_reps": "2 × 15",
+    "load": "15 lb",
+    "rest": "60 s after round",
+    "actual": "15 lb",
+    "notes": "As planned; 3 RIR",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D1 | Cable face pull | 2 × 15 | 15 lb | 60 s after round | As planned; 3 RIR |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Lateral raise",
+    "sets_reps": "2 × 20",
+    "load": "5 lb each",
+    "rest": "60 s after round",
+    "actual": "5 lb each",
+    "notes": "Up from 15 reps on Dec 26; 3 RIR",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| D2 | Lateral raise | 2 × 20 | 5 lb each | 60 s after round | Up from 15 reps on Dec 26; 3 RIR |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Hammer curl",
+    "sets_reps": "12/10",
+    "load": "15 lb each",
+    "rest": "60 s after round",
+    "actual": "15 lb each",
+    "notes": "Same result as Dec 26; 0–1 RIR",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E1 | Hammer curl | 12/10 | 15 lb each | 60 s after round | Same result as Dec 26; 0–1 RIR |"
+  },
+  {
+    "date": "2027-01-01",
+    "exercise": "Rope cable tricep pushdown",
+    "sets_reps": "2 × 12",
+    "load": "20 lb",
+    "rest": "60 s after round",
+    "actual": "20 lb",
+    "notes": "Up from 8 reps on Dec 26; 0–1 RIR",
+    "status": "completed",
+    "source": "actual report",
+    "original_row": "| E2 | Rope cable tricep pushdown | 2 × 12 | 20 lb | 60 s after round | Up from 8 reps on Dec 26; 0–1 RIR |"
   }
 ]

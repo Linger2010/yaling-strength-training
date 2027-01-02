@@ -36,7 +36,8 @@ No cardio finisher and no required stretching. If you are running late, skip Blo
 ## Thu Dec 31 · Rest
 - Sleep in. Upper body moved to Friday Jan 1.
 - Optional easy walk or gentle mobility.
-## Fri Jan 1 · Upper body strength (55–60 min)
+## Fri Jan 1 · Upper body strength · Completed
+Actual: chest pass 3 × 6 at 8 lb. Pull-ups 3 × 8 at 55 lb assistance, no reps left. Bench 3 × 8 at 25 lb each, no reps left. Row 3 × 10 at 25 lb each, 1–2 left. Shoulder press 3 × 8 at 20 lb each, no reps left. Face pull 2 × 15 at 15 lb, 3 left. Lateral raise 2 × 20 at 5 lb each, 3 left. Hammer curl 12 and 10 at 15 lb each, 0–1 left. Pushdown 2 × 12 at 20 lb, 0–1 left. Original prescription below, not actual.
 **Focus:** Keep last week's weights and add reps, except shoulder press, which goes back to 20 lb for fewer reps. Target 1–2 RIR. 20 resistance sets, 3 power sets. Time budget: warm-up 8, A 5, B 15, C 12, D 6, E 6, setup 5 minutes.
 ### Warm-up · 8 minutes
 - Easy rower or bike 2 min.
@@ -83,11 +84,11 @@ Painless cracking is acceptable; stop the exercise for pain, deep ache or weakne
 - Rest: 90 s after each round.
 ### Block D · Superset — 2 rounds
 - D1. Hip adductions — 2 × 12–15, start at 70 lb and adjust to 2 RIR; Focus: Adduction machine, the one where you squeeze your knees together. One easy set first. Choose a comfortable width, squeeze for 1 second, open slowly for 3 seconds. Historical: Aug 18, 3 × 12, 70 lb or a little more. If occupied: Lateral lunge, 2 × 8 each leg, bodyweight or one 10 lb dumbbell. Skip it if the right knee aches. If too heavy: Drop to 60 lb, or the next lighter setting. It has been four months since you used it. Fallback: Use a smaller range or stop if you feel a pull in the groin.
-- D2. Lateral raise — 2 × 15, 5 lb each; no heavier dumbbells, add reps up to 20; Focus: Bring the 5s to the adduction machine. Arms slightly forward, thumbs slightly up, stop at shoulder height, lower for 3 seconds. Historical: Dec 26, 2 × 15, 5 lb each. If occupied: If the 5s are taken, use one 5 lb dumbbell, one arm at a time. If none are free, skip it; never go heavier. If too heavy: Use no weight, 2 × 15, with the same slow lowering. Fallback: Omit it if there is any ache or weakness, or if Friday's pressing left the shoulder sore.
+- D2. Lateral raise — 2 × 15, 5 lb each; no heavier dumbbells, add reps up to 20; Focus: Bring the 5s to the adduction machine. Arms slightly forward, thumbs slightly up, stop at shoulder height, lower for 3 seconds. Historical: Jan 1, 2 × 20, 5 lb each, 3 RIR. If occupied: If the 5s are taken, use one 5 lb dumbbell, one arm at a time. If none are free, skip it; never go heavier. If too heavy: Use no weight, 2 × 15, with the same slow lowering. Fallback: Omit it if there is any ache or weakness, or if Friday's pressing left the shoulder sore.
 - Rest: 75 s after each round.
 ### Block E · Superset — 2 rounds
 - E1. Pallof press — 2 × 12 each, 10 lb; progress to the next plate when 12 each stays square; Focus: Hips and shoulders square, hold 2 seconds. Historical: Dec 20, 2 × 10 each, 10 lb. If occupied: Dead bug, 2 × 10 each side, slow. If too heavy: Drop to 5 lb, or stand closer to the machine.
 - E2. Suitcase carry — 2 × 30 s each, 35 lb; progress to 40 s before adding load; Focus: Walk tall, no leaning, slow steps. Historical: Dec 20, 2 × 30 s each, 30 lb. If occupied: If the 35 is taken, carry 30 lb for 40 s each side. If too heavy: 30 lb, then 25 lb if you still lean. Fallback: Skip it if gripping bothers the wrist.
 - Rest: 60 s after each round.
 ### Coaching notes
-Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. Split squats start lighter because the right knee ached a bit during squats on Tuesday; do not push through knee pain. The loads may still change after Friday. Rest on Monday; the next lower body day is around Tuesday Jan 5.
+Split squats often leave the thighs and glutes sore for a day or two, so do not add extra sets. Keep Block E today, because core and carries were missed last week; if you are running late, skip Block D instead. If soreness is above 3/10, do 2 rounds of Block B and skip Block D. No cardio finisher. Split squats start lighter because the right knee ached a bit during squats on Tuesday; do not push through knee pain. Checked against Friday and unchanged so far; the pressing may still be adjusted once your shoulder and wrist feedback is in. Rest on Monday; the next lower body day is around Tuesday Jan 5.
